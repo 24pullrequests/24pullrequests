@@ -4,7 +4,7 @@ class ApplicationController < ActionController::Base
   helper_method :current_user, :logged_in?, :current_year, :admin?
 
   before_action :set_locale
-  before_action :restrict_pages, if: :json_request?
+  before_action :restrict_pages
   before_action :title
 
   def set_locale
@@ -12,6 +12,8 @@ class ApplicationController < ActionController::Base
   end
 
   def restrict_pages
+    return head :bad_request unless params[:page].nil? || params[:page].is_a?(String)
+    return unless json_request?
     return if params[:page].to_i <= 100
 
     render json: [], status: :forbidden
