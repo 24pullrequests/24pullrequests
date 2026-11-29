@@ -57,11 +57,11 @@ Rails.application.configure do
   config.action_mailer.default_url_options = { host: '24pullrequests.com' }
 
   config.action_mailer.smtp_settings = {
-    address:              'smtp.postmarkapp.com',
-    port:                 2525,
+    address:              ENV['SMTP_ADDRESS'],
+    port:                 ENV.fetch('SMTP_PORT', 587).to_i,
     domain:               '24pullrequests.com',
-    user_name:            ENV['POSTMARK_API_KEY'],
-    password:             ENV['POSTMARK_API_KEY'],
+    user_name:            ENV['SMTP_USERNAME'],
+    password:             ENV['SMTP_PASSWORD'],
     authentication:       'plain',
     enable_starttls_auto: true
   }
