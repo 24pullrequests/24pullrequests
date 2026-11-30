@@ -37,8 +37,18 @@ describe 'Pledge', type: :request do
     end
 
     it 'still lets them delete their account' do
-      visit delete_dashboard_path
+      click_link I18n.t('preferences.delete')
       expect(current_path).to eq delete_dashboard_path
+    end
+
+    it 'does not let them edit or delete contributions' do
+      contribution = create :contribution, user: user
+
+      visit edit_contribution_path(contribution)
+      expect(current_path).to eq pledge_path
+
+      page.driver.submit :delete, contribution_path(contribution), {}
+      expect(Contribution.exists?(contribution.id)).to be true
     end
 
     it 'still lets them log out' do

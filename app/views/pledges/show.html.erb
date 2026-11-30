@@ -14,6 +14,9 @@
           </div>
           <%= submit_tag t("pledge.continue"), class: "btn btn-success" %>
         <% end %>
+        <p>
+          <small><%= link_to t("preferences.delete"), delete_dashboard_path %></small>
+        </p>
       <% elsif logged_in? %>
         <p>
           <strong><%= t("pledge.agreed") %></strong>
