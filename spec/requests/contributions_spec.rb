@@ -3,6 +3,8 @@ require 'rails_helper'
 describe 'Contribution', type: :request do
   subject { page }
 
+  before { mock_is_admin }
+
   describe 'viewing the list of users' do
     before do
       5.times { create :contribution }
