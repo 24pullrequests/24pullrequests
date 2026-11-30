@@ -6,6 +6,7 @@ Want to contribute to 24 Pull Requests? That's great! Here are a couple of guide
 
 - [Contributing to 24 Pull Requests](#contributing-to-24-pull-requests)
       - [Overview](#overview)
+  - [Contributor pledge](#contributor-pledge)
   - [Contribution workflow](#contribution-workflow)
   - [Setup instructions](#setup-instructions)
   - [Reporting a bug](#reporting-a-bug)
@@ -14,6 +15,34 @@ Want to contribute to 24 Pull Requests? That's great! Here are a couple of guide
     - [Making your contribution](#making-your-contribution)
   - [Our labels](#our-labels)
   - [Additional info](#additional-info)
+
+## Contributor pledge
+
+Everyone who takes part in 24 Pull Requests agrees to this pledge when they sign in to the site, and it applies to contributions to this repository too.
+
+Most open source projects are looked after by a few people, many of them volunteers who fit the work around jobs and families. Their time and attention are precious, and everything you send takes part of somebody's evening to read.
+
+Maintainers did not sign up for 24 Pull Requests, and most already have more to review than they have time for. Please be respectful of that, and make each contribution something they will be glad to receive.
+
+1. Start with projects you already use.
+2. Read and follow the project's contributing guide, security policy, code of conduct and AI policy before you start.
+3. Research the project's direction and existing issues before writing code, and check whether proposals should be discussed first.
+4. Keep one open pull request per project at a time.
+5. Prioritise meaningful, tested changes that help people using the project, and respond to CI checks and review feedback.
+6. Follow each project's AI policy, disclose use as required, and make sure you can explain all the code you submit.
+7. Be patient and kind, and respect the maintainer's decision, whatever it is.
+
+Check whether your idea has already been discussed and whether it fits the project's direction. Some projects ask you to discuss a proposal in an issue before sending a pull request; others welcome pull requests directly. Follow the project's guidance. Issues labelled for contributors, such as "help wanted", can usually be picked up without asking first.
+
+A "please assign this to me" comment adds noise to the issue, and maintainers are often reluctant to assign work to someone they have not seen in the project before. If the issue is open to contributors, look for an open pull request that already addresses it, and if there is none, open yours.
+
+Maintainers appreciate well-researched contributions that solve real problems. Reviewing a change takes time, so keep one pull request open per project, wait for it to be merged or closed, and use the feedback on the next one. Test your changes and respond to CI failures and review comments.
+
+Some projects welcome AI-assisted contributions, others reject them, and some require disclosure. Follow each project's policy and disclose your use of AI as required. You are responsible for everything you submit, including generated code, and should be able to explain it. Read and run the change yourself before opening the pull request.
+
+If the project asks you to discuss a proposal first, wait for an answer before starting work. Maintainers may take weeks to reply over the holidays, so be patient and kind, and respect their decision. A pull request counts on your dashboard from the day you open it, so there is no need to chase a merge before Christmas.
+
+Reproducing a reported bug, reviewing pull requests, answering questions, testing a release candidate and sponsoring a maintainer all help a project too. Each can be recorded on your dashboard alongside pull requests.
 
 ## Contribution workflow
 
