@@ -38,7 +38,7 @@ class Contribution < ApplicationRecord
     where('contributions.created_at < ? OR EXISTS (SELECT 1 FROM users pledged_users WHERE pledged_users.id = contributions.user_id AND pledged_users.pledged_at IS NOT NULL)', PLEDGE_INTRODUCED)
   }
 
-  EARLIEST_PULL_DATE =Date.new(Tfpullrequests::Application.current_year, 12, 1).midnight
+  EARLIEST_PULL_DATE = Date.new(Tfpullrequests::Application.current_year, 12, 1).midnight
   LATEST_PULL_DATE   = Date.new(Tfpullrequests::Application.current_year, 12, 25).midnight
 
   class << self

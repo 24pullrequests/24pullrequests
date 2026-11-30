@@ -29,12 +29,15 @@ describe 'Contribution', type: :request do
   describe 'Users' do
     before do
       user = create :user
-      create :contribution, user: user
-      create :contribution, user_id: nil
-      visit pull_requests_path
+      project = create :project, github_url: 'https://github.com/octocat/hello'
+      create :contribution, user: user, repo_name: 'octocat/hello'
+      orphan = create :contribution, user_id: nil, repo_name: 'octocat/hello'
+      orphan.update_column(:created_at, Contribution::PLEDGE_INTRODUCED - 1.year)
+      visit project_path(project)
     end
 
     it 'Only show the image when there is a user' do
+      expect(page.all('.contribution').length).to eq(2)
       expect(page.all('.contribution a.image').length).to eq(1)
     end
   end
