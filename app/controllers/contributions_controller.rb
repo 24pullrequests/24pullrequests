@@ -1,6 +1,6 @@
 class ContributionsController < ApplicationController
   respond_to :html, :json
-  before_action :ensure_logged_in, only: [:new, :create]
+  before_action :ensure_logged_in, only: [:new, :create, :edit, :update, :destroy]
 
   def index
     @contributions = pull_requests.page(params[:page])

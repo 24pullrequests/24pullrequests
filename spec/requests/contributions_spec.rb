@@ -39,6 +39,16 @@ describe 'Contribution', type: :request do
     end
   end
 
+  describe 'editing contributions as a guest' do
+    let!(:contribution) { create :contribution }
+
+    it 'asks them to log in' do
+      visit edit_contribution_path(contribution)
+
+      expect(current_path).to eq login_path
+    end
+  end
+
   describe 'editing contributions', js: true do
     let!(:user) { create :user }
     let!(:contribution) { create :contribution, :user => user, :state => nil }
