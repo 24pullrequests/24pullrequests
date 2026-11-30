@@ -25,22 +25,22 @@ Most open source projects are looked after by a few people, many of them volunte
 Maintainers did not sign up for 24 Pull Requests, and most already have more to review than they have time for. Please be respectful of that, and make each contribution something they will be glad to receive.
 
 1. Start with projects you already use.
-2. Read the project's contributing guide, code of conduct and AI policy before you start, and follow them.
-3. Agree on the change with a maintainer before writing code, unless the contributing guide or an existing issue already invites it.
+2. Read and follow the project's contributing guide, security policy, code of conduct and AI policy before you start.
+3. Research the project's direction and existing issues before writing code, and check whether proposals should be discussed first.
 4. Keep one open pull request per project at a time.
-5. Send small, tested changes that you understand and can explain.
-6. Disclose any substantial use of AI tools, and open issues and pull requests yourself rather than through an agent.
+5. Prioritise meaningful, tested changes that help people using the project, and respond to CI checks and review feedback.
+6. Follow each project's AI policy, disclose use as required, and make sure you can explain all the code you submit.
 7. Be patient and kind, and respect the maintainer's decision, whatever it is.
 
-Maintainers often have context that is only visible from inside the project, such as a rewrite in progress or a feature that was removed on purpose. Discussing the change in an issue first lets the maintainer tell you whether they would merge it before you write it. Issues the project has labelled for contributors, such as "help wanted", can usually be picked up without asking first.
+Check whether your idea has already been discussed and whether it fits the project's direction. Some projects ask you to discuss a proposal in an issue before sending a pull request; others welcome pull requests directly. Follow the project's guidance. Issues labelled for contributors, such as "help wanted", can usually be picked up without asking first.
 
 A "please assign this to me" comment adds noise to the issue, and maintainers are often reluctant to assign work to someone they have not seen in the project before. If the issue is open to contributors, look for an open pull request that already addresses it, and if there is none, open yours.
 
-Reviewing a change can take longer than writing it, particularly when it comes from someone new to the project, and five pull requests from one contributor can use up a maintainer's whole weekend. Wait for the first to be merged or closed, and use the feedback on the next one.
+Maintainers appreciate well-researched contributions that solve real problems. Reviewing a change takes time, so keep one pull request open per project, wait for it to be merged or closed, and use the feedback on the next one. Test your changes and respond to CI failures and review comments.
 
-Check each project's AI policy first: some require disclosure of AI-assisted contributions and others ban them. You are responsible for everything you submit, including anything AI tools generated, so reply to review comments in your own words. Read and run the change yourself before opening the pull request, because the maintainer should not be the first person to test it.
+Some projects welcome AI-assisted contributions, others reject them, and some require disclosure. Follow each project's policy and disclose your use of AI as required. You are responsible for everything you submit, including generated code, and should be able to explain it. Read and run the change yourself before opening the pull request.
 
-If you have proposed a change, wait for an answer before starting work, even though maintainers may take weeks to reply over the holidays. Whether you are waiting on an issue or a review, send at most one polite follow-up after a week or two. A pull request counts on your dashboard from the day you open it, so there is no need to chase a merge before Christmas.
+If the project asks you to discuss a proposal first, wait for an answer before starting work. Maintainers may take weeks to reply over the holidays, so be patient and kind, and respect their decision. A pull request counts on your dashboard from the day you open it, so there is no need to chase a merge before Christmas.
 
 Reproducing a reported bug, reviewing pull requests, answering questions, testing a release candidate and sponsoring a maintainer all help a project too. Each can be recorded on your dashboard alongside pull requests.
 
