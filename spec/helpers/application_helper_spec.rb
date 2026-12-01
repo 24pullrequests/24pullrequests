@@ -62,8 +62,8 @@ describe ApplicationHelper, type: :helper do
   end
 
   describe '#format_markdown' do
-    it "replaces new line and carriage return characters with <br> tags" do
-      expect(helper.format_markdown('Test\nNew Line\rCarriage Return')).to eql("<p>Test<br>New Line<br>Carriage Return</p>\n")
+    it 'renders new lines and carriage returns as hard breaks' do
+      expect(helper.format_markdown("Test\nNew Line\rCarriage Return")).to eql("<p>Test<br />\nNew Line<br />\nCarriage Return</p>\n")
     end
   end
 end
