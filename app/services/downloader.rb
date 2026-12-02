@@ -22,17 +22,18 @@ class Downloader
 
   def get_pull_requests
     user_downloader.pull_requests.each do |pr|
-      if pull_request = pull_request_exists?(pr)
-        pull_request.update(
-          title:        pr['payload']['pull_request']['title'],
-          body:         pr['payload']['pull_request']['body'],
-          state:        pr['payload']['pull_request']['state'],
-          merged:       pr['payload']['pull_request']['merged'],
-          merged_by_id: (pr['payload']['pull_request']['merged_by'] || {})['id'],
-          language:     pr['repo']['language']
+      user.with_lock do
+        contribution = user.contributions.find_or_initialize_by(issue_url: pr.html_url)
+        contribution.created_at = pr.created_at if contribution.new_record?
+        contribution.update!(
+          title: pr.title,
+          body: pr.body,
+          state: pr.state,
+          merged: pr.merged,
+          merged_by_id: pr.merged_by&.id,
+          repo_name: pr.base.repo.full_name,
+          language: pr.base.repo.language
         )
-      else
-        user.contributions.create_from_github(pr)
       end
     end
   end
@@ -43,10 +44,6 @@ class Downloader
 
   def user_downloader
     @user_downloader ||= Rails.application.config.pull_request_downloader.call(user.nickname, @access_token)
-  end
-
-  def pull_request_exists?(pull_request)
-    user.contributions.find_by_issue_url(pull_request['payload']['pull_request']['_links']['html']['href'])
   end
 
   def gifted_any_today?

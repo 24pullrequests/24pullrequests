@@ -7,7 +7,15 @@ class PullRequestDownloader
   end
 
   def pull_requests
-    @pull_requests ||= download_pull_requests
+    opened_pull_request_events.lazy.filter_map do |event|
+      repo = event.repo.name
+      number = event.payload.number
+      pull_request = github_client.pull_request(repo, number)
+      pull_request unless pull_request.base.repo.private
+    rescue Octokit::NotFound, Octokit::RepositoryUnavailable => e
+      Rails.logger.warn "Skipping pull request #{repo}##{number}: #{e.class}"
+      nil
+    end
   end
 
   def user_organisations
@@ -20,10 +28,11 @@ class PullRequestDownloader
     @github_client ||= GithubClient.new(login, oauth_token)
   end
 
-  def download_pull_requests
+  def opened_pull_request_events
     github_client.user_events.select do |e|
       event_date = e['created_at']
       e.type == 'PullRequestEvent' &&
+        e[:public] &&
         e.payload.action == 'opened' &&
         event_date >= Contribution::EARLIEST_PULL_DATE &&
         event_date <= Contribution::LATEST_PULL_DATE
