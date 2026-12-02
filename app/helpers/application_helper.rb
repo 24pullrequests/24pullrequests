@@ -66,6 +66,7 @@ module ApplicationHelper
       },
       render: {
         github_pre_lang: true,
+        hardbreaks: true,
         unsafe: false
       },
       extension: {
@@ -75,6 +76,6 @@ module ApplicationHelper
         strikethrough: true
       }
     }
-    Commonmarker.to_html(str, options: options).gsub(/(\\n|\\r)/, '<br>').html_safe
+    Commonmarker.to_html(str, options: options).html_safe
   end
 end
