@@ -26,7 +26,7 @@ gem 'rack-attack'
 gem 'bootsnap', require: false
 gem 'sprockets', '< 5.0.0'
 gem 'faraday', '2.15.1'
-gem "commonmarker", "~> 2.10"
+gem "commonmarker", "~> 3.0"
 gem 'faraday-retry'
 gem 'ostruct'
 
