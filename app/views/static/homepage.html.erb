@@ -145,7 +145,7 @@
       <div class="row avatar-block maintainers">
         <div class="block">
           <h3 class="block-title">
-            <%= t("mergers.homepage_title", count: number_with_delimiter(@mergers.total_count), year: current_year) %>
+            <%= t("mergers.homepage_title", total:number_with_delimiter(@mergers.total_count), year: current_year) %>
           </h3>
           <p><%= t("mergers.description") %></p>
           <%= link_to t("view_all"), mergers_path, :class => 'btn btn-default btn-sm' %>
