@@ -94,8 +94,17 @@
       }
     }
 
+    // Map the page language to one of the picker's built-in translations
+    var pickerLanguages = ['ar', 'ro', 'id', 'bg', 'fa', 'ru', 'uk', 'en', 'el', 'de', 'nl', 'tr', 'fr', 'es', 'th', 'pl', 'pt', 'ch', 'se', 'kr', 'it', 'da', 'no', 'ja', 'vi', 'sl', 'cs', 'hu', 'az', 'bs', 'ca', 'et', 'eu', 'fi', 'gl', 'hr', 'ko', 'lt', 'lv', 'mk', 'mn', 'sk', 'sq', 'sr', 'sv', 'zh', 'he'];
+    var pageLanguage = (document.documentElement.lang || 'en').toLowerCase();
+    var pickerLanguage = { 'nb': 'no', 'pt-br': 'pt', 'zh-hans': 'ch', 'zh-hant': 'zh' }[pageLanguage] || pageLanguage.split('-')[0];
+    if ($.inArray(pickerLanguage, pickerLanguages) === -1) {
+      pickerLanguage = 'en';
+    }
+
     function configureDateTimePicker(selector, maxDate) {
       $(selector).datetimepicker({
+        lang: pickerLanguage,
         minDate: currentYear + "/12/01",
         maxDate: maxDate,
         startDate: currentYear + "/12/01",

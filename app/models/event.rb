@@ -6,7 +6,10 @@ class Event < ApplicationRecord
   validate :validate_start_time_is_not_in_the_past, if: :start_time
 
   def formatted_date
-    start_time.strftime('%A %d %B %Y at %I:%M%p')
+    # Locales without their own event format use their long format,
+    # so they don't inherit the English "at 03:30PM" pattern
+    format = I18n.exists?('time.formats.event', locale: I18n.locale, fallback: false) ? :event : :long
+    I18n.l(start_time, format: format)
   end
 
   def can_edit?(user)

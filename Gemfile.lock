@@ -529,6 +529,7 @@ DEPENDENCIES
   rack-canonical-host
   rails (= 8.1.4.1)
   rails-controller-testing
+  rails-i18n
   responders
   rspec-activemodel-mocks
   rspec-collection_matchers

@@ -29,6 +29,19 @@ tr:
             start_time:
               in_past: Geçmiş bir tarihe etkinlik oluşturulamaz
               not_in_range: Etkinlikler yalnızca 1 ile 24 Aralık arasına oluşturulabilir
+        gift:
+          attributes:
+            contribution:
+              already_gifted: 'her katkıyı yalnızca bir kez hediye edebilirsin!'
+        project:
+          attributes:
+            github_url:
+              invalid_github_url: 'Geçerli bir GitHub URL''si girin.'
+              taken: 'Bu proje zaten önerilmiş.'
+            homepage:
+              invalid_url: 'Geçerli bir URL girin.'
+            main_language:
+              not_a_language: 'bir programlama dili olmalıdır'
         user:
           attributes:
             email:
@@ -141,6 +154,9 @@ tr:
     tweet_progress:
       one: Aralık'ta 1 katkı yaptım! @24pullrequests ile açık kaynağa karşılık vermek için sen de katıl.
       other: Aralık'ta %{count} katkı yaptım! @24pullrequests ile açık kaynağa karşılık vermek için sen de katıl.
+  date:
+    formats:
+      gift: '%-d %B'
   deactivate: Devre dışı bırak
   delete: Sil
   delete_account:
@@ -424,6 +440,12 @@ tr:
     autofill:
       already_suggested: Bu depo zaten önerilmiş
       button: Formu GitHub deposundan doldur
+      errors:
+        bad_credentials: 'Geçersiz kimlik bilgileri'
+        invalid_repository: 'Geçersiz depo'
+        not_found: 'Depo bulunamadı'
+        rate_limited: 'Çok fazla istek gönderildi'
+        repository_blocked: 'Depoya erişim engellenmiş'
       loading: Yükleniyor...
     claim: Önerdiğin projelerden listede olmayan var mı? Sahiplen!
     confirm_deactivate: Bu projeyi devre dışı bırakmak istediğinizden emin misiniz?
@@ -485,6 +507,23 @@ tr:
   suggested_projects: Önerilen Projeler
   suggestions:
     title: Önerilerim
+  time:
+    formats:
+      event: '%d %B %Y %A, %H:%M'
+  timeago:
+    day: '1 gün'
+    days: '%d gün'
+    hour: 'yaklaşık 1 saat'
+    hours: 'yaklaşık %d saat'
+    minute: 'yaklaşık 1 dakika'
+    minutes: '%d dakika'
+    month: 'yaklaşık 1 ay'
+    months: '%d ay'
+    seconds: '1 dakikadan az'
+    suffixAgo: 'önce'
+    suffixFromNow: 'sonra'
+    year: 'yaklaşık 1 yıl'
+    years: '%d yıl'
   twitter:
     account_linked: Twitter hesabın bağlandı! Her katkı yaptığında bir tweet paylaşacağız.
     account_removed: Twitter hesabın kaldırıldı.

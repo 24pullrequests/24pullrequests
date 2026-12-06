@@ -46,7 +46,7 @@ RSpec.describe 'I18n' do
       File.basename(file_path, ".yml")
     end
 
-    locales.reject!{|l| l == "simple_form.en"}
+    locales.reject!{|l| l.start_with?("simple_form.")}
 
     # collecting all locales
     locale_keys = {}
