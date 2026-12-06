@@ -1,8 +1,8 @@
 $(document).on('ready', function(){
-  var text       = 'Fill out the form from the github repo',
-      button     = $('<a href="#">' + text + '</a>'),
-      form       = $('form#new_project[action="/projects"]'),
-      github_url = form.find('#project_github_url');
+  var form       = $('form#new_project[action="/projects"]'),
+      github_url = form.find('#project_github_url'),
+      text       = github_url.data('autofill-text') || 'Fill out the form from the github repo',
+      button     = $('<a href="#"></a>').text(text);
 
   github_url.after(button);
 
@@ -16,7 +16,7 @@ $(document).on('ready', function(){
   button.on('click', function(e){
     e.preventDefault();
 
-    button.text('Loading...');
+    button.text(github_url.data('loading-text') || 'Loading...');
 
     var req = $.ajax({
       url: '/projects/autofill',
@@ -50,7 +50,7 @@ $(document).on('ready', function(){
       }
 
       if (data.repo_exists) {
-        alert('Repository already suggested');
+        alert(github_url.data('already-suggested-text') || 'Repository already suggested');
       }
     });
 

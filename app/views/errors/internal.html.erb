@@ -1,11 +1,10 @@
 <div style="text-align:center;">
   <%= image_tag 'sad_tree.png' %>
-  <h1>We're sorry, but something went wrong</h1>
+  <h1><%= t("error_pages.internal.title") %></h1>
   <p>
-    <%= link_to 'Go back to the home page', root_url %>
-    , email us at
-    <a href="mailto: info@24pullrequests.com">info@24pullrequests.com</a>
-    or even better.. open an issue on
-    <a href="https://github.com/24pullrequests/24pullrequests/issues/">GitHub!</a>
+    <%= t("error_pages.internal.body_html",
+          home_link: link_to(t("error_pages.home_link"), root_url),
+          email: mail_to("info@24pullrequests.com"),
+          github: link_to("GitHub", "https://github.com/24pullrequests/24pullrequests/issues/")) %>
   </p>
 </div>

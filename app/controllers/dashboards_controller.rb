@@ -33,7 +33,7 @@ class DashboardsController < ApplicationController
   def update_preferences
     current_user.skills.delete_all
     if current_user.update(user_params)
-      redirect_to(session[:preferences_referrer] || dashboard_path, notice: 'Your preferences were successfully saved')
+      redirect_to(session[:preferences_referrer] || dashboard_path, notice: t('notices.preferences_saved'))
       session.delete(:preferences_referrer)
     else
       render :preferences
@@ -43,14 +43,14 @@ class DashboardsController < ApplicationController
   def destroy
     current_user.destroy
     session.delete(:user_id)
-    redirect_to root_path, notice: 'Your account was successfully deleted'
+    redirect_to root_path, notice: t('notices.account_deleted')
   end
 
   def resend_confirmation_email
     if current_user.send_confirmation_email
-      redirect_back(fallback_location: dashboard_path, notice: 'Confirmation email sent. Please check your inbox.')
+      redirect_back(fallback_location: dashboard_path, notice: t('notices.confirmation_email_sent'))
     else
-      redirect_back(fallback_location: dashboard_path, alert: 'Unable to send confirmation email. Please try again later.')
+      redirect_back(fallback_location: dashboard_path, alert: t('notices.confirmation_email_failed'))
     end
   end
 
@@ -60,9 +60,9 @@ class DashboardsController < ApplicationController
 
       if user.present?
         user.confirm!
-        flash[:notice] = 'Email address confirmed'
+        flash[:notice] = t('notices.email_confirmed')
       else
-        flash[:notice] = 'Unknown confirmation token'
+        flash[:notice] = t('notices.unknown_confirmation_token')
       end
     end
 

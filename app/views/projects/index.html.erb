@@ -11,17 +11,17 @@
 </p>
 <hr/>
 
-<h4>Filter:</h4>
+<h4><%= t("projects.filter.title") %></h4>
 <%= simple_form_for :project, url: projects_path, method: :get, remote: true, html: { id: 'filters' }  do |form| %>
 
-  <div class="icheckbox_line checked" id="clear_labels">All Labels</div>
+  <div class="icheckbox_line checked" id="clear_labels"><%= t("projects.filter.all_labels") %></div>
   <% labels_collection = Label.distinct.pluck(:name).sort%>
   <%= form.input :labels, collection: labels_collection, as: :check_boxes, label_method: lambda { |owner| content_tag(:span, owner) }, label: false, checked: lambda { |v| @labels.include?(v) } %>
 
-  <div class="icheckbox_line checked" id="clear_languages">All Languages</div>
+  <div class="icheckbox_line checked" id="clear_languages"><%= t("projects.filter.all_languages") %></div>
   <% lang_collection = Project.distinct.pluck(:main_language).sort %>
   <%= form.input :languages, collection: lang_collection, as: :check_boxes, label_method: lambda { |owner| content_tag(:span, owner) }, label: false, checked: lambda { |v| @languages.include?(v) } %>
-  <%= form.submit "Search" %>
+  <%= form.submit t("search") %>
 <% end %>
 <hr/>
 

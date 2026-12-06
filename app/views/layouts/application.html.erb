@@ -57,9 +57,7 @@
                 <button type="button" class="close" data-dismiss="alert" aria-label="Close">
                   <span aria-hidden="true">&times;</span>
                 </button>
-                You must confirm your email address.
-                <%= link_to "Click here", resend_confirmation_path %>
-                to resend confirmation email.
+                <%= t("confirm_email_notice_html", link: link_to(t("confirm_email_link"), resend_confirmation_path)) %>
               </div>
             <% end %>
           </div>

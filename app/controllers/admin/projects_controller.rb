@@ -18,7 +18,7 @@ module Admin
 
     def update
       if @project.update(editable_project_params)
-        redirect_to admin_projects_path, notice: 'Project updated successfully!'
+        redirect_to admin_projects_path, notice: t('notices.project_updated')
       else
         render :edit
       end

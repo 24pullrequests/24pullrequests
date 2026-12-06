@@ -63,17 +63,17 @@
       <ul class="nav nav-tabs" id="presents">
         <% if @gifts.any? %>
         <li>
-          <a class="active" data-toggle="tab" href="#gifts">Gifts</a>
+          <a class="active" data-toggle="tab" href="#gifts"><%= t("user.tabs.gifts") %></a>
         </li>
         <% end %>
         <% if @user.public_contributions.year(current_year).any? %>
         <li>
-          <a data-toggle="tab" href="#contributions">Contributions</a>
+          <a data-toggle="tab" href="#contributions"><%= t("user.tabs.contributions") %></a>
         </li>
         <% end %>
         <% if @merged_contributions.any? %>
         <li>
-          <a data-toggle="tab" href="#merged_contributions">Merges</a>
+          <a data-toggle="tab" href="#merged_contributions"><%= t("user.tabs.merges") %></a>
         </li>
         <% end %>
         <% ((Tfpullrequests::Application.current_year) -1).downto(LAUNCH_YEAR) do |year| %>
@@ -90,7 +90,7 @@
             <%= render :partial => 'calendar', :object => @calendar %>
           <% else %>
             <div class="alert alert-info">
-              No gifts to display in calendar view.
+              <%= t("user.no_gifts") %>
             </div>
           <% end %>
         </div>
@@ -108,8 +108,7 @@
       </div>
     <% elsif !Contribution.in_date_range? %>
       <div class="alert alert-info">
-        24 Pull Requests runs from 1st-24th December, come back then to see
-        <%= "#{@user.nickname}'s progress." %>
+        <%= t("user.not_december", user: @user.nickname) %>
       </div>
     <% else %>
       <div class="alert alert-warning">

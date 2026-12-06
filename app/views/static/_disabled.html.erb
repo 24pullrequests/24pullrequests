@@ -1,11 +1,11 @@
 <div class="text-center">
-  <h1>Happy Holidays!</h1>
+  <h1><%= t("happy_holidays") %>!</h1>
   <%= image_tag 'finished.png', width: 700, class: 'thanks' %>
 </div>
 
 <div class="alert alert-info">
   <h2>
-    24 Pull Requests taking another year off, maybe see you next year.
+    <%= t("finished.disabled_title") %>
   </h2>
 
   <p>
@@ -25,8 +25,8 @@
     <%= link_to 'Contrib', 'https://gauger.io/contrib' %>
   </h4>
   <p>
-    Find meaningful Open Source contribution opportunities.
+    <%= t("finished.disabled_contrib") %>
   </p>
   <hr/>
-  Happy Hacking!
+  <%= t("happy_hacking") %>
 </div>

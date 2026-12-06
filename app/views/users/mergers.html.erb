@@ -1,8 +1,7 @@
 <div class="row clearfix fullwidth-panel">
   <div class="col-md-12">
     <h3>
-      <%= number_with_delimiter @users.total_count %>
-      Maintainers who've merged pull requests in <%= current_year %>
+      <%= t("mergers.page_title", total:number_with_delimiter(@users.total_count), year: current_year) %>
     </h3>
     <div class="js-user-pagination">
       <ul class="clearfix avatar-list avatar-list-lg js-user-list">

@@ -66,8 +66,39 @@ tr:
   change: Değiştir
   claim: Sahiplen
   clear: Temizle
+  confirm_email_link: buraya tıklayın
+  confirm_email_notice_html: E-posta adresinizi doğrulamanız gerekiyor. Doğrulama e-postasını yeniden göndermek için %{link}.
+  contributing_page:
+    intro: 'Açık kaynak projelere katkıda bulunmanın pek çok farklı yolu var:'
+    other_guides: Katkıda bulunmaya dair diğer rehberler (İngilizce)
+    other_projects: Proje bulmanın diğer yolları
+    other_projects_intro: 'Yardım edebileceğin başka projeler mi arıyorsun? Şu harika girişimlere göz at:'
+    title: Katkıda Bulunmak
+    ways:
+      comments:
+        body: yorumlar kodla çelişiyor mu? Kodda kafanı karıştıran bir şey var mı? Çözdükten sonra düzelt ve gönder.
+        title: Kod yorumları -
+      conventions:
+        body: kontrol fonksiyonlarının çoğu IsFoo() diye adlandırılmışken biri Foo_exists() mı? Bunun için hızlı bir refactor yaması yap. Tuhaf adlandırılmış ya da mesajı belirsiz bir Exception mı var?
+        title: Adlandırma kuralı düzeltmeleri -
+      documentation:
+        body: kafa karıştırıcı bulduğun kısımları netleştirmek, mevcut davranışla tutarsızlıkları gidermek, yazım ve dil bilgisi hatalarını düzeltmek vb.
+        title: Dokümantasyon düzeltmeleri -
+      examples:
+        body: kafanı karıştıran bir konuyu açıklayan bir örnek var mı? Çözdükten sonra hemen bir örnek hazırla ve katkıda bulun. Başkalarının da kafası karışık, söz veriyorum.
+        title: Örnekler -
+      new_features:
+        body: belki bir kütüphanede çok önemli bir özellik eksiktir; sen ekleyebilir misin? Büyük bir özelliğe başlamadan önce birleştirilip birleştirilmeyeceğini öğrenmek için proje sorumlusuyla konuşmak genellikle iyi bir fikirdir.
+        title: Yeni özellikler -
+      open_issues:
+        body: projelerde genellikle destek vererek ya da yama göndererek kapanmasına yardım edebileceğin açık issue'lar olur.
+        title: Açık issue'lar -
+      testing:
+        body: depoyu klonla ve testleri çalıştır. Hata alıyor musun? Test kapsamı eksik alanlar görüyor musun? Test yazmak, projenin iç işleyişini daha iyi öğrenmenin de harika bir yoludur.
+        title: Test -
   contributions:
     new:
+      closed: Katkılar yalnızca her yıl 1 Aralık ile 24 Aralık arasında kaydedilebilir; o zaman tekrar gel ve yeniden dene.
       form:
         body: Açıklama
         body_placeholder: Bu açık kaynak projeye yaptığınız katkıyı anlatın
@@ -76,12 +107,15 @@ tr:
         issue_url_placeholder: https://oss-project.io
         repo_name: Proje
         repo_name_placeholder: Açık kaynak projenin adı
+      intro: 'Pull request olmayan bir açık kaynak katkısı mı yaptın? Onu buraya kaydet:'
       save: Katkını kaydet
       title: Bugün açık kaynağa nasıl katkıda bulundun?
     show:
       confirm_destroy: Bu katkıyı kaldırmak istediğinizden emin misiniz?
+      contributed: Katkıda bulunuldu
       destroy_contribution: Katkıyı Kaldır
       edit_contribution: Katkıyı Düzenle
+      to_html: "%{repo} projesine"
     notice:
       destroy_success: Katkı başarıyla kaldırıldı!
       edit_success: Katkı başarıyla güncellendi!
@@ -118,6 +152,17 @@ tr:
     title: Hesabını sil
   edit: Düzenle
   email_preferences_link: E-posta tercihleri bağlantısı
+  error_pages:
+    home_link: Ana sayfaya dön
+    internal:
+      body_html: "%{home_link}, %{email} adresinden bize e-posta gönder ya da daha iyisi, %{github} üzerinde bir issue aç"
+      title: Üzgünüz, bir şeyler ters gitti
+    not_found:
+      body_html: Hâlâ kayıp mısın? %{home_link} ya da %{email} adresinden bize e-posta gönder
+      title: Hiçbir şey bulunamadı
+    unprocessable:
+      body: Belki de erişim iznin olmayan bir şeyi değiştirmeye çalıştın.
+      title: İstediğin değişiklik reddedildi.
   events:
     admin:
       search: GitHub deposuna göre ara
@@ -159,6 +204,13 @@ tr:
   everything: Her şey
   exempli_gratia: örn.
   featured_projects: Öne Çıkan Projeler
+  finished:
+    contrib: Yeni başlayanlar için issue'ları olan açık kaynak projelere göz at.
+    disabled_contrib: Anlamlı açık kaynak katkı fırsatları bul.
+    disabled_title: 24 Pull Requests bu yıl da ara veriyor, belki gelecek yıl görüşürüz.
+    see_you_html: <strong>1 Aralık %{year}</strong> tarihinde görüşmek üzere, iyi kodlamalar!
+    stats_html: "%{year} yılında, 24 gün boyunca <b>%{contributors}</b> katkıcı, <b>%{projects}</b> farklı açık kaynak projeye <b>%{contributions}</b> katkı gönderdi."
+    title: 24 Pull Requests %{year} sona erdi
   follow_user: "@%{twitter} hesabını takip et"
   gifts:
     calendar_link: herkese açık takviminde
@@ -195,6 +247,7 @@ tr:
     request: Proje sorumluları 24 Pull Requests'e kaydolmadı ve çoğunun zaten zamanının yettiğinden fazla incelemesi gereken iş var. Lütfen buna saygı gösterin ve her katkınızı almaktan memnun olacakları bir şey haline getirin.
     title: Proje sorumlularına saygı
     ways_to_contribute: Katkıda bulunmanın yolları
+  happy_hacking: İyi kodlamalar!
   happy_holidays: Mutlu Yıllar
   homepage:
     about: Bu iş ne hakkında?
@@ -260,6 +313,10 @@ tr:
     uk: Українська
     zh_Hans: 简体中文
     zh_Hant: 正體中文
+  mergers:
+    description: Katkılarınızı inceleyip kabul eden kişiler bunlar.
+    homepage_title: "%{year} yılında pull request birleştiren %{total} proje sorumlusu"
+    page_title: "%{year} yılında pull request birleştiren %{total} proje sorumlusu"
   meta_titles:
     site_name: 24 Pull Requests
     contributions:
@@ -305,6 +362,18 @@ tr:
     preferences: Tercihler
     profile: Profil
   no_suggestions: Henüz hiç proje önermedin.
+  notices:
+    account_deleted: Hesabınız başarıyla silindi
+    cannot_edit_project: Bu projeyi düzenleyemezsiniz!
+    confirmation_email_failed: Doğrulama e-postası gönderilemedi. Lütfen daha sonra tekrar deneyin.
+    confirmation_email_sent: Doğrulama e-postası gönderildi. Lütfen gelen kutunuzu kontrol edin.
+    email_confirmed: E-posta adresi doğrulandı
+    gift_removed: Hediye kaldırıldı
+    gifted: Kodun hediye edildi.
+    only_own_projects: Yalnızca kendi önerdiğiniz projeleri düzenleyebilirsiniz!
+    preferences_saved: Tercihleriniz başarıyla kaydedildi
+    project_updated: Proje başarıyla güncellendi!
+    unknown_confirmation_token: Geçersiz doğrulama anahtarı
   nov_reminder:
     how_to_contribute: adresinden 1 Aralık ile 24 Aralık arasında nasıl 24 pull request göndereceğini öğren. Katkıların bir yazım hatasını düzeltmek kadar küçük de olabilir, inanılmaz bir şey de. Rails'i hızlandır. Express'i belgele. Kendi bildirdiğin bir hatayı düzelt.
   open_source_yey: Yaşasın Açık Kaynak!
@@ -352,10 +421,20 @@ tr:
     admin:
       search: GitHub deposuna göre ara
       title: Projeleri Yönet
+    autofill:
+      already_suggested: Bu depo zaten önerilmiş
+      button: Formu GitHub deposundan doldur
+      loading: Yükleniyor...
     claim: Önerdiğin projelerden listede olmayan var mı? Sahiplen!
+    confirm_deactivate: Bu projeyi devre dışı bırakmak istediğinizden emin misiniz?
+    confirm_delete: Bu projeyi silmek istediğinizden emin misiniz?
     contributing: Katkı Rehberi
     edit:
       title: Öneriyi Düzenle
+    filter:
+      all_labels: Tüm Etiketler
+      all_languages: Tüm Diller
+      title: 'Filtre:'
     filter_by_language: 'Dile göre filtrele:'
     for_you: Senin için önerilenler
     help_out: Katkıda bulunacak bir proje aklına gelmiyor mu? Katkılarını çok sevecek harika açık kaynak projelerden bir liste derledik.
@@ -424,7 +503,13 @@ tr:
       one: "%{user}, %{year} yılbaşı döneminde şimdiye kadar %{count} katkı yaptı"
       other: "%{user}, %{year} yılbaşı döneminde şimdiye kadar %{count} katkı yaptı"
     no_current_pr_message: "%{user} bu yıl henüz hiç katkı hediye etmedi. <a href='https://github.com/24pullrequests/24pullrequests/blob/main/CONTRIBUTING.md'>Başlamana yardım edelim mi?</a>"
+    no_gifts: Takvim görünümünde gösterilecek hediye yok.
+    not_december: 24 Pull Requests 1-24 Aralık tarihleri arasında yapılır; %{user} kullanıcısının ilerlemesini görmek için o zaman tekrar gel.
     organisations: Üyesi olduğu...
+    tabs:
+      contributions: Katkılar
+      gifts: Hediyeler
+      merges: Birleştirmeler
   view_all: Tümünü Gör
   welcome: Hoş geldin, %{user}!
   welcome_back: Tekrar hoş geldin, %{user}

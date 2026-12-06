@@ -39,7 +39,7 @@ class ProjectsController < ApplicationController
   end
 
   def edit
-    redirect_to root_path, notice: "You can't edit this project!" unless @project.present?
+    redirect_to root_path, notice: t('notices.cannot_edit_project') unless @project.present?
   end
 
   def destroy
@@ -55,7 +55,7 @@ class ProjectsController < ApplicationController
 
   def update
     if @project.update(editable_project_params)
-      redirect_to projects_path(user: current_user), notice: 'Project updated successfully!'
+      redirect_to projects_path(user: current_user), notice: t('notices.project_updated')
     else
       render :edit
     end
@@ -123,7 +123,7 @@ class ProjectsController < ApplicationController
   def set_project
     @project = current_user.projects.find_by_id(params[:id])
 
-    redirect_to user_path(current_user), notice: 'You can only edit projects you have suggested!' unless @project.present?
+    redirect_to user_path(current_user), notice: t('notices.only_own_projects') unless @project.present?
   end
 
   def objectname

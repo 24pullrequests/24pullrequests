@@ -145,10 +145,9 @@
       <div class="row avatar-block maintainers">
         <div class="block">
           <h3 class="block-title">
-            <%= number_with_delimiter @mergers.total_count %>
-            Maintainers have merged pull requests in <%= current_year %>
+            <%= t("mergers.homepage_title", total:number_with_delimiter(@mergers.total_count), year: current_year) %>
           </h3>
-          <p>These are the people who review and accept your contributions.</p>
+          <p><%= t("mergers.description") %></p>
           <%= link_to t("view_all"), mergers_path, :class => 'btn btn-default btn-sm' %>
           <ul class="avatar-list avatar-list-lg clearfix">
             <%= render partial: 'users/merger', collection: @mergers, as: :user %>
