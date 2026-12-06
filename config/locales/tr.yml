@@ -1,21 +1,21 @@
 ---
 tr:
   about:
-    description: 24 Pull Requests Aralık ayı boyunca açık kaynak kodlu projeleri destekleyen küçük bir projedir.
-    idea: Temel fikir Aralıktan Noel'e kadar her gün bir pull request yollanması ve Aralık ayı boyunca küçük hediyeler ile geliştircilerin cesaretlendirilmesidir.
-    idea_subtitle: Open source software has probably made you more productive this year. Let's give something back.
-    idea_title: Giving back to open source.
-    more_info: Bu site ilgili projeleri de destekler ve her gün gönderilen pull request'ler ile onlar destek ve rehber olur.
-    on_github: 'Bu sitenin geliştirilmesi GitHub üzerindedir:'
-    on_gitter: 'Chat with the community on Gitter:'
+    description: 24 Pull Requests'in amacı, Aralık ayı boyunca açık kaynak projelere katkıyı teşvik etmektir.
+    idea: 'Fikir basit: "1 Aralık ile 24 Aralık arasında 24 pull request gönder." Böylece katkıda bulunanları Aralık boyunca küçük kod hediyeleriyle açık kaynak projelere bir şeyler geri vermeye teşvik ediyoruz.'
+    idea_subtitle: Açık kaynak yazılımlar muhtemelen bu yıl seni daha üretken yaptı. Şimdi karşılığını verme zamanı.
+    idea_title: Açık kaynağa karşılık vermek.
+    more_info: Site açık kaynak projeler önerir, yeni katkıda bulunanlar için uygun issue'ları öne çıkarır, <a href='/contributing'>katkı rehberleri</a> sunar ve her gün gönderilen iyi katkıları tanıtır.
+    on_github: 'Kodumuz GitHub''da:'
+    on_gitter: 'Toplulukla Gitter''da sohbet edin:'
     on_mastodon: 'Mastodon''da da varız:'
     sponsors:
-      details: 24 Pull Requests sponsorlar ve bağış yapanlara teşekkürlerini sunar.
-      get_in_touch: 'Eğer sponsorluk hakkında bizim ile iletişime geçmek istiyorsanız email adresimiz:'
-      thanks: Çok teşekkür ederiz...
-      title: Sponsonlar
+      details: 24 Pull Requests, harika sponsorların yardımı ve bağışları sayesinde mümkün oldu.
+      get_in_touch: 'Sponsorluk ya da başka bir konuda bizimle iletişime geçmek isterseniz bize e-posta gönderin:'
+      thanks: Çok teşekkürler...
+      title: Sponsorlar
     title: 24 Pull Requests Hakkında
-    where_to_find_us: Where to find us
+    where_to_find_us: Bizi nerede bulabilirsiniz
   about_us: Hakkında
   activerecord:
     errors:
@@ -27,197 +27,217 @@ tr:
         event:
           attributes:
             start_time:
-              in_past: Events cannot be created in the past
-              not_in_range: Events can only be created between December 1st and 24th
+              in_past: Geçmiş bir tarihe etkinlik oluşturulamaz
+              not_in_range: Etkinlikler yalnızca 1 ile 24 Aralık arasına oluşturulabilir
         user:
           attributes:
             email:
-              already_confirmed: "%{attribute} daha önce doğrulanmış"
-              required_for_confirmation: "%{attribute} alanı doğrulama için gerekli"
+              already_confirmed: "%{attribute} zaten doğrulanmış"
+              required_for_confirmation: "%{attribute} doğrulama için gerekli"
   api:
     callback:
-      details: You can send a ?callback parameter to any GET call to have the results wrapped in a JSON function. This is typically used when browsers want to embed content in web pages by getting around cross domain issues. The response includes the same data output as the regular API.
-      title: JSON-P Callbacks
-    description: Bunu bilmiyor olabilirsiniz, fakat 24 Pull Requests kendi JSON API ya sahip. Detayları aşağıda bulabilirsiniz.
+      details: Sonuçların bir JSON fonksiyonu içine sarılması için herhangi bir GET isteğine ?callback parametresi gönderebilirsiniz. Bu genellikle tarayıcıların, alan adları arası (cross domain) kısıtlamaları aşarak içeriği web sayfalarına gömmek istediği durumlarda kullanılır. Yanıt, normal API ile aynı verileri içerir.
+      title: JSON-P Callback'leri
+    description: Belki bilmiyorsunuzdur ama 24 Pull Requests'in kendi JSON API'si var. Her uç noktanın ayrıntıları aşağıda açıklanmıştır.
     organisations:
-      details: Siteye kayıtlı bütün organizasyonlar kullanıcıları ile birlikte bulunur.
-      specific: Belirli bir organizasyon için bilgilerin alınması.
+      details: Siteye kayıt olmuş tüm organizasyonları, her organizasyona ait kullanıcılarla birlikte getirir.
+      specific: Belirli bir organizasyonun bilgilerini getirir.
       title: Organizasyonlar
     pagination:
-      details: Requests that return multiple items will be paginated to 99 items by default. You can specify further pages with the ?page parameter.
-      title: Sayfalandırma
+      details: Birden fazla öğe döndüren istekler varsayılan olarak sayfa başına 99 öğe ile sayfalandırılır. Sonraki sayfaları ?page parametresiyle belirtebilirsiniz.
+      title: Sayfalama
     projects:
-      details: Bütün önerilen projeler sayfada alfabetik olarak sıralanır.
+      details: Sitede önerilen tüm projeler, alfabetik sırayla.
       title: Projeler
     pull_requests:
-      details: Kullanıcının kendi yaptığı pull request'ler dahil olmak üzere tüm pull requestler Aralık ayındankiler olmak üzere yeniden eskiye doğru sıralanır.
-      meta_details: Bu yıl tüm çekme istekleri hakkında bilgi yükleyin.
-      title: Contributions
+      details: Site kullanıcılarının Aralık ayı boyunca yaptığı tüm katkıları en yeniden eskiye doğru, katkıyı yapan kullanıcıyla birlikte getirir.
+      meta_details: Bu yılki tüm katkılar hakkındaki bilgileri getirir.
+      title: Katkılar
     title: JSON API
     users:
-      details: Siteye kayıtlı tüm kullanıcılar Aralık ayı boyunca kendi ve organizasyonları üzerinden yaptıkları pull requestler'i görürler.
-      specific: Belirli bir kişi için bilgilerin alınması.
-      title: Kullanıclar
+      details: Siteye kayıt olmuş tüm kullanıcıları, Aralık ayında şimdiye kadar gönderdikleri katkı sayısına göre sıralı olarak, organizasyonları ve katkılarıyla birlikte getirir.
+      specific: Belirli bir kullanıcının bilgilerini getirir.
+      title: Kullanıcılar
   application:
     ensure_logged_in:
       notice:
-        not_logged_in: You must be logged in to view this content.
-  cancel: İptal et
+        not_logged_in: Bu içeriği görmek için giriş yapmalısınız.
+  cancel: İptal
   change: Değiştir
-  claim: Talep et
-  clear: Sil
+  claim: Sahiplen
+  clear: Temizle
   contributions:
-    edit:
-      title: Edit Contribution
     new:
       form:
-        body: Description
-        body_placeholder: Describe the contribution you made to this open source project
-        created_at: Contribution Date
-        issue_url: Project URL
+        body: Açıklama
+        body_placeholder: Bu açık kaynak projeye yaptığınız katkıyı anlatın
+        created_at: Katkı Tarihi
+        issue_url: Proje URL'si
         issue_url_placeholder: https://oss-project.io
-        repo_name: Project
-        repo_name_placeholder: Open source project name
-      save: Record your contribution
-      title: How did you contribute to open source today?
-    notice:
-      destroy_success: Contribution removed successfully!
-      edit_success: Contribution updated successfully!
-      new_success: Contribution created successfully!
-      not_authorized: You can only edit contributions that you have created this year
-      not_logged_in: You must be logged in to create or edit contributions
+        repo_name: Proje
+        repo_name_placeholder: Açık kaynak projenin adı
+      save: Katkını kaydet
+      title: Bugün açık kaynağa nasıl katkıda bulundun?
     show:
-      confirm_destroy: Are you sure you want to remove this contribution?
-      destroy_contribution: Remove Contribution
-      edit_contribution: Edit Contribution
+      confirm_destroy: Bu katkıyı kaldırmak istediğinizden emin misiniz?
+      destroy_contribution: Katkıyı Kaldır
+      edit_contribution: Katkıyı Düzenle
+    notice:
+      destroy_success: Katkı başarıyla kaldırıldı!
+      edit_success: Katkı başarıyla güncellendi!
+      new_success: Katkı başarıyla oluşturuldu!
+      not_authorized: Yalnızca bu yıl kendi oluşturduğunuz katkıları düzenleyebilirsiniz
+      not_logged_in: Katkı oluşturmak veya düzenlemek için giriş yapmalısınız
+    edit:
+      title: Katkıyı Düzenle
   contributors:
-    title: Çekirdek Kadro
-  contributors_involved: Henüz Katılan geliştiriciler
-  contributors_involved_desc: Join everyone here and make open source better.
-  contributors_using_language: Geliştiriciler %{language} kullanıyor.
+    title: Katkıda Bulunanlar
+  contributors_involved: Katılan katkıcılar
+  contributors_involved_desc: Buradaki herkese katıl ve açık kaynağı daha iyi hale getir.
+  contributors_using_language: "%{language} kullanan katkıcılar"
   dashboard:
-    christmas_activity: Burası Noel'e kadar sizin için takip ettiğimiz bütün aktiviteleri görebileceğiniz yer.
+    christmas_activity: Yılbaşına giden süreçte senin için takip ettiğimiz tüm aktiviteleri burada görebilirsin.
     gift_it: Hediye et!
-    give_a_gift: Bugün hiç kod hediye etmemiş görülüyorsunuz? Bir tane pull request yapmaya ne dersiniz?
-    help_out: 'Bir projeye katkı yapabileceğinizi düşünmüyor musunuz? O zaman popüler bütün projelere bakalım:'
-    no_pull_requests: Henüz hiç pull request göndermedeniz. Daha ne bekliyorsunuz?
-    not_december: 24 Pull Requests runs from 1st-24th December, come back then!
-    pull_requests: Wonder what people are up to this holiday? Check out these pull requests, or submit a pull request now and find yours here!
-    synchronize: Pull Request'leri senkon et
+    give_a_gift: Görünüşe göre bugün hiç kod hediye etmedin. Yeni katkılarını hediye etmek ister misin?
+    help_out: Katkıda bulunmak istediğin bir proje aklına gelmiyor mu? Popüler projelerden bir liste hazırladık.
+    no_pull_requests: Henüz hiç katkı yapmadın, ne bekliyorsun?!
+    not_december: 24 Pull Requests 1-24 Aralık tarihleri arasında yapılır, o zaman tekrar gel!
+    pull_requests: Bu tatilde insanların neler yaptığını merak mı ediyorsun? Bu katkılara göz at ya da hemen bir katkı yap ve kendininkini burada gör!
+    synchronize: Pull Request'leri Senkronize Et
     tweet_progress:
-      one:
-      other:
-  deactivate: Deactivate
-  delete: Delete
+      one: Aralık'ta 1 katkı yaptım! @24pullrequests ile açık kaynağa karşılık vermek için sen de katıl.
+      other: Aralık'ta %{count} katkı yaptım! @24pullrequests ile açık kaynağa karşılık vermek için sen de katıl.
+  deactivate: Devre dışı bırak
+  delete: Sil
   delete_account:
-    are_you_sure: Hesabınızı gerçekten silmek istediğinizden emin olmak istiyoruz. Hesabınızı ve pull request'leriniz bu site üzerinden silinecektir.
-    cancel: Fikrimi değiştirdim, beni geri al!
-    confirm: Silimi onayla
-    email_preferences_link: email özellikleri
-    notification_info: email bildirimlerini almak istemiyorsanız  %{email_preferences_link} den email ayarlarını değiştiriniz.
-    title: Hesabı sil
+    are_you_sure: Hesabınızı gerçekten silmek istediğinizden emin olmak istedik. Bu işlem profilinizi ve tüm katkılarınızı siteden kaldırır; ancak önerdiğiniz projeler kalır.
+    cancel: Fikrimi değiştirdim, beni geri götür!
+    confirm: Silmeyi Onayla
+    email_preferences_link: e-posta tercihlerinizi
+    notification_info: Yalnızca e-posta bildirimlerini almayı bırakmak istiyorsanız %{email_preferences_link} değiştirebilirsiniz.
+    title: Hesabını sil
   edit: Düzenle
-  email_preferences_link: Email preferences link
+  email_preferences_link: E-posta tercihleri bağlantısı
   events:
     admin:
-      search: Search by GitHub repository
-      title: Manage Projects
-    details: You don’t have to hack alone this Christmas! Host a 24 Pull Requests hack event at your company, technology meetup, or in your local community. Or you can join a hack event and code together.
+      search: GitHub deposuna göre ara
+      title: Projeleri Yönet
+    details: Bu yılbaşında tek başına kod yazmak zorunda değilsin! Şirketinde, bir teknoloji buluşmasında ya da yerel topluluğunda bir 24 Pull Requests hack etkinliği düzenle. Ya da bir hack etkinliğine katılıp birlikte kod yaz.
     edit:
-      title: Edit Event
+      title: Etkinliği Düzenle
     index:
-      host_an_event: Host an event
-      no_upcoming_events: No upcoming events
-      past_24_pull_requests_events: Past 24 Pull Requests Events
-      show_past_24_pull_requests_events: Show Past 24 Pull Requests Events
+      host_an_event: Etkinlik düzenle
+      no_upcoming_events: Yaklaşan etkinlik yok
+      past_24_pull_requests_events: Geçmiş 24 Pull Requests Etkinlikleri
+      show_past_24_pull_requests_events: Geçmiş 24 Pull Requests Etkinliklerini Göster
     new:
       form:
-        description: Description
-        description_placeholder: Give a little description of the group and event
-        location: Location
-        location_placeholder: e.g. Bristol, UK
-        map: Location marker
-        name: Event name
-        name_placeholder: Bristol Ruby Group Pull-request-a-thon
-        start_time: When
+        description: Açıklama
+        description_placeholder: Grup ve etkinlik hakkında kısa bir açıklama yazın
+        location: Konum
+        location_placeholder: örn. İstanbul, Türkiye
+        map: Konum işareti
+        name: Etkinlik adı
+        name_placeholder: İstanbul Ruby Grubu Pull Request Maratonu
+        start_time: Ne zaman
         url: URL
-        url_placeholder: Your event page / registration
-      title: Host a 24 Pull Requests event
+        url_placeholder: Etkinlik sayfanız / kayıt bağlantısı
+      title: Bir 24 Pull Requests etkinliği düzenle
     notice:
-      destroy_success: Event removed successfully!
-      edit_success: Event updated successfully!
-      new_success: Event created successfully!
-      not_authorized: You can only edit events that you have created
-      not_logged_in: You must be logged in to create or edit events
-    save_event: Save event
+      destroy_success: Etkinlik başarıyla kaldırıldı!
+      edit_success: Etkinlik başarıyla güncellendi!
+      new_success: Etkinlik başarıyla oluşturuldu!
+      not_authorized: Yalnızca kendi oluşturduğunuz etkinlikleri düzenleyebilirsiniz
+      not_logged_in: Etkinlik oluşturmak veya düzenlemek için giriş yapmalısınız
+    save_event: Etkinliği kaydet
     show:
-      confirm_destroy: Are you sure you want to remove this event?
-      destroy_event: Remove event
-      edit_event: Edit event
-      view_event_details: View event details
-    title: Events
-  everything: Herşey
+      confirm_destroy: Bu etkinliği kaldırmak istediğinizden emin misiniz?
+      destroy_event: Etkinliği kaldır
+      edit_event: Etkinliği düzenle
+      view_event_details: Etkinlik ayrıntılarını gör
+    title: Etkinlikler
+  everything: Her şey
   exempli_gratia: örn.
-  featured_projects: Featured Projects
-  follow_user: "@%{twitter} hesabını takip edin."
+  featured_projects: Öne Çıkan Projeler
+  follow_user: "@%{twitter} hesabını takip et"
   gifts:
-    calendar_link: Genel takvim
-    description: Buradan pull request'lerini yönetebilir ve seçebilirsin &amp; "24 Pull Requests".
+    calendar_link: herkese açık takviminde
+    description: Buradan katkılarını yönetebilir, kendi “24 Pull Requests” setini seçip düzenleyebilirsin.
     form:
       date: Tarih
       gift_it: Hediye et!
-      pull_requests: Contributions
-      tweet: Hediyen hakkında Tweet at!
-    give: Sevdiğin bir proje hakkında hediye gönder.
-    link_twitter: Link Twitter account
-    link_twitter_desc: Want to share information about 24 Pull Requests and your gifts? %{link_twitter} and gift some code to open-source projects.
-    no_pull_requests: You don’t have any pull-requests
-    none: Henüz bir hediye gönderilmedi.
-    title: Hediye Edilmiş Kod
-    view_your_gifts: Bütün hedilerin bu takvimde görülecek %{calendar_link}.
-  happy_holidays: Happy Holidays
+      pull_requests: Katkılar
+      tweet: Hediyen hakkında tweet at!
+    give: Sevdiğin bir projeye anlamlı bir hediye ver
+    link_twitter: Twitter hesabını bağla
+    link_twitter_desc: 24 Pull Requests ve hediyelerin hakkında paylaşım yapmak ister misin? %{link_twitter} ve açık kaynak projelere kod hediye et.
+    no_pull_requests: Hiç pull request'in yok
+    none: Henüz hiçbir şey hediye edilmedi.
+    title: Hediye Edilen Kod
+    view_your_gifts: Tüm hediyelerin %{calendar_link} gösterilecek.
+  guidelines:
+    explanations:
+      ai_tools: Bazı projeler yapay zekâ destekli katkıları memnuniyetle karşılar, bazıları reddeder, bazıları da bunun belirtilmesini ister. Her projenin politikasına uyun ve gerektiğinde yapay zekâ kullandığınızı belirtin. Üretilen kod dahil gönderdiğiniz her şeyden siz sorumlusunuz ve onu açıklayabiliyor olmalısınız. Pull request'i açmadan önce değişikliği kendiniz okuyun ve çalıştırın.
+      assignment: '"Lütfen bunu bana atayın" yorumu issue''ya gürültü ekler; proje sorumluları da projede daha önce görmedikleri birine iş atamaya genellikle isteksizdir. Issue katkıya açıksa, onu çözen açık bir pull request olup olmadığına bakın; yoksa kendi pull request''inizi açın.'
+      context: Fikrinizin daha önce tartışılıp tartışılmadığını ve projenin yönüne uyup uymadığını kontrol edin. Bazı projeler pull request göndermeden önce öneriyi bir issue'da tartışmanızı ister; bazıları ise doğrudan pull request'leri memnuniyetle karşılar. Projenin yönlendirmesine uyun. "help wanted" gibi katkıcılar için etiketlenmiş issue'lar genellikle önceden sormadan üstlenilebilir.
+      other_contributions: Bildirilmiş bir hatayı yeniden üretmek, pull request incelemek, soruları yanıtlamak, bir sürüm adayını test etmek ve bir proje sorumlusuna sponsor olmak da projeye yardımcı olur. Bunların her biri pull request'lerin yanında panelinize kaydedilebilir.
+      review: Proje sorumluları gerçek sorunları çözen, iyi araştırılmış katkıları takdir eder. Bir değişikliği incelemek zaman alır; bu yüzden her projede tek bir açık pull request tutun, birleştirilmesini ya da kapatılmasını bekleyin ve aldığınız geri bildirimi bir sonrakinde kullanın. Değişikliklerinizi test edin, CI hatalarına ve inceleme yorumlarına yanıt verin.
+      waiting: Proje önce öneriyi tartışmanızı istiyorsa, çalışmaya başlamadan önce yanıt bekleyin. Proje sorumluları tatil döneminde yanıt vermek için haftalarca zaman alabilir; sabırlı ve nazik olun, kararlarına saygı gösterin. Bir pull request, açtığınız günden itibaren panelinizde sayılır; bu yüzden Noel'den önce birleştirilmesi için acele etmenize gerek yok.
+    intro: Çoğu açık kaynak projeyle birkaç kişi ilgilenir; bunların çoğu da işi, iş ve aile hayatının arasına sıkıştıran gönüllülerdir. Zamanları ve ilgileri değerlidir; gönderdiğiniz her şeyi okumak birinin akşamından bir parça alır.
+    items:
+      agree_first: Kod yazmadan önce projenin yönünü ve mevcut issue'ları araştırın, önerilerin önce tartışılması gerekip gerekmediğini kontrol edin.
+      ai_tools: Her projenin yapay zekâ politikasına uyun, gerektiğinde kullanımı belirtin ve gönderdiğiniz tüm kodu açıklayabildiğinizden emin olun.
+      one_pull_request: Her projede aynı anda yalnızca bir açık pull request tutun.
+      patient: Sabırlı ve nazik olun; sonuç ne olursa olsun proje sorumlusunun kararına saygı gösterin.
+      projects_you_use: Zaten kullandığınız projelerle başlayın.
+      read_rules: Başlamadan önce projenin katkı rehberini, güvenlik politikasını, davranış kurallarını ve yapay zekâ politikasını okuyun ve bunlara uyun.
+      small_tested: Projeyi kullananlara yardımcı olan anlamlı ve test edilmiş değişikliklere öncelik verin; CI kontrollerine ve inceleme geri bildirimlerine yanıt verin.
+    request: Proje sorumluları 24 Pull Requests'e kaydolmadı ve çoğunun zaten zamanının yettiğinden fazla incelemesi gereken iş var. Lütfen buna saygı gösterin ve her katkınızı almaktan memnun olacakları bir şey haline getirin.
+    title: Proje sorumlularına saygı
+    ways_to_contribute: Katkıda bulunmanın yolları
+  happy_holidays: Mutlu Yıllar
   homepage:
-    about: Bütün bunlar ne için?
-    about_text: "<p>24 Pull Requests, dünyadaki bütün geliştiricileri Aralık ayından Noel'e teşvik etmek için oluşmuş yıllık bir girişimdir.</p> <p>Bu site projelere pull request'lerinizin neden, nasıl ve nereye göndereceliğine yardımcı olur. </p><p>GitHub hesabınız ile giriş yapın ve sizlerin bütün pull request'lerinizi izleyelim ve sizler için üzerinde çalışabileceğeniz projeler önerelim.</p>"
-    description: Noel için küçük kod parçaları hediye etmek.
+    about: Bu iş ne hakkında?
+    about_text: "<p>24 Pull Requests, dünyanın dört bir yanındaki katkıcıları 1 Aralık ile 24 Aralık arasında 24 pull request göndermeye teşvik eden yıllık bir girişimdir.</p> <p>Bu site, katkılarınızı neden, nasıl ve nereye göndereceğinizi göstererek projeyi tanıtmak için var.</p><p>GitHub hesabınızla giriş yapın; tüm katkılarınızı takip edip öne çıkaralım ve üzerinde çalışabileceğiniz projeler önerelim.</p>"
+    description: Yılbaşında açık kaynağa karşılık vermek
     event:
-      description: This year we are encouraging organisers around the world to hold 24 Pull Requests hack events. Get involved this Christmas.
-      host_an_event: Host an event
-      title: Events
-      view_events: View events
-    give_to_open_source: Bütün yıl açık kaynak kodlu projeleri kullanmaktan faydalanabilirsiniz. Şimdi bu projelerin destekcilerine teşekkür etme zamanı ve küçük bir kuşun bana dediğine göre onlar pull request'leri kabul etmekten mutluluk duyacaklar!
-    greeting: Bu sezon
+      description: Bu yıl dünyanın dört bir yanındaki organizatörleri 24 Pull Requests hack etkinlikleri düzenlemeye teşvik ediyoruz. Bu yılbaşı sen de katıl.
+      host_an_event: Etkinlik düzenle
+      title: Etkinlikler
+      view_events: Etkinlikleri gör
+    give_to_open_source: Bütün yıl açık kaynak projelerden faydalandın. Şimdi bu projelerin sorumlularına teşekkür etme zamanı; kulağımıza çalınanlara göre katkı almaya bayılıyorlar!
+    greeting: Yılbaşı ruhu
     involved:
-      contributing_path: özel sayfa
-      description: 'Açık kaynak bir porjeye dahil olmanın bir çok yolu vardır: dökümantasyon içeriklerini geliştirmek, mevcut sorun ve bugları düzeltmek, kod kalitesini ve testlerin kapmasımını arttırmak ya da olmayan bir özellik eklemek.'
-      take_a_look: "Eğer açık kaynak kodda yeniyseniz, bir göz atın. %{contributing_path}."
-      title: Dahil olmak
-    join_the_chat: Gitter de konuşmalara dahil olun %{link_to_chat}
-    login_with_github: Log in with GitHub
+      contributing_path: İşte başlangıç rehberimiz
+      description: 'Bir açık kaynak projeye dahil olmanın pek çok yolu var: dokümantasyonu, tasarımları ya da mevcut kodu iyileştirmek, diğer kullanıcılara destek olmak, issue ve hataları düzeltmek, yeniden üretmek ya da sınıflandırmak veya eksik özellikleri eklemek.'
+      take_a_look: Açık kaynakta yeni misin? %{contributing_path}.
+      title: Dahil ol
+    join_the_chat: Gitter'daki sohbete katıl, %{link_to_chat}.
+    login_with_github: GitHub ile giriş yap
     profile:
-      description: Açık kaynak projelere katılmak, topluluk içinde profilinizin oluşması ve CVnizi geliştirmeniz için iyi bir yoldur.
-      getting_started: Küçük katılımlar bir projeyi değerli yapabilir. Projelere katılım başlatmak gerçekten kolaydır.
-      title: Profilinizi Oluşturun
-    q_n_a: Sorular & Cevaplar
+      description: Açık kaynak projelere katkıda bulunmak, toplulukta profilini oluşturmanın ve CV'ni güçlendirmenin de harika bir yoludur.
+      getting_started: Başlamak gerçekten çok kolay. Küçük katkılar bile bir proje için çok değerli olabilir.
+      title: Profilini oluştur
+    q_n_a: Sorular ve Cevaplar
     title: 24 Pull Requests
-  how_to_contribute: Nasıl katılım olabilir?
+  how_to_contribute: Nasıl katkıda bulunulur?
   information:
-    codetriage: CodeTriage ile bir açık kaynak önerin. Daha derine inmek için favori kod deponuzdan günlük olarak bir konuya yardımcı olun, bağlı olduğunuz kodu daha fazla öğrenin.
-    get_ready: "%{year} yılında tekrar yaptığımızda 24 Pull Requests için hazır olun!"
-    happy_holidays_see_you: Happy Holidays and see you all next year when we do it all again!
-    help_open_source: Bu arada bir projeye dahil olmak ister misiniz? Diğer başarılı girişimleri kontrol edin!
-    last_year_stats: "%{year} yılında 24 günün üzerinde, <b>%{contributors}</b> geliştirici kayıt oldu. <b>%{projects}</b> farklı açık kaynak projesine <b>%{pull_requests}</b> pull requests yapıldı."
-    title: 24 Pull Requests %{year} yılında üzerimizde
+    codetriage: CodeTriage ile açık kaynağa her seferinde bir issue ile karşılık ver. Favori deponuzdan her gün bir issue alırsın; böylece daha derine iner, daha çok öğrenir ve kullandığın kodla bağını korursun.
+    get_ready: Her şeyi yeniden yapacağımız 24 Pull Requests %{year} için hazır ol!
+    happy_holidays_see_you: Mutlu yıllar, her şeyi yeniden yapacağımız gelecek yıl görüşmek üzere!
+    help_open_source: 'Bu arada açık kaynak projelere yardım etmek ister misin? Şu harika girişimlere göz at:'
+    last_year_stats: "%{year} yılında, 24 gün boyunca <b>%{contributors}</b> katkıcı, <b>%{projects}</b> farklı açık kaynak projeye <b>%{pull_requests}</b> katkı yaptı."
+    title: 24 Pull Requests %{year} başladı
   language:
     contributors:
-      count: "%{count} tane geliştici %{language} kullanıyor."
+      count: "%{language} kullanan %{count} katkıcı"
     projects:
-      count: "%{count} tane proje %{language} kullanıyor."
-      suggest: "%{language} projesi öner."
-    projects_count: "%{language} %{count} tane Proje"
+      count: "%{count} proje %{language} kullanıyor"
+      suggest: Bir %{language} projesi öner
+    projects_count: "%{count} %{language} Projesi"
     pull_requests:
       latest:
-        count: En son %{language} Pull Requests (toplamda %{count})
+        count: Son %{language} Katkıları (toplam %{count})
   locale:
     cs: Čeština
     de: Deutsch
@@ -235,167 +255,177 @@ tr:
     ru: Русский
     ta: தமிழ்
     th: ไทย
-    translate: Translate into your language!
+    tr: Türkçe
+    translate: Kendi diline çevir!
     uk: Українська
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
     site_name: 24 Pull Requests
     contributions:
-      edit: Edit
-      index: Contributions
-      new: New Contribution
+      edit: Düzenle
+      index: Katkılar
+      new: Yeni Katkı
     dashboards:
-      show: Dashboard
-      preferences: Preferences
+      show: Panel
+      preferences: Tercihler
     events:
-      edit: Edit
-      index: Events
-      new: New Event
+      edit: Düzenle
+      index: Etkinlikler
+      new: Yeni Etkinlik
     gifts:
-      edit: Edit Gift
-      index: Gifted Code
-      new: New Gift
+      edit: Hediyeyi Düzenle
+      index: Hediye Edilen Kod
+      new: Yeni Hediye
     organisations:
-      index: Organisations
+      index: Organizasyonlar
+    pledges:
+      show: Taahhüt
     projects:
-      edit: Edit
-      index: Projects
-      new: New Project
+      edit: Düzenle
+      index: Projeler
+      new: Yeni Proje
     static:
-      about: About
-      homepage: Home
-      humans: Humans
+      about: Hakkında
+      homepage: Ana Sayfa
+      humans: Ekip
     users:
-      index: Users
-      mergers: Mergers
-      projects: My Suggestions
-      unsubscribe: Unsubscribe
+      index: Kullanıcılar
+      mergers: Birleştirenler
+      projects: Önerilerim
+      unsubscribe: Abonelikten Çık
   more: Daha Fazla
   navigation:
-    all_projects: Bütün Projeler
-    dashboard: Kontrol Paneli
-    gifted_code: Gifted Code
-    logout: Çıkış
+    all_projects: Tüm Projeler
+    dashboard: Panel
+    gifted_code: Hediye Edilen Kod
+    logout: Çıkış Yap
     manage_projects: Projeleri Yönet
     my_suggestions: Önerilerim
-    preferences: Özellikler
+    preferences: Tercihler
     profile: Profil
-  no_suggestions: Henüz bir proje önermediniz.
+  no_suggestions: Henüz hiç proje önermedin.
   nov_reminder:
-    how_to_contribute: to find out how to contribute 24 pull requests between December 1st and December 24th. Your contributions can be tiny, as simple as fixing a typo, to something incredible. Speed up Rails. Document Express. Fix a bug that you reported.
-  open_source_yey: Açık Kaynak FTW!
-  or: yada
+    how_to_contribute: adresinden 1 Aralık ile 24 Aralık arasında nasıl 24 pull request göndereceğini öğren. Katkıların bir yazım hatasını düzeltmek kadar küçük de olabilir, inanılmaz bir şey de. Rails'i hızlandır. Express'i belgele. Kendi bildirdiğin bir hatayı düzelt.
+  open_source_yey: Yaşasın Açık Kaynak!
+  or: veya
   organisations:
     languages: Diller
     members:
       one: 1 Üye
-      other: "%{count} Üyeler"
-    pull_requests: Kullanıcılar tarafından %{count} pull request yapıldı
-    title: "%{count} organizasyon katıldı."
-  organisations_involved_desc: Invite more people from your organisation to participate.
+      other: "%{count} Üye"
+    pull_requests: Üyeler tarafından %{count} katkı yapıldı
+    title: "%{count} Organizasyon katıldı"
+  organisations_involved_desc: Organizasyonundan daha fazla kişiyi katılmaya davet et.
+  pledge:
+    agree: Bu yönergelere uyacağım ve proje sorumlularının zamanına ve ilgisine saygı göstereceğim
+    agreed: Bu yönergelere uymayı kabul ettiniz.
+    continue: Devam Et
+    must_agree: Devam etmek için lütfen kutuyu işaretleyin.
+    public_title: Katkıcı taahhüdü
+    title: Devam etmeden önce
   preferences:
-    delete: Hesabınızı silmek istiyor musunuz?
+    delete: Hesabını silmek mi istiyorsun?
     form:
       daily: Günlük
-      email: Email
-      email_frequency: Email Sıklığı
-      never: Hiç bir zaman
+      email: E-posta
+      email_frequency: E-posta Sıklığı
+      never: Hiçbir zaman
       weekly: Haftalık
-    frequency_message: Seçtiğiniz sıklıkta proje bitene kadar sizlere projeleri göndereceğiz ve geliştirilmesi düşünülen projeler önereceğiz. Kişisel ayarlarınızı değişterebilir, GitHub hesabınızı değiştirebilirsiniz. Aynı zamanda bildiğiniz programlama dillerinizi işaretleyip, projeleri takip edebilirsiniz.
+    frequency_message: Seçtiğin sıklıkta, etkinlik bitene kadar katkıda bulunmayı düşünebileceğin önerilen projeleri öne çıkaran faydalı e-postalar göndereceğiz. Ek olarak, önerilerimizi GitHub profilindeki depolara göre bildiğin dillere uygun şekilde kişiselleştireceğiz. İstersen dillerini aşağıdan kendin de seçebilirsin.
     hint:
-      confirm_email: Size email olarak gönderilen linki onaylayınız.
-    ignore_organisations: If you regularly contribute to public repositories that you don't want to track on this site, add the organisation name here. You can add multiple organisations separated by commas. This can be useful if you code in the open at work, or maintain an open source repository yourself.
-    ignored_organisations: Ignored organisations
-    information: Daha sonra email ayarlarınızı değiştirebilirsiniz.
-    languages: Hangi programlama dillerini biliyorsunuz?
-    remove: Hesabı Kaldır
-    save: Save
+      confirm_email: Lütfen size gönderdiğimiz bağlantıyı kullanarak e-posta adresinizi doğrulayın.
+    ignore_organisations: Bu sitede takip edilmesini istemediğin herkese açık depolara düzenli olarak katkıda bulunuyorsan, organizasyon adını buraya ekle. Birden fazla organizasyonu virgülle ayırarak ekleyebilirsin. İş yerinde açık kod yazıyorsan ya da kendin bir açık kaynak depo yönetiyorsan bu işine yarayabilir.
+    ignored_organisations: Yok sayılan organizasyonlar
+    information: E-posta tercihlerini daha sonra istediğin zaman değiştirebilirsin.
+    languages: Hangi dilleri tercih ediyorsun?
+    remove: Twitter Hesabının Bağlantısını Kaldır
+    save: Kaydet
     save_and_continue: Kaydet ve Devam Et
-    setup_help: To get started with 24 Pull Requests, please first fill up the following form.
-    time_zone: Time Zone
-    time_zone_message: To correctly display your pull requests, please choose a time zone.
-    title: Kişisel Özelliklerini Ayarla
+    setup_help: 24 Pull Requests'e başlamak için lütfen önce aşağıdaki formu doldur.
+    time_zone: Saat Dilimi
+    time_zone_message: Pull request'lerini doğru gösterebilmemiz için lütfen bir saat dilimi seç.
+    title: Kişisel tercihlerini ayarla
     twitter: Twitter Hesabı
-  preferred_languages: Tercih edilen programlama dilleri
+  preferred_languages: Tercih Edilen Diller
   projects:
     admin:
-      search: GitHub deposunda ara.
-      title: Projeleri Yönelt
-    claim: Önerdiğiniz projeler listede yok mu? Yayınlanmasını talep edin!
-    contributing: Contributing Guide
+      search: GitHub deposuna göre ara
+      title: Projeleri Yönet
+    claim: Önerdiğin projelerden listede olmayan var mı? Sahiplen!
+    contributing: Katkı Rehberi
     edit:
-      title: Öneri Düzenle
+      title: Öneriyi Düzenle
     filter_by_language: 'Dile göre filtrele:'
     for_you: Senin için önerilenler
-    help_out: Bir projeye katkı yapabileceğinizi düşünmüyor musunuz? Sizin için süper projeler sunalım.
+    help_out: Katkıda bulunacak bir proje aklına gelmiyor mu? Katkılarını çok sevecek harika açık kaynak projelerden bir liste derledik.
     new:
       form:
-        github_url: GitHub Linki
-        main_language: Temel Dil
+        github_url: GitHub URL'si
+        main_language: Ana dil
         project_name: Proje Adı
-        submit_project: Proje yükle
+        submit_project: Projeyi Gönder
         summary: Özet
-      info: One of the ways we encourage participation in the open source community is by letting users know what popular projects might be worth contributing to. We've selected our favorites, but we're always open to suggestions. Have some ideas? Share them below!
-      issue_link_text: Bir konu öner
-      suggestion: Have a suggestion for this project? We're all ears! If there's something you'd like fixed, feel free to %{issue_link}.
-      title: Bir proje öner
+      info: Açık kaynak topluluğuna katılımı teşvik etmenin yollarından biri, kullanıcılara hangi popüler projelere katkıda bulunmaya değer olduğunu göstermek. Favorilerimizi seçtik ama önerilere her zaman açığız. Fikirlerin mi var? Aşağıda paylaş!
+      issue_link_text: bir issue önerebilirsin
+      suggestion: Bu proje için bir önerin mi var? Dinliyoruz! Düzeltilmesini istediğin bir şey varsa çekinmeden %{issue_link}.
+      title: Bir Proje Öner
     show:
-      contributors: Contributors (%{count})
-      details: Project details
-      last_scored: Last scored
-      no_pull_requests: No contributions to this project have been tracked yet.
-      pull_requests: Pull requests (%{count})
-      score: 'Contribulator score: %{score}'
-      view_on_github: View on GitHub
-    suggest: Bu dilde henüz bir proje yok, acaba neden %{suggest_link}?
-    suggest_link_text: Bir tane öner
-    suggest_new: Proje önerebilir ya da listeye ekleyebilirsin. Kendi projen varsa yardım almak için öneri yapabilirsin.
+      contributors: Katkıda Bulunanlar (%{count})
+      details: Proje ayrıntıları
+      last_scored: Son puanlama
+      no_pull_requests: Bu projeye yapılan hiçbir katkı henüz takip edilmedi.
+      pull_requests: Pull request'ler (%{count})
+      score: 'Contribulator puanı: %{score}'
+      view_on_github: GitHub'da gör
+    suggest: Bu dil için henüz proje yok, neden %{suggest_link}?
+    suggest_link_text: bir tane önermiyorsun
+    suggest_new: Listeye eklenmesi gereken projeler önerebilir ya da yardım almak istediğin kendi projeni ekleyebilirsin.
     suggestion:
-      edit: Önerileri Düzenle
+      edit: Öneriyi Düzenle
       update: Projeyi Güncelle
   pull_request:
     download:
-      tooltip: Pull request'leri genellikle her saat kontrol ederiz, fakat çok istiyorsan şimdi kontrol edebilirsiniz.
-    twitter_message: 'Az önce https://24pullrequests.com ''a pull request gönderdim, buradan bakabilirsin: %{issue_url}'
+      tooltip: Pull request'leri genellikle saatte bir kontrol ederiz ama istersen şimdi kontrol edebilirsin.
+    twitter_message: 'https://24pullrequests.com için bir açık kaynak katkısı hediye ettim, göz at: %{issue_url}'
   pull_requests:
-    count: "%{count} tane Pull Request yapıldı!"
+    count: Şimdiye kadar %{count} katkı yapıldı!
     language:
-      count: "%{count} tane %{language} dilinde Pull Request yapıldı!"
+      count: "%{language} dilinde şimdiye kadar %{count} katkı yapıldı!"
     empty:
-      description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
-      link: find a project
-      title: No contributions yet this year!
+      description_html: 1 Aralık ile 24 Aralık arasında yapılan katkılar takip edilir edilmez burada görünecek. O zaman tekrar bak ya da hazırlanmak için %{link}.
+      link: bir proje bul
+      title: Bu yıl henüz katkı yok!
     latest:
-      count: Latest Pull Requests (%{count} total)
-  reactivate: Reactivate
+      count: Son Katkılar (toplam %{count})
+  reactivate: Yeniden etkinleştir
   search: Ara
-  sponsored_by: Sponsorluk
-  sponsors: Sponsors
-  suggest_project: Proje Öner
+  sponsored_by: Sponsorlar
+  sponsors: Sponsorlar
+  suggest_project: Proje öner
   suggested_projects: Önerilen Projeler
   suggestions:
     title: Önerilerim
   twitter:
-    account_linked: Twitter hesabınız bağlandı! Bir pull request yapıtığız zaman bir tweet atacağız.
-    account_removed: Twitter hesabınız kaldırıldı.
-    auth_failed: Authorization has failed.
+    account_linked: Twitter hesabın bağlandı! Her katkı yaptığında bir tweet paylaşacağız.
+    account_removed: Twitter hesabın kaldırıldı.
+    auth_failed: Yetkilendirme başarısız oldu.
     link_account:
-      text: Twitter hesabınızı bağlayın.
-      tooltip: Eğer Twitter hesabınızı bağlarsanız, Bir pull request yapıtığız zaman bir tweet atacağız!
+      text: Twitter Hesabını Bağla
+      tooltip: Twitter hesabını bağlarsan, her katkı yaptığında bir tweet paylaşacağız!
   unsubscribe:
-    invalid_token: Invalid subscription token
-    login: GitHub username or email address
-    success: You have successfully unsubscribed from our mailing list.
-    title: Unsubscribe From Our Mailing List
-    unsubscribe: Unsubscribe
+    invalid_token: Geçersiz abonelik anahtarı
+    login: GitHub kullanıcı adı veya e-posta adresi
+    success: E-posta listemizden başarıyla çıktınız.
+    title: E-posta Listemizden Çık
+    unsubscribe: Abonelikten çık
   user:
     contribution_count:
-      one: "%{user} has made %{count} pull request so far in Christmas %{year}"
-      other: "%{user} has made %{count} pull requests so far in Christmas %{year}"
-    no_current_pr_message: "%{user} has gifted no contributions this year. <a href='https://github.com/24pullrequests/24pullrequests/blob/main/CONTRIBUTING.md'>Can we help you get started?</a>"
-    organisations: "... üyesi"
-  view_all: Hepsini Göster
-  welcome: Welcome, %{user}!
-  welcome_back: Hoşgeldin, %{user}
-  your_pull_requests: Contributions'lerin
+      one: "%{user}, %{year} yılbaşı döneminde şimdiye kadar %{count} katkı yaptı"
+      other: "%{user}, %{year} yılbaşı döneminde şimdiye kadar %{count} katkı yaptı"
+    no_current_pr_message: "%{user} bu yıl henüz hiç katkı hediye etmedi. <a href='https://github.com/24pullrequests/24pullrequests/blob/main/CONTRIBUTING.md'>Başlamana yardım edelim mi?</a>"
+    organisations: Üyesi olduğu...
+  view_all: Tümünü Gör
+  welcome: Hoş geldin, %{user}!
+  welcome_back: Tekrar hoş geldin, %{user}
+  your_pull_requests: Katkıların
