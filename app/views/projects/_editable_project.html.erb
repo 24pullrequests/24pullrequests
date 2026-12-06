@@ -11,12 +11,12 @@
           class: 'btn btn-info pull-right' %>
         <%= link_to t("delete"), path_for_project(project, admin),
           method: :delete,
-          data: { confirm: 'Are you sure you want to delete this project?' },
+          data: { confirm: t("projects.confirm_delete") },
           class: 'btn btn-danger pull-right' %>
       <% else %>
         <%= link_to t("deactivate"), path_for_project(project, admin),
           method: :delete,
-          data: { confirm: "Are you sure you want to deactivate this project?" },
+          data: { confirm: t("projects.confirm_deactivate") },
           class: 'btn btn-danger pull-right'%>
       <% end %>
       <%= link_to t("edit"), edit_path_for_project(project, admin), class: 'btn pull-right' %>

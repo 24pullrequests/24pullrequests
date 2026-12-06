@@ -1,10 +1,9 @@
 <div style="text-align:center;">
   <%= image_tag 'sad_tree.png' %>
-  <h1>Nothing found</h1>
+  <h1><%= t("error_pages.not_found.title") %></h1>
   <p>
-    Still lost?
-    <%= link_to 'Go back to the home page', root_url %>
-    or email us at
-    <a href="mailto:info@24pullrequests.com">info@24pullrequests.com</a>
+    <%= t("error_pages.not_found.body_html",
+          home_link: link_to(t("error_pages.home_link"), root_url),
+          email: mail_to("info@24pullrequests.com")) %>
   </p>
 </div>

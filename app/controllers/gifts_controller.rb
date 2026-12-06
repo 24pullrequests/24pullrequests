@@ -45,7 +45,7 @@ class GiftsController < ApplicationController
   def destroy
     gift.destroy
 
-    redirect_to user_path(current_user), alert: 'Gift removed'
+    redirect_to user_path(current_user), alert: t('notices.gift_removed')
   end
 
   private
@@ -60,7 +60,7 @@ class GiftsController < ApplicationController
   end
 
   def gift_given
-    redirect_to gifts_path, notice: 'Your code has been gifted.'
+    redirect_to gifts_path, notice: t('notices.gifted')
   end
 
   def gift_failed(gift)
