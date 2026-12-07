@@ -33,6 +33,8 @@ en:
           attributes:
             contribution:
               already_gifted: 'you can only gift each contribution once!'
+            date:
+              taken: 'you only need one gift per day. Save it for tomorrow!'
         project:
           attributes:
             github_url:

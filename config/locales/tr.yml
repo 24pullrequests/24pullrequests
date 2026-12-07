@@ -33,6 +33,8 @@ tr:
           attributes:
             contribution:
               already_gifted: 'her katkıyı yalnızca bir kez hediye edebilirsin!'
+            date:
+              taken: 'günde yalnızca bir hediye yeterli. Bunu yarına sakla!'
         project:
           attributes:
             github_url:

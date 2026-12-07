@@ -35,6 +35,20 @@ describe Gift, type: :model do
     end
   end
 
+  describe '.format_gift_date' do
+    {
+      en: 'December 5th',
+      tr: '5 Aralık',
+      el: '05 Δεκ',
+      de: '5. Dez',
+      pt_br: 'December 5th'
+    }.each do |locale, expected|
+      it "formats the date for the #{locale} locale" do
+        expect(I18n.with_locale(locale) { described_class.format_gift_date(Date.new(2015, 12, 5)) }).to eq expected
+      end
+    end
+  end
+
   describe '.to_param' do
     subject { gift.to_param }
     it { is_expected.to eq gift.date.to_s }

@@ -52,6 +52,3 @@
   </div>
 </footer>
 <%= javascript_include_tag "application" %>
-<%= javascript_tag do %>
-  $.extend($.timeago.settings.strings, <%= raw t("timeago").to_json %>);
-<% end %>
