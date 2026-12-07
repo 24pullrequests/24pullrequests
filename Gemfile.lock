@@ -318,7 +318,7 @@ GEM
     public_suffix (7.1.0)
     puma (8.1.4)
       nio4r (~> 2.0)
-    rabl (0.19.1)
+    rabl (0.19.2)
       activesupport (>= 6.1)
     racc (1.8.1)
     rack (3.2.9)
