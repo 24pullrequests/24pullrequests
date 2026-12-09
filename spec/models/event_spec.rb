@@ -65,7 +65,7 @@ describe Event, type: :model do
 
     {
       tr: '01 Aralık 2015 Salı, 15:30',
-      el: 'Τρίτη 01 Δεκέμβριος 2015 15:30',
+      el: 'Τρίτη 01 Δεκεμβρίου 2015 15:30',
       de: 'Dienstag, 01. Dezember 2015, 15:30 Uhr',
       pt_br: 'Tuesday 01 December 2015 at 03:30PM'
     }.each do |locale, expected|
