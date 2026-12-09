@@ -5,9 +5,7 @@ class Event < ApplicationRecord
   validate :validate_start_time_is_in_range, if: :start_time
   validate :validate_start_time_is_not_in_the_past, if: :start_time
 
-  # Use the locale's own event format, then its rails-i18n long format.
-  # Locales rails-i18n names differently (pt_br, zh_Hans, zh_Hant) have
-  # neither, so they keep the English pattern.
+  # pt_br, zh_Hans and zh_Hant have no rails-i18n formats and keep the English pattern
   def formatted_date
     if I18n.exists?('time.formats.event', locale: I18n.locale, fallback: false)
       I18n.l(start_time, format: :event).squish

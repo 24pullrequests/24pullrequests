@@ -36,8 +36,6 @@ class Gift < ApplicationRecord
     @default_date.call
   end
 
-  # Same lookup order as Event#formatted_date: the locale's gift format,
-  # then its rails-i18n short format, then the English pattern.
   def self.format_gift_date(date)
     if I18n.locale != :en && I18n.exists?('date.formats.gift', locale: I18n.locale, fallback: false)
       I18n.l(date, format: :gift).squish
