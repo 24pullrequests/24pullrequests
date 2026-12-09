@@ -4,7 +4,7 @@ ruby '4.0.10'
 gem 'rails', '8.1.4.1'
 
 gem 'jquery-rails'
-gem 'pg', '~> 1.7.0'
+gem 'pg', '~> 1.7.1'
 gem 'omniauth', '~> 2.4'
 gem 'omniauth-github'
 gem 'oauth2', '>= 2.0.22'
