@@ -29,6 +29,21 @@ en:
             start_time:
               in_past: Events cannot be created in the past
               not_in_range: Events can only be created between December 1st and 24th
+        gift:
+          attributes:
+            contribution:
+              already_gifted: 'you can only gift each contribution once!'
+            date:
+              taken: 'you only need one gift per day. Save it for tomorrow!'
+        project:
+          attributes:
+            github_url:
+              invalid_github_url: 'Enter a valid GitHub URL.'
+              taken: 'Project has already been suggested.'
+            homepage:
+              invalid_url: 'Enter a valid URL.'
+            main_language:
+              not_a_language: 'must be a programming language'
         user:
           attributes:
             email:
@@ -141,6 +156,9 @@ en:
     tweet_progress:
       one: I’ve made 1 contribution in December! Join me in giving back to open source with @24pullrequests.
       other: I’ve made %{count} contributions in December! Join me in giving back to open source with @24pullrequests.
+  date:
+    formats:
+      gift: '%B %-d'
   deactivate: Deactivate
   delete: Delete
   delete_account:
@@ -424,6 +442,12 @@ en:
     autofill:
       already_suggested: Repository already suggested
       button: Fill out the form from the github repo
+      errors:
+        bad_credentials: 'Bad credentials'
+        invalid_repository: 'Invalid repository'
+        not_found: 'Repo not found'
+        rate_limited: 'Too many requests'
+        repository_blocked: 'Repository access blocked'
       loading: Loading...
     claim: Are any of the projects you suggested not listed? Claim them!
     confirm_deactivate: Are you sure you want to deactivate this project?
@@ -485,6 +509,23 @@ en:
   suggested_projects: Suggested Projects
   suggestions:
     title: My Suggestions
+  time:
+    formats:
+      event: '%A %d %B %Y at %I:%M%p'
+  timeago:
+    day: 'a day'
+    days: '%d days'
+    hour: 'about an hour'
+    hours: 'about %d hours'
+    minute: 'about a minute'
+    minutes: '%d minutes'
+    month: 'about a month'
+    months: '%d months'
+    seconds: 'less than a minute'
+    suffixAgo: 'ago'
+    suffixFromNow: 'from now'
+    year: 'about a year'
+    years: '%d years'
   twitter:
     account_linked: Your Twitter account has been linked! We’ll post a tweet whenever you make a contribution.
     account_removed: Your Twitter account has been removed.

@@ -8,10 +8,10 @@ class Gift < ApplicationRecord
 
   validates :user, presence: true
   validates :contribution, presence: true
-  validates :contribution, uniqueness: { message: 'you can only gift each contribution once!' }
+  validates :contribution, uniqueness: { message: :already_gifted }
   validates :date, presence:   true,
                    uniqueness: { scope:   :user_id,
-                                 message: 'you only need one gift per day. Save it for tomorrow!' },
+                                 message: :taken },
                    inclusion:  { in:      proc { Gift.giftable_dates },
                                  message: 'your gift should be for the month of December.' }
 
@@ -37,7 +37,13 @@ class Gift < ApplicationRecord
   end
 
   def self.format_gift_date(date)
-    "#{date.strftime('%B')} #{date.mday.ordinalize}"
+    if I18n.locale != :en && I18n.exists?('date.formats.gift', locale: I18n.locale, fallback: false)
+      I18n.l(date, format: :gift).squish
+    elsif I18n.locale != :en && I18n.exists?('date.formats.short', locale: I18n.locale, fallback: false)
+      I18n.l(date, format: :short).squish
+    else
+      "#{date.strftime('%B')} #{date.mday.ordinalize}"
+    end
   end
 
   def to_param

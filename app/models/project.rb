@@ -26,11 +26,11 @@ class Project < ApplicationRecord
   belongs_to :submitted_by, class_name: 'User', foreign_key: :user_id, optional: true
 
   validates :description, :github_url, :name, presence: true
-  validates :github_url, format: { with: /\Ahttps?:\/\/github.com\/[\w-]+\/[\w\.-]+(\/)?\Z/i, message: 'Enter a valid GitHub URL.' }
-  validates :github_url, uniqueness: { case_sensitive: false, message: 'Project has already been suggested.' }
-  validates :homepage, format: { with: /\Ahttps?:\/\//i, message: 'Enter a valid URL.' }, allow_blank: true
+  validates :github_url, format: { with: /\Ahttps?:\/\/github.com\/[\w-]+\/[\w\.-]+(\/)?\Z/i, message: :invalid_github_url }
+  validates :github_url, uniqueness: { case_sensitive: false }
+  validates :homepage, format: { with: /\Ahttps?:\/\//i, message: :invalid_url }, allow_blank: true
   validates_length_of :description, within: 20..200
-  validates_inclusion_of :main_language, in: LANGUAGES, message: 'must be a programming language'
+  validates_inclusion_of :main_language, in: LANGUAGES, message: :not_a_language
 
   scope :not_owner, ->(user) { where('github_url NOT ILIKE ?', "%github.com/#{user}/%") }
   scope :by_language, ->(language) { where('lower(main_language) =?', language.downcase) }

@@ -29,15 +29,15 @@ class RepoWithLabels
     # [['foo', 'bar']] when sending it in a JSON response
     response({ repository: client.repository(name).to_hash }, 200)
   rescue Octokit::InvalidRepository
-    response({ message: 'Invalid repository' }, 422)
+    response({ message: I18n.t('projects.autofill.errors.invalid_repository') }, 422)
   rescue Octokit::NotFound
-    response({ message: 'Repo not found' }, 404)
+    response({ message: I18n.t('projects.autofill.errors.not_found') }, 404)
   rescue Octokit::TooManyRequests
-    response({ message: 'Too many requests' }, 403)
+    response({ message: I18n.t('projects.autofill.errors.rate_limited') }, 403)
   rescue Octokit::Unauthorized
-    response({ message: 'Bad credentials' }, 401)
+    response({ message: I18n.t('projects.autofill.errors.bad_credentials') }, 401)
   rescue Octokit::RepositoryUnavailable
-    response({ message: 'Repository access blocked' }, 403)
+    response({ message: I18n.t('projects.autofill.errors.repository_blocked') }, 403)
   end
 
   def fetch_labels

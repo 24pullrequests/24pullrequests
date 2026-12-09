@@ -62,6 +62,18 @@ describe Event, type: :model do
       event.start_time = Time.parse('1st December 2015 15:30 GMT')
       expect(event.formatted_date).to eq 'Tuesday 01 December 2015 at 03:30PM'
     end
+
+    {
+      tr: '01 Aralık 2015 Salı, 15:30',
+      el: 'Τρίτη 01 Δεκεμβρίου 2015 15:30',
+      de: 'Dienstag, 01. Dezember 2015, 15:30 Uhr',
+      pt_br: 'Tuesday 01 December 2015 at 03:30PM'
+    }.each do |locale, expected|
+      it "should be formatted for the #{locale} locale" do
+        event.start_time = Time.parse('1st December 2015 15:30 GMT')
+        expect(I18n.with_locale(locale) { event.formatted_date }).to eq expected
+      end
+    end
   end
 
   context 'can_edit?' do

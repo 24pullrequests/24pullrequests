@@ -1,7 +1,7 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html class="no-js" lang="en" xmlns:fb="http://http://www.facebook.com/2008/fbml" xmlnsns:og="http://ogp.me/ns#">
+<html class="no-js" lang="<%= I18n.locale.to_s.tr('_', '-') %>" xmlns:fb="http://http://www.facebook.com/2008/fbml" xmlnsns:og="http://ogp.me/ns#">
   <%= render 'header' %>
-  <body>
+  <body data-timeago-strings="<%= t("timeago").to_json %>">
     <div class="container-fluid">
       <%= content_for :body_open unless content_for(:body_open).nil? %>
       <% if params[:action] == 'homepage' %>

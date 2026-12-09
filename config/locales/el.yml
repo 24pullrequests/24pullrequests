@@ -377,6 +377,9 @@ el:
   suggested_projects: Εισηγήσεις
   suggestions:
     title: Οι εισηγησεις μου
+  time:
+    formats:
+      event: '%A %d %B %Y %H:%M'
   twitter:
     account_linked: Ο λογαριασμός του twitter σου έχει συνδεθεί! Θα στέλνουμε ένα tweet κάθε φορά που ανοίγεις ένα καινούριο pull request.
     account_removed: Ο λογαριασμός του twitter σου έχει αφαιρεθεί.

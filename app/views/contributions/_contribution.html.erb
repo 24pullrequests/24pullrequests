@@ -12,15 +12,15 @@
       <% if contribution.pull_request? %>
         <%= link_to contribution.title, contribution.issue_url, :target => :_blank %>
       <% else %>
-        <%= link_to 'Contributed', contribution%>
+        <%= link_to t("contributions.show.contributed"), contribution %>
       <% end %>
       <span class="meta">
-        to
-        <% if contribution.pull_request? %>
-          <%= link_to contribution.repo_name, "https://github.com/#{contribution.repo_name}", :target => :_blank %>
-        <% else %>
-          <%= link_to_if contribution.issue_url.present?, contribution.repo_name, contribution.issue_url, :target => :_blank %>
-        <% end %>
+        <% repo_link = if contribution.pull_request?
+                         link_to contribution.repo_name, "https://github.com/#{contribution.repo_name}", :target => :_blank
+                       else
+                         link_to_if contribution.issue_url.present?, contribution.repo_name, contribution.issue_url, :target => :_blank
+                       end %>
+        <%= t("contributions.show.to_html", repo: repo_link) %>
         <small>
           <abbr class="timeago" title="<%= contribution.created_at.iso8601 %>">
             <%= contribution.created_at %>
