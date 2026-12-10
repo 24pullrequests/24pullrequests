@@ -24,7 +24,13 @@ Capybara.javascript_driver = :cuprite
 Capybara.default_max_wait_time = 10
 
 Capybara.register_driver :cuprite do |app|
-  Capybara::Cuprite::Driver.new(app, process_timeout: 30, browser_options: { 'no-sandbox': nil })
+  # WebMock cannot intercept requests made by Chrome.
+  Capybara::Cuprite::Driver.new(
+    app,
+    process_timeout: 30,
+    browser_options: { 'no-sandbox': nil },
+    url_allowlist: [%r{\Ahttps?://(?:127\.0\.0\.1|localhost|\[::1\])(?::\d+)?(?:/|\z)}]
+  )
 end
 
 # Requires supporting ruby files with custom matchers and macros, etc,
