@@ -425,6 +425,12 @@ en:
     ignore_organisations: If you regularly contribute to public repositories that you don't want to track on this site, add the organisation name here. You can add multiple organisations separated by commas. This can be useful if you code in the open at work, or maintain an open source repository yourself.
     ignored_organisations: Ignored organisations
     information: You can always change your email preferences later.
+    language_picker:
+      no_results: 'No languages match your search.'
+      placeholder: 'Search languages…'
+      remove: 'Remove %{language}'
+      search_label: 'Search languages'
+      selected: 'Selected languages'
     languages: Which languages do you prefer?
     remove: Unlink Twitter Account
     save: Save

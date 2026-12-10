@@ -88,16 +88,212 @@
   .xquery & { background-color: #2700e2 }
 }
 
-.language-checkbox {
-  padding: 4px 8px;
-  cursor: pointer;
-  white-space: nowrap;
+// Language preferences picker (dashboards/preferences)
+$picker-border: #ccc;
+$picker-focus-ring: rgba($link-color, 0.18);
+$picker-chip-background: mix($link-color, #fff, 9%);
+$picker-chip-border: mix($link-color, #fff, 28%);
+$picker-chip-text: darken($link-color, 18%);
+$picker-option-hover: mix($link-color, #fff, 6%);
 
-  input[type=checkbox] {
-    margin-right: 4px;
+.language-picker {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.language-swatch {
+  display: inline-block;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  // Languages without a GitHub colour fall back to a neutral dot.
+  background-color: #b5b5b5;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+.language-picker-field {
+  display: none;
+}
+
+.language-picker-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  &:empty {
+    display: none;
+  }
+}
+
+.language-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 2px 6px 2px 8px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: $picker-chip-text;
+  background: $picker-chip-background;
+  border: 1px solid $picker-chip-border;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 0.15s ease-out, border-color 0.15s ease-out;
+
+  svg {
+    fill: currentColor;
+    opacity: 0.6;
+    transition: opacity 0.15s ease-out;
   }
 
+  &:hover,
+  &:focus-visible {
+    background: mix($link-color, #fff, 16%);
+    border-color: $link-color;
+
+    svg {
+      opacity: 1;
+    }
+  }
+
+  &:focus-visible {
+    outline: 2px solid $link-color;
+    outline-offset: 1px;
+  }
+}
+
+.language-picker-search {
+  flex: 1 1 140px;
+  min-width: 0;
+  height: 30px;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  color: #333;
+  font-size: 16px;
+
+  &:focus {
+    outline: none;
+  }
+
+  &::placeholder {
+    color: #767676;
+  }
+}
+
+// Without JavaScript the panel is a plain scrollable checkbox list.
+.language-picker-panel {
+  max-height: 320px;
+  overflow-y: auto;
+  padding: 4px 0;
+  background: #fff;
+  border: 1px solid $picker-border;
+  border-radius: 4px;
+  scrollbar-color: $picker-chip-border transparent;
+  scrollbar-width: thin;
+}
+
+.language-picker-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 6px 14px;
+  font-weight: 400;
+  color: #333;
+  cursor: pointer;
+
   &:hover {
-    background-color: #f5f5f5;
+    background-color: $picker-option-hover;
+  }
+
+  &.is-hidden {
+    display: none;
+  }
+
+  input[type=checkbox] {
+    flex: none;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: $link-color;
+
+    &:focus-visible {
+      outline: 2px solid $link-color;
+      outline-offset: 2px;
+    }
+  }
+
+  &:has(input:checked) .language-picker-name {
+    font-weight: 600;
+  }
+
+  &:has(input:focus-visible) {
+    background-color: $picker-option-hover;
+  }
+}
+
+.language-picker-empty {
+  margin: 0;
+  padding: 10px 14px;
+  color: #6b6b6b;
+  font-size: 16px;
+}
+
+// Enhanced by language_picker.js: a search field with chips over a dropdown.
+.language-picker.is-enhanced {
+  .language-picker-field {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    min-height: 46px;
+    padding: 7px 10px;
+    background: #fff;
+    border: 1px solid $picker-border;
+    border-radius: 4px;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+    cursor: text;
+    transition: border-color 0.15s ease-out, box-shadow 0.15s ease-out;
+
+    &:focus-within {
+      border-color: $link-color;
+      box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 0 3px $picker-focus-ring;
+    }
+  }
+
+  // The panel opens in the page flow, so it never runs past the card or
+  // over the footer at the bottom of the form.
+  .language-picker-panel {
+    display: none;
+    margin-top: 6px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  }
+
+  &.is-open .language-picker-panel {
+    display: block;
+    animation: language-picker-open 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+@keyframes language-picker-open {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .language-picker.is-open .language-picker-panel {
+    animation: none;
+  }
+
+  .language-chip {
+    transition: none;
   }
 }
