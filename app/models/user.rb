@@ -195,7 +195,8 @@ class User < ApplicationRecord
     # contribution falling back to the earliest free day can't take the day a
     # later one was opened.
     sorted = unspent_contributions.sort_by(&:created_at)
-    firsts = sorted.uniq { |c| c.created_at.to_date }
+    available_dates = ungifted_dates
+    firsts = sorted.find_all { |c| available_dates.include?(c.created_at.to_date) }.uniq { |c| c.created_at.to_date }
     contributions = (firsts + (sorted - firsts)).slice(0, ungifted_dates.count)
     contributions.each do |contribution|
       new_gift(contribution: contribution).save
