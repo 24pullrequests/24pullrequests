@@ -20,8 +20,6 @@ class GiftFactory
 
   private
 
-  # Gift a contribution on the day it was opened when that day is free,
-  # otherwise on the earliest free day.
   def default_gift_date(contribution)
     opened_on = contribution&.created_at&.to_date
     return opened_on if opened_on && @user.ungifted_dates.include?(opened_on)

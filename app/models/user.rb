@@ -191,9 +191,12 @@ class User < ApplicationRecord
 
   def gift_unspent_contributions!
     return if ungifted_dates.empty?
-    # Oldest first, so a contribution that falls back to the earliest free
-    # day can't take the day an older one was opened.
-    contributions = unspent_contributions.sort_by(&:created_at).slice(0, ungifted_dates.count)
+    # The first contribution of each day goes ahead of the rest, so a second
+    # contribution falling back to the earliest free day can't take the day a
+    # later one was opened.
+    sorted = unspent_contributions.sort_by(&:created_at)
+    firsts = sorted.uniq { |c| c.created_at.to_date }
+    contributions = (firsts + (sorted - firsts)).slice(0, ungifted_dates.count)
     contributions.each do |contribution|
       new_gift(contribution: contribution).save
     end

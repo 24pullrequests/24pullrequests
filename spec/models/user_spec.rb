@@ -452,6 +452,18 @@ describe User, type: :model do
       expect(Gift.find_by(contribution: older).date).to eq(december(1))
       expect(Gift.find_by(contribution: bumped).date).to eq(december(2))
     end
+
+    it 'gifts a later day\'s first contribution before an earlier day\'s second one' do
+      first_dec1 = contribution_on(1, 9)
+      second_dec1 = contribution_on(1, 15)
+      dec2 = contribution_on(2)
+
+      user.gift_unspent_contributions!
+
+      expect(Gift.find_by(contribution: first_dec1).date).to eq(december(1))
+      expect(Gift.find_by(contribution: dec2).date).to eq(december(2))
+      expect(Gift.find_by(contribution: second_dec1).date).to eq(december(3))
+    end
   end
 
   describe '.admin?' do
