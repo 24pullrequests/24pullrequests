@@ -107,8 +107,9 @@ Test harness gotchas (read before changing time/network behavior):
 - Time is traveled for every example to `12/12/<current_year>` via Timecop.
   The app is seasonal; date-range guards will behave differently outside
   December.
-- External network calls are blocked by WebMock (localhost allowed). Specs must
-  stub HTTP calls.
+- Ruby HTTP calls to external hosts are blocked by WebMock (localhost allowed).
+  Specs must stub HTTP calls. Cuprite separately allows only loopback HTTP(S)
+  requests from Chrome; browser specs should use local fixtures for external resources.
 - DatabaseCleaner runs transactions by default and switches to truncation for
   `js: true` specs.
 - JS/system specs use Capybara + Cuprite, which requires Chrome.
