@@ -32,7 +32,9 @@
   LanguagePicker.prototype.bind = function() {
     var picker = this;
 
-    this.$search.on('focus', function() { picker.open(); });
+    // Click as well as focus: after Escape closes the list the input keeps
+    // focus, so a click is the only way the pointer can reopen it.
+    this.$search.on('focus click', function() { picker.open(); });
     this.$search.on('input', function() {
       picker.open();
       picker.filter(this.value);
@@ -117,6 +119,12 @@
 
   LanguagePicker.prototype.onSearchKeydown = function(e) {
     var $visible;
+
+    // Keys pressed while an input method editor is composing (e.g. Enter to
+    // confirm a candidate) belong to the IME, not to the picker.
+    if (e.originalEvent && (e.originalEvent.isComposing || e.originalEvent.keyCode === 229)) {
+      return;
+    }
 
     switch (e.key) {
       case 'ArrowDown':
