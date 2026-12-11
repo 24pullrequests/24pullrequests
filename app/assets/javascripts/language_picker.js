@@ -1,10 +1,4 @@
-// Searchable multi-select for the language preferences.
-//
-// The server renders every language as a real checkbox inside
-// .language-picker-panel, so the form submits exactly as before and still
-// works without JavaScript (the panel is then a plain scrollable list).
-// This script turns the panel into a dropdown below a search field and shows
-// the checked languages as removable chips.
+// Searchable dropdown with chips over the server-rendered language checkboxes.
 (function($) {
   var REMOVE_ICON = '<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false">' +
     '<path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.75.75 0 1 1 1.06 1.06L9.06 8l3.22 3.22a.75.75 0 1 1-1.06 1.06L8 9.06l-3.22 3.22a.75.75 0 0 1-1.06-1.06L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>' +
@@ -32,8 +26,7 @@
   LanguagePicker.prototype.bind = function() {
     var picker = this;
 
-    // Click as well as focus: after Escape closes the list the input keeps
-    // focus, so a click is the only way the pointer can reopen it.
+    // Click too: after Escape the input keeps focus, so focus won't fire again.
     this.$search.on('focus click', function() { picker.open(); });
     this.$search.on('input', function() {
       picker.open();
@@ -58,10 +51,7 @@
       picker.$search.trigger('focus');
     });
 
-    // Close when a click or keyboard focus leaves the picker. The panel sits
-    // in the page flow, so closing it moves the content below; waiting for
-    // the click to finish keeps it from moving the Save button away from
-    // the pointer mid-click.
+    // Close on click, not mousedown, so the Save button doesn't move mid-click.
     var pointerDown = false;
     $(document).on('mousedown.languagePicker', function() { pointerDown = true; });
     $(document).on('mouseup.languagePicker', function() {
@@ -117,11 +107,28 @@
     }).find('input[type=checkbox]');
   };
 
-  LanguagePicker.prototype.onSearchKeydown = function(e) {
-    var $visible;
+  // Exact name first, then a name starting with the query, then any substring match.
+  LanguagePicker.prototype.bestMatch = function(query) {
+    var needle = normalize(query);
+    var exact, prefix, substring;
 
-    // Keys pressed while an input method editor is composing (e.g. Enter to
-    // confirm a candidate) belong to the IME, not to the picker.
+    if (!needle) { return null; }
+
+    this.$options.not('.is-hidden').each(function() {
+      var name = normalize($(this).data('language').toString());
+      if (name === needle) { exact = this; return false; }
+      if (!prefix && name.indexOf(needle) === 0) { prefix = this; }
+      if (!substring) { substring = this; }
+    });
+
+    var option = exact || prefix || substring;
+    return option ? $(option).find('input[type=checkbox]') : null;
+  };
+
+  LanguagePicker.prototype.onSearchKeydown = function(e) {
+    var $best;
+
+    // Leave keys to the IME while it is composing.
     if (e.originalEvent && (e.originalEvent.isComposing || e.originalEvent.keyCode === 229)) {
       return;
     }
@@ -133,11 +140,10 @@
         this.visibleCheckboxes().first().trigger('focus');
         break;
       case 'Enter':
-        // Enter picks the first match instead of submitting the form.
         e.preventDefault();
-        $visible = this.visibleCheckboxes();
-        if (this.$search.val() && $visible.length) {
-          $visible.first().prop('checked', !$visible.first().prop('checked')).trigger('change');
+        $best = this.bestMatch(this.$search.val());
+        if ($best) {
+          $best.prop('checked', !$best.prop('checked')).trigger('change');
           this.$search.val('');
           this.filter('');
         }
@@ -151,7 +157,7 @@
         }
         break;
       case 'Backspace':
-        if (!this.$search.val()) {
+        if (!this.$search.val() && !(e.originalEvent && e.originalEvent.repeat)) {
           this.$chips.find('.language-chip').last().trigger('click');
         }
         break;

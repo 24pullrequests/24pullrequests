@@ -267,8 +267,7 @@ $picker-option-hover: mix($link-color, #fff, 6%);
     }
   }
 
-  // The panel opens in the page flow, so it never runs past the card or
-  // over the footer at the bottom of the form.
+  // In the page flow, so it never covers the footer below the form.
   .language-picker-panel {
     display: none;
     margin-top: 6px;
