@@ -425,6 +425,12 @@ tr:
     ignore_organisations: Bu sitede takip edilmesini istemediğin herkese açık depolara düzenli olarak katkıda bulunuyorsan, organizasyon adını buraya ekle. Birden fazla organizasyonu virgülle ayırarak ekleyebilirsin. İş yerinde açık kod yazıyorsan ya da kendin bir açık kaynak depo yönetiyorsan bu işine yarayabilir.
     ignored_organisations: Yok sayılan organizasyonlar
     information: E-posta tercihlerini daha sonra istediğin zaman değiştirebilirsin.
+    language_picker:
+      no_results: 'Aramanla eşleşen dil yok.'
+      placeholder: 'Dil ara…'
+      remove: '%{language} dilini kaldır'
+      search_label: 'Dil ara'
+      selected: 'Seçili diller'
     languages: Hangi dilleri tercih ediyorsun?
     remove: Twitter Hesabının Bağlantısını Kaldır
     save: Kaydet
