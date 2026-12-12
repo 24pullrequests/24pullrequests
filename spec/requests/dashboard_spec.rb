@@ -55,6 +55,35 @@ describe 'Dashboard', type: :request do
       click_on 'Save and Continue'
       expect(user.languages).to eq ['Ruby']
     end
+
+    context 'with the searchable picker', js: true do
+      let(:search) { find_field 'Search languages' }
+
+      it 'adds a language with Enter and removes one with its chip' do
+        search.fill_in with: 'rub'
+        search.send_keys :enter
+        expect(page).to have_css '.language-chip', exact_text: 'Ruby'
+
+        search.fill_in with: 'python'
+        search.send_keys :enter
+        expect(page).to have_css '.language-chip', exact_text: 'Python'
+
+        find('.language-chip', exact_text: 'Ruby').click
+        expect(page).not_to have_css '.language-chip', exact_text: 'Ruby'
+
+        click_on 'Save and Continue'
+        expect(page).not_to have_current_path preferences_path
+        expect(user.reload.languages).to eq ['Python']
+      end
+
+      it 'prefers an exact match over earlier substring matches on Enter' do
+        search.fill_in with: 'c'
+        search.send_keys :enter
+
+        expect(page).to have_css '.language-chip', exact_text: 'C'
+        expect(page).not_to have_css '.language-chip', exact_text: 'ActionScript'
+      end
+    end
   end
 
   describe 'ignored organisations' do
