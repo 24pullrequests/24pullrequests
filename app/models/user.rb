@@ -184,12 +184,20 @@ class User < ApplicationRecord
   end
 
   def ungifted_dates
-    Gift.giftable_dates - gifts.pluck(:date)
+    # Query rather than use the gifts association, which may be loaded and
+    # miss gifts saved since.
+    Gift.giftable_dates - Gift.where(user_id: id).pluck(:date)
   end
 
   def gift_unspent_contributions!
     return if ungifted_dates.empty?
-    contributions = unspent_contributions.slice(0, ungifted_dates.count)
+    # The first contribution of each day goes ahead of the rest, so a second
+    # contribution falling back to the earliest free day can't take the day a
+    # later one was opened.
+    sorted = unspent_contributions.sort_by(&:created_at)
+    available_dates = ungifted_dates
+    firsts = sorted.find_all { |c| available_dates.include?(c.created_at.to_date) }.uniq { |c| c.created_at.to_date }
+    contributions = (firsts + (sorted - firsts)).slice(0, ungifted_dates.count)
     contributions.each do |contribution|
       new_gift(contribution: contribution).save
     end
