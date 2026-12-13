@@ -27,7 +27,7 @@
     <% if @project.labels.any? %>
       <div class="profile-item">
         <% @project.labels.each do |label| %>
-          <div class="project-label">
+          <div class="project-label" lang="en">
             <%= octicon "tag", :height => 10 %>
             <%= link_to label.name, "https://github.com/#{@project.github_repository}/labels/#{label.name}", :target => "_blank" %>
           </div>

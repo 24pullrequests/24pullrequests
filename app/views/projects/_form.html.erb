@@ -4,7 +4,7 @@
       input_html: { data: { autofill_text: t("projects.autofill.button"), loading_text: t("projects.autofill.loading"), already_suggested_text: t("projects.autofill.already_suggested") } } %>
   <%= form.input :description, :input_html => {:rows => 5}, :label => t("projects.new.form.summary") %>
   <%= form.input :main_language, :collection => Project::LANGUAGES, :label => t("projects.new.form.main_language") %>
-  <%= form.association :labels, collection: Label.all, as: :check_boxes %>
+  <%= form.association :labels, collection: Label.all, as: :check_boxes, label: t("projects.new.form.labels") %>
   <div class="form-group">
     <div class="col-md-offset-2 col-sm-10">
       <%= form.button :submit, t("projects.new.form.submit_project") %>
