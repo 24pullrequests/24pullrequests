@@ -461,7 +461,7 @@ GEM
       unicode-display_width (>= 1.1.1, < 4)
     thor (1.5.0)
     tilt (2.10.0)
-    timecop (0.9.11)
+    timecop (0.9.12)
     timeout (0.6.1)
     tsort (0.2.0)
     typhoeus (1.8.0)
