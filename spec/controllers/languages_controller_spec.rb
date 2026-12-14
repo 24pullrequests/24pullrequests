@@ -173,4 +173,31 @@ describe LanguagesController, type: :controller do
       end
     end
   end
+
+  describe 'GET projects' do
+    let(:language) { 'Ruby' }
+    let(:inactive) { false }
+    let!(:project) { create(:project, inactive:, main_language: language) }
+
+    it 'uses the same seeded random search and pagination as the projects page' do
+      expect(ProjectSearch).to receive(:new)
+        .with(languages: [language], page: '2')
+        .and_call_original
+
+      get :projects, params: { id: language, page: '2' }
+
+      expect(response).to be_successful
+      expect(assigns(:projects).to_sql).to match(/ORDER BY random\(\)/i)
+    end
+
+    it 'lists active projects for the language' do
+      other_language = create(:project, main_language: 'JavaScript')
+      inactive_project = create(:project, inactive: true, main_language: language)
+
+      get :projects, params: { id: language }
+
+      expect(assigns(:projects)).to include(project)
+      expect(assigns(:projects)).not_to include(other_language, inactive_project)
+    end
+  end
 end
