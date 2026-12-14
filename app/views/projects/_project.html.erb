@@ -6,7 +6,7 @@
     <%= link_to project.main_language, language_path(project.main_language.downcase) %>
   </div>
   <%= link_to project.url, :target => "_blank", :title => project.github_repository, :class => "project-link" do %>
-    <span class="project-title">
+    <span class="project-title" lang="en">
       <%= project.name %>
     </span>
     <p class="js-emoji">
@@ -19,7 +19,7 @@
     <% end %>
   <% end %>
   <% project.labels.each do |label| %>
-    <div class="project-label">
+    <div class="project-label" lang="en">
       <%= octicon "tag", :height => 10 %>
       <%= link_to label.name, "https://github.com/#{project.github_repository}/labels/#{label.name}", target: "_blank" %>
     </div>

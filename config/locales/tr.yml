@@ -471,6 +471,7 @@ tr:
     new:
       form:
         github_url: GitHub URL'si
+        labels: Etiketler
         main_language: Ana dil
         project_name: Proje Adı
         submit_project: Projeyi Gönder

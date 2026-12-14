@@ -30,7 +30,7 @@
     <%= link_to project.main_language, language_path(project.main_language.downcase) %>
   </div>
   <% project.labels.each do |label| %>
-    <div class="project-label">
+    <div class="project-label" lang="en">
       <%= octicon "tag" %>
       <%= label.name %>
     </div>
