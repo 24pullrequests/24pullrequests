@@ -78,4 +78,8 @@ module ApplicationHelper
     }
     Commonmarker.to_html(str, options: options).html_safe
   end
+
+  def format_contribution_body(body)
+    simple_format truncate(body, length: 300)
+  end
 end

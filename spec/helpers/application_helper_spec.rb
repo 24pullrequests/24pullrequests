@@ -66,4 +66,17 @@ describe ApplicationHelper, type: :helper do
       expect(helper.format_markdown("Test\nNew Line\rCarriage Return")).to eql("<p>Test<br />\nNew Line<br />\nCarriage Return</p>\n")
     end
   end
+
+  describe 'profile contribution bodies' do
+    it 'renders pull request bodies as escaped text with line breaks' do
+      body = "A description\n<!-- an embedded comment -->\n<script>alert('xss')</script>"
+
+      rendered = helper.format_contribution_body(body)
+
+      expect(rendered).to include('A description')
+      expect(rendered).to include('&lt;!-- an embedded comment --&gt;')
+      expect(rendered).to include('&lt;script&gt;alert(\'xss\')&lt;/script&gt;')
+      expect(rendered).to include('<br />')
+    end
+  end
 end
