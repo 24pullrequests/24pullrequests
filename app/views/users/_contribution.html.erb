@@ -32,7 +32,7 @@
         </span>
       </h4>
       <div class="js-emoji contribution-body">
-        <%= format_contribution_body contribution.body %>
+        <%= format_markdown contribution.body.to_s.truncate(300) %>
       </div>
     </div>
     <% if contribution.can_edit?(current_user) && (not contribution.pull_request?) %>

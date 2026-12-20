@@ -124,4 +124,32 @@ describe 'Contribution', type: :request do
       should have_content "0 contributions"
     end
   end
+
+  describe 'contribution bodies' do
+    let(:user) { create :user }
+    let(:body) { "Fixes the bug\n<!-- an embedded comment -->\n[the docs](https://example.com/docs)" }
+
+    def expect_markdown_rendered
+      expect(page).to have_content 'Fixes the bug'
+      expect(page).not_to have_content 'an embedded comment'
+      expect(page).to have_link 'the docs', href: 'https://example.com/docs'
+    end
+
+    it 'renders Markdown and drops HTML comments on the profile' do
+      create :contribution, user: user, body: body
+
+      visit user_path(user)
+
+      expect_markdown_rendered
+    end
+
+    it 'renders Markdown and drops HTML comments in the shared contribution list' do
+      project = create :project, name: 'octocat/hello', github_url: 'https://github.com/octocat/hello'
+      create :contribution, user: user, body: body, repo_name: project.name
+
+      visit project_path(project)
+
+      expect_markdown_rendered
+    end
+  end
 end
