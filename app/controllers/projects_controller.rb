@@ -21,6 +21,7 @@ class ProjectsController < ApplicationController
     project_contributions = @project.contributions.publicly_visible
     @contributions = project_contributions.includes(:user).order(created_at: :desc).page(params[:page])
     @contributors = User.where(id: project_contributions.select(:user_id)).order(:nickname)
+    @score_breakdown = RepoBreakdown.new(@project.github_repository).facets
   end
 
   def new

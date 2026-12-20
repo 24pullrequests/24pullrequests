@@ -481,6 +481,20 @@ en:
       suggestion: Have a suggestion for this project? We’re all ears! If there’s something you’d like fixed, feel free to %{issue_link}.
       title: Suggest a Project
     show:
+      breakdown:
+        title: Score breakdown
+        fork: Fork
+        description: Description
+        homepage: Homepage
+        issues: Issues enabled
+        readme: README
+        changelog: Changelog
+        contributing: Contributing guide
+        license: License
+        code_of_conduct: Code of conduct
+        'yes': 'Yes'
+        'no': 'No'
+        credit_html: 'Data from %{source}, licensed CC BY-SA 4.0'
       contributors: Contributors (%{count})
       details: Project details
       last_scored: Last scored

@@ -40,6 +40,12 @@ Dir[Rails.root.join('spec/support/**/*.rb')].each { |f| require f }
 RSpec.configure do |config|
   config.infer_spec_type_from_file_location!
 
+  # Project pages read score facets from repos.ecosyste.ms. Default to a failed
+  # lookup so specs render only the stored score unless they stub a response.
+  config.before do
+    stub_request(:get, %r{\Ahttps://repos\.ecosyste\.ms/}).to_return(status: 404)
+  end
+
   # ## Mock Framework
   #
   # If you prefer to use mocha, flexmock or RR, uncomment the appropriate line:

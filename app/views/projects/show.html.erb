@@ -50,6 +50,17 @@
             <abbr class="timeago" title="<%= @project.last_scored.iso8601 %>"><%= @project.last_scored %></abbr>
           </small>
         <% end %>
+        <% if @score_breakdown.present? %>
+          <div class="score-breakdown">
+            <h4><%= t("projects.show.breakdown.title") %></h4>
+            <ul>
+              <% @score_breakdown.each do |key, value| %>
+                <li><%= t("projects.show.breakdown.#{key}") %>: <%= value ? t("projects.show.breakdown.yes") : t("projects.show.breakdown.no") %></li>
+              <% end %>
+            </ul>
+            <small><%= t("projects.show.breakdown.credit_html", source: link_to("repos.ecosyste.ms", "https://repos.ecosyste.ms", target: "_blank", rel: "noopener")) %></small>
+          </div>
+        <% end %>
       </div>
     <% end %>
   </div>
