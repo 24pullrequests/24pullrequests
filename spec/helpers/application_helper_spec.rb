@@ -66,4 +66,18 @@ describe ApplicationHelper, type: :helper do
       expect(helper.format_markdown("Test\nNew Line\rCarriage Return")).to eql("<p>Test<br />\nNew Line<br />\nCarriage Return</p>\n")
     end
   end
+
+  describe '#contribution_created_at' do
+    it 'returns an explicit UTC iso8601 timestamp' do
+      contribution = build(:contribution, created_at: Time.utc(2026, 12, 10, 15, 30, 0))
+
+      expect(helper.contribution_created_at(contribution)).to eql('2026-12-10T15:30:00Z')
+    end
+
+    it 'falls back to the current time when created_at is nil' do
+      contribution = build(:contribution, created_at: nil)
+
+      expect(helper.contribution_created_at(contribution)).to end_with('Z')
+    end
+  end
 end

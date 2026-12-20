@@ -78,4 +78,14 @@ module ApplicationHelper
     }
     Commonmarker.to_html(str, options: options).html_safe
   end
+
+  # Returns an explicit, timezone-aware UTC timestamp for contribution
+  # created_at fields. Rendered as ISO8601 with a "Z" designator so the
+  # browser (and the timeago plugin) parses it as an absolute instant rather
+  # than the viewer's local time - which is what made contributions appear
+  # "in the future" for anyone outside UTC. Falls back to the current time
+  # when the contribution has no created_at yet (e.g. a new form).
+  def contribution_created_at(contribution)
+    (contribution.created_at || Time.current).iso8601
+  end
 end
