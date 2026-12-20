@@ -116,12 +116,17 @@
       return (number < 10 ? "0" : "") + number;
     }
 
-    // Reads "2026/12/10 15:30" (picker) or "2026-12-10 15:30:00" (server).
+    // Reads "2026/12/10 15:30" (picker), "2026-12-10 15:30:00" (server) or
+    // "2026-12-10T04:30:00.000Z" (an earlier submit). A trailing Z always
+    // means UTC, whatever the utc argument says.
     function parseDateTime(value, utc) {
-      var match = /^(\d{4})[\/-](\d{1,2})[\/-](\d{1,2})[ T](\d{1,2}):(\d{2})/.exec($.trim(value || ""));
+      var trimmed = $.trim(value || "");
+      var match = /^(\d{4})[\/-](\d{1,2})[\/-](\d{1,2})[ T](\d{1,2}):(\d{2})/.exec(trimmed);
       if (!match) {
         return null;
       }
+
+      utc = utc || /Z$/.test(trimmed);
 
       var parts = [Number(match[1]), Number(match[2]) - 1, Number(match[3]), Number(match[4]), Number(match[5])];
       if (utc) {

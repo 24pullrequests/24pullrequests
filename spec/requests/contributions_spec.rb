@@ -116,6 +116,18 @@ describe 'Contribution', type: :request do
       expect(user.contributions.last.created_at).to eq Time.utc(year, 12, 10, 4, 30)
     end
 
+    it 'stores the same instant when the field already holds the UTC ISO string' do
+      visit new_contribution_path
+
+      fill_in 'contribution_repo_name', with: 'octocat/hello'
+      fill_in 'contribution_body', with: 'Fixed a bug'
+      page.execute_script("document.querySelector('#{field}').value = '#{year}-12-10T04:30:00.000Z'")
+      click_on 'Record your contribution'
+
+      expect(page).to have_content 'octocat/hello'
+      expect(user.contributions.last.created_at).to eq Time.utc(year, 12, 10, 4, 30)
+    end
+
     it 'keeps created_at unchanged when editing' do
       contribution = create :contribution, user: user, state: nil, created_at: Time.utc(year, 12, 10, 15, 30)
 
