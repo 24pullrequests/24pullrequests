@@ -12,7 +12,7 @@ window.languageAutocomplete = function() {
   });
 };
 
-jQuery.timeago.settings.allowFuture = false;
+jQuery.timeago.settings.allowFuture = true;
 jQuery.extend(jQuery.timeago.settings.strings, jQuery(document.body).data("timeago-strings") || {});
 
 jQuery(function() {
