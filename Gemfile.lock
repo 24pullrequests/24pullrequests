@@ -133,7 +133,7 @@ GEM
       activerecord (>= 5.a)
       database_cleaner-core (~> 2.0)
     database_cleaner-core (2.1.0)
-    date (3.7.0)
+    date (3.7.1)
     diff-lcs (1.6.2)
     draper (4.0.6)
       actionpack (>= 5.0)
@@ -245,7 +245,7 @@ GEM
     net-http (0.11.0)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
-    net-imap (0.6.9)
+    net-imap (0.7.0)
       date
       net-protocol
     net-pop (0.1.2)
