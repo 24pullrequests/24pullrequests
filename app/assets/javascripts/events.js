@@ -112,6 +112,49 @@
       });
     }
 
+    function pad(number) {
+      return (number < 10 ? "0" : "") + number;
+    }
+
+    // Reads "2026/12/10 15:30" (picker), "2026-12-10 15:30:00" (server) or
+    // "2026-12-10T04:30:00.000Z" (an earlier submit). A trailing Z always
+    // means UTC, whatever the utc argument says.
+    function parseDateTime(value, utc) {
+      var trimmed = $.trim(value || "");
+      var match = /^(\d{4})[\/-](\d{1,2})[\/-](\d{1,2})[ T](\d{1,2}):(\d{2})/.exec(trimmed);
+      if (!match) {
+        return null;
+      }
+
+      utc = utc || /Z$/.test(trimmed);
+
+      var parts = [Number(match[1]), Number(match[2]) - 1, Number(match[3]), Number(match[4]), Number(match[5])];
+      if (utc) {
+        return new Date(Date.UTC(parts[0], parts[1], parts[2], parts[3], parts[4]));
+      }
+      return new Date(parts[0], parts[1], parts[2], parts[3], parts[4]);
+    }
+
+    // The server renders created_at in UTC. Show it in the browser's time
+    // zone, then send it back as a UTC ISO 8601 string so Rails gets the
+    // same instant the user picked.
+    $(".js-contribution-datetimepicker").each(function() {
+      var date = parseDateTime(this.value, true);
+      if (date) {
+        this.value = date.getFullYear() + "/" + pad(date.getMonth() + 1) + "/" + pad(date.getDate()) +
+          " " + pad(date.getHours()) + ":" + pad(date.getMinutes());
+      }
+    });
+
+    $(".js-contribution-datetimepicker").closest("form").on("submit", function() {
+      $(this).find(".js-contribution-datetimepicker").each(function() {
+        var date = parseDateTime(this.value, false);
+        if (date) {
+          this.value = date.toISOString();
+        }
+      });
+    });
+
     configureDateTimePicker(".js-datetimepicker", currentYear + "/12/25");
     configureDateTimePicker(".js-contribution-datetimepicker", currentYear + "/12/24");
 

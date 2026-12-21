@@ -94,6 +94,55 @@ describe 'Contribution', type: :request do
     end
   end
   
+  describe 'contribution times from a browser outside UTC', js: true do
+    let!(:user) { create :user }
+    let(:year) { Tfpullrequests::Application.current_year }
+    let(:field) { '.js-contribution-datetimepicker' }
+
+    before do
+      login user
+      page.driver.browser.page.command('Emulation.setTimezoneOverride', timezoneId: 'Australia/Sydney')
+    end
+
+    it 'stores the picked local time as UTC' do
+      visit new_contribution_path
+
+      fill_in 'contribution_repo_name', with: 'octocat/hello'
+      fill_in 'contribution_body', with: 'Fixed a bug'
+      page.execute_script("document.querySelector('#{field}').value = '#{year}/12/10 15:30'")
+      click_on 'Record your contribution'
+
+      expect(page).to have_content 'octocat/hello'
+      expect(user.contributions.last.created_at).to eq Time.utc(year, 12, 10, 4, 30)
+    end
+
+    it 'stores the same instant when the field already holds the UTC ISO string' do
+      visit new_contribution_path
+
+      fill_in 'contribution_repo_name', with: 'octocat/hello'
+      fill_in 'contribution_body', with: 'Fixed a bug'
+      page.execute_script("document.querySelector('#{field}').value = '#{year}-12-10T04:30:00.000Z'")
+      click_on 'Record your contribution'
+
+      expect(page).to have_content 'octocat/hello'
+      expect(user.contributions.last.created_at).to eq Time.utc(year, 12, 10, 4, 30)
+    end
+
+    it 'keeps created_at unchanged when editing' do
+      contribution = create :contribution, user: user, state: nil, created_at: Time.utc(year, 12, 10, 15, 30)
+
+      visit edit_contribution_path(contribution)
+
+      expect(find(field).value).to eq "#{year}/12/11 02:30"
+
+      fill_in 'contribution_body', with: 'New test'
+      click_on 'Record your contribution'
+
+      expect(page).to have_content 'Contribution updated successfully!'
+      expect(contribution.reload.created_at).to eq Time.utc(year, 12, 10, 15, 30)
+    end
+  end
+
   describe 'deleting the only manual contribution', js: true do
     let!(:user) { create :user }
     let!(:contribution) { create :contribution, :user => user, :state => nil }
