@@ -276,10 +276,10 @@ GEM
       rack (>= 1.2, < 4)
       snaky_hash (~> 2.0, >= 2.0.9)
       version_gem (~> 1.1, >= 1.1.17)
-    octicons (19.43.0)
-    octicons_helper (19.43.0)
+    octicons (19.44.0)
+    octicons_helper (19.44.0)
       actionview
-      octicons (= 19.43.0)
+      octicons (= 19.44.0)
       railties
     octokit (10.0.0)
       faraday (>= 1, < 3)
