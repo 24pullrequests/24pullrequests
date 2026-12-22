@@ -65,6 +65,25 @@ describe 'Projects', type: :request do
       is_expected.to_not have_css '.score-breakdown'
     end
 
+    context 'with a real cache store' do
+      before { allow(Rails).to receive(:cache).and_return(ActiveSupport::Cache::MemoryStore.new) }
+
+      it 'requests repos.ecosyste.ms once for two visits' do
+        stub_request(:get, ecosystems_url).to_return(status: 200, body: { fork: false }.to_json)
+        2.times { visit project_path(project) }
+        expect(a_request(:get, ecosystems_url)).to have_been_made.once
+      end
+
+      it 'caches a failed lookup for ten minutes' do
+        stub_request(:get, ecosystems_url).to_return(status: 404)
+        2.times { visit project_path(project) }
+        expect(a_request(:get, ecosystems_url)).to have_been_made.once
+
+        Timecop.travel(11.minutes.from_now) { visit project_path(project) }
+        expect(a_request(:get, ecosystems_url)).to have_been_made.twice
+      end
+    end
+
     it 'is visible to logged out visitors and shows the project details' do
       visit project_path(project)
       is_expected.to have_content 'octocat/hello'
