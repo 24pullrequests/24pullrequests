@@ -184,16 +184,20 @@ class User < ApplicationRecord
   end
 
   def ungifted_dates
-    # Query Gift directly to avoid stale association records
-    giftable_dates = Gift.giftable_dates
-    taken_dates = Gift.where(user: self).pluck(:date)
-    giftable_dates - taken_dates
+    # a loaded gifts association only holds gifts saved before it loaded
+    Gift.giftable_dates - Gift.where(user: self).pluck(:date)
   end
 
   def gift_unspent_contributions!
-    return if ungifted_dates.empty?
-    contributions = unspent_contributions.slice(0, ungifted_dates.count)
-    contributions.each do |contribution|
+    free_dates = ungifted_dates
+    return if free_dates.empty?
+
+    contributions = unspent_contributions
+    # gift these first, so a fallback never takes the day another contribution was created on
+    on_own_day = contributions.select { |c| free_dates.include?(c.created_at.to_date) }
+                              .uniq { |c| c.created_at.to_date }
+
+    (on_own_day + (contributions - on_own_day)).first(free_dates.count).each do |contribution|
       new_gift(contribution: contribution).save
     end
   end
