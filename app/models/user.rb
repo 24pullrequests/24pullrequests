@@ -184,7 +184,10 @@ class User < ApplicationRecord
   end
 
   def ungifted_dates
-    Gift.giftable_dates - gifts.pluck(:date)
+    # Query Gift directly to avoid stale association records
+    giftable_dates = Gift.giftable_dates
+    taken_dates = Gift.where(user: self).pluck(:date)
+    giftable_dates - taken_dates
   end
 
   def gift_unspent_contributions!
