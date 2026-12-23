@@ -19,6 +19,70 @@ describe 'Projects', type: :request do
 
   describe 'project show' do
     let(:project) { create :project, name: 'octocat/hello', github_url: 'https://github.com/octocat/hello', contribulator: 17 }
+    let(:ecosystems_url) { 'https://repos.ecosyste.ms/api/v1/hosts/GitHub/repositories/octocat/hello' }
+
+    it 'shows a score breakdown from repos.ecosyste.ms to logged out visitors' do
+      stub_request(:get, ecosystems_url).to_return(
+        status: 200,
+        headers: { 'Content-Type' => 'application/json' },
+        body: {
+          fork: false,
+          description: 'Hello',
+          homepage: nil,
+          has_issues: true,
+          metadata: {
+            files: {
+              readme: 'README.md',
+              changelog: nil,
+              contributing: 'CONTRIBUTING.md',
+              license: 'LICENSE',
+              code_of_conduct: nil
+            }
+          }
+        }.to_json
+      )
+      visit project_path(project)
+      within '.score-breakdown' do
+        is_expected.to have_css 'li', count: 9
+        is_expected.to have_content 'Fork: No'
+        is_expected.to have_content 'Description: Yes'
+        is_expected.to have_content 'Homepage: No'
+        is_expected.to have_content 'Issues enabled: Yes'
+        is_expected.to have_content 'README: Yes'
+        is_expected.to have_content 'Changelog: No'
+        is_expected.to have_content 'Contributing guide: Yes'
+        is_expected.to have_content 'License: Yes'
+        is_expected.to have_content 'Code of conduct: No'
+        is_expected.to have_link 'repos.ecosyste.ms', href: 'https://repos.ecosyste.ms'
+      end
+    end
+
+    it 'renders only the stored score when repos.ecosyste.ms fails' do
+      stub_request(:get, ecosystems_url).to_timeout
+      visit project_path(project)
+      expect(page.status_code).to eq(200)
+      is_expected.to have_content 'Contribulator score: 17'
+      is_expected.to_not have_css '.score-breakdown'
+    end
+
+    context 'with a real cache store' do
+      before { allow(Rails).to receive(:cache).and_return(ActiveSupport::Cache::MemoryStore.new) }
+
+      it 'requests repos.ecosyste.ms once for two visits' do
+        stub_request(:get, ecosystems_url).to_return(status: 200, body: { fork: false }.to_json)
+        2.times { visit project_path(project) }
+        expect(a_request(:get, ecosystems_url)).to have_been_made.once
+      end
+
+      it 'caches a failed lookup for ten minutes' do
+        stub_request(:get, ecosystems_url).to_return(status: 404)
+        2.times { visit project_path(project) }
+        expect(a_request(:get, ecosystems_url)).to have_been_made.once
+
+        Timecop.travel(11.minutes.from_now) { visit project_path(project) }
+        expect(a_request(:get, ecosystems_url)).to have_been_made.twice
+      end
+    end
 
     it 'is visible to logged out visitors and shows the project details' do
       visit project_path(project)
