@@ -412,6 +412,60 @@ describe User, type: :model do
     end
   end
 
+  describe '#gift_unspent_contributions!' do
+    let(:year) { Tfpullrequests::Application.current_year }
+
+    def december(day)
+      Date.new(year, 12, day)
+    end
+
+    def contribution_on(day, hour = 12)
+      create :contribution, user: user, created_at: Time.utc(year, 12, day, hour)
+    end
+
+    it 'gifts a contribution on the day it was opened, not the earliest free day' do
+      1.upto(18) { |day| user.gifts.create!(contribution: contribution_on(day), date: december(day)) }
+      late = contribution_on(22)
+
+      user.gift_unspent_contributions!
+
+      expect(Gift.find_by(contribution: late).date).to eq(december(22))
+    end
+
+    it 'gifts the earlier of two same-day contributions on that day and the other on the earliest free day' do
+      later = contribution_on(10, 15)
+      earlier = contribution_on(10, 9)
+
+      user.gift_unspent_contributions!
+
+      expect(Gift.find_by(contribution: earlier).date).to eq(december(10))
+      expect(Gift.find_by(contribution: later).date).to eq(december(1))
+    end
+
+    it 'does not let a fallback take the day an older contribution was opened' do
+      user.gifts.create!(contribution: contribution_on(3, 8), date: december(3))
+      bumped = contribution_on(3, 15)
+      older = contribution_on(1)
+
+      user.gift_unspent_contributions!
+
+      expect(Gift.find_by(contribution: older).date).to eq(december(1))
+      expect(Gift.find_by(contribution: bumped).date).to eq(december(2))
+    end
+
+    it 'gifts a later day\'s first contribution before an earlier day\'s second one' do
+      first_dec1 = contribution_on(1, 9)
+      second_dec1 = contribution_on(1, 15)
+      dec2 = contribution_on(2)
+
+      user.gift_unspent_contributions!
+
+      expect(Gift.find_by(contribution: first_dec1).date).to eq(december(1))
+      expect(Gift.find_by(contribution: dec2).date).to eq(december(2))
+      expect(Gift.find_by(contribution: second_dec1).date).to eq(december(3))
+    end
+  end
+
   describe '.admin?' do
     let(:admin) { create :user, nickname: 'akira' }
     let(:non_admin) { create :user }
