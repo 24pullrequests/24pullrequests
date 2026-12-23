@@ -412,6 +412,39 @@ describe User, type: :model do
     end
   end
 
+  describe '#gift_unspent_contributions!' do
+    let(:year) { Tfpullrequests::Application.current_year }
+
+    def contribution_on(day)
+      create(:contribution, user: user, created_at: Time.zone.local(year, 12, day, 12))
+    end
+
+    def gifted_days
+      Gift.where(user: user).to_h { |gift| [gift.contribution, gift.date.day] }
+    end
+
+    it 'gifts every unspent contribution' do
+      first = contribution_on(5)
+      second = contribution_on(5)
+      third = contribution_on(5)
+
+      user.gift_unspent_contributions!
+
+      expect(gifted_days.keys).to match_array([first, second, third])
+      expect(gifted_days.values).to match_array([1, 2, 5])
+    end
+
+    it 'does not move a contribution off its own day for one that falls back' do
+      first = contribution_on(22)
+      second = contribution_on(22)
+      third = contribution_on(1)
+
+      user.gift_unspent_contributions!
+
+      expect(gifted_days).to eq(first => 22, second => 2, third => 1)
+    end
+  end
+
   describe '.admin?' do
     let(:admin) { create :user, nickname: 'akira' }
     let(:non_admin) { create :user }

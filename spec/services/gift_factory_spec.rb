@@ -19,6 +19,34 @@ describe GiftFactory do
 
       expect(gift.date).to eq(Contribution::EARLIEST_PULL_DATE)
     end
+
+    context 'with a contribution created on December 22' do
+      let(:factory) { GiftFactory.new(user, gift_factory) }
+      let(:year) { Tfpullrequests::Application.current_year }
+      let(:contribution) { FactoryBot.create(:contribution, user: user, created_at: Time.zone.local(year, 12, 22, 12)) }
+
+      it 'keeps an explicit date' do
+        gift = factory.create_from_attrs(contribution: contribution, date: Date.new(year, 12, 10))
+
+        expect(gift.date).to eq(Date.new(year, 12, 10))
+      end
+
+      it 'uses the day the contribution was created when it is free' do
+        gift = factory.create_from_attrs(contribution: contribution)
+
+        expect(gift.date).to eq(Date.new(year, 12, 22))
+      end
+
+      it 'uses the earliest free day when the day is taken' do
+        [1, 22].each do |day|
+          FactoryBot.create(:gift, user: user, contribution: FactoryBot.create(:contribution, user: user), date: Date.new(year, 12, day))
+        end
+
+        gift = factory.create_from_attrs(contribution: contribution)
+
+        expect(gift.date).to eq(Date.new(year, 12, 2))
+      end
+    end
   end
 
   context "when the user has gifted some PRs" do
