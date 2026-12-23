@@ -1,7 +1,5 @@
 # Score facets for a GitHub repository, read from repos.ecosyste.ms.
 # Returns nil when the request fails so the page can fall back to the stored score.
-# Failed lookups are cached too, for a shorter time, so a missing or slow repo
-# doesn't cost a request on every page view.
 class RepoBreakdown
   API_URL = 'https://repos.ecosyste.ms'.freeze
   CACHE_TTL = 1.day
