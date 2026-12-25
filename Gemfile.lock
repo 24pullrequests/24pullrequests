@@ -177,7 +177,7 @@ GEM
     ffi (1.17.4-x86_64-linux-gnu)
     globalid (1.5.0)
       activesupport (>= 6.1)
-    hashdiff (2.0.0)
+    hashdiff (2.0.1)
     hashie (6.1.0)
       logger
     highline (3.1.2)
