@@ -5,13 +5,13 @@ class LanguagesController < ApplicationController
   # filters the projects, users and contributions by language
   # sets the @projects, @users and @contributions instance variable
   def show
-    @projects = Project.active.by_language(@language).distinct.limit(20)
+    @projects = Project.active.by_language(@language).distinct.order('projects.created_at desc').limit(20)
     @users = users_with_valid_date_range_counts.limit(200).sample(45)
     @contributions = Contribution.publicly_visible.by_language(@language).valid_date_range(current_year).latest(5)
   end
 
   def projects
-    @projects = Project.active.by_language(@language).page(params[:page])
+    @projects = Project.active.by_language(@language).page(params[:page]).order('projects.created_at desc')
   end
 
   def pull_requests
