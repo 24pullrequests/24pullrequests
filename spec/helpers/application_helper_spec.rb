@@ -59,6 +59,14 @@ describe ApplicationHelper, type: :helper do
 
       expect(helper.projects_in(last_year)).to eq(2)
     end
+
+    it 'ignores contributions outside the campaign date range' do
+      create(:contribution, repo_name: 'other_repo', created_at: DateTime.new(last_year, 12, 25, 0, 0, 0))
+
+      expect(helper.contributors_in(last_year)).to eq(1)
+      expect(helper.contributions_in(last_year)).to eq(3)
+      expect(helper.projects_in(last_year)).to eq(1)
+    end
   end
 
   describe '#format_markdown' do
