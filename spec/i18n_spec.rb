@@ -8,9 +8,9 @@ RSpec.describe 'I18n' do
   end
 
   it "uses the same interpolations as en in every locale" do
-    inconsistent = I18n::Tasks::BaseTask.new.inconsistent_interpolations
-    expect(inconsistent.leaves.to_a).to be_empty,
-      "#{inconsistent.leaves.count} translations drop or rename a %{variable}, run `i18n-tasks check-consistent-interpolations`"
+    inconsistent = I18n::Tasks::BaseTask.new.inconsistent_interpolations_locale_forest
+    expect(inconsistent).to be_empty,
+      "#{inconsistent.key_count} translations drop or rename a %{variable}, run `i18n-tasks check-consistent-interpolations`"
   end
 
   [
