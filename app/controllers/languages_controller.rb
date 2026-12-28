@@ -11,7 +11,7 @@ class LanguagesController < ApplicationController
   end
 
   def projects
-    @projects = Project.active.by_language(@language).page(params[:page])
+    @projects = ProjectSearch.new(languages: [@language], page: params[:page]).call
   end
 
   def pull_requests
