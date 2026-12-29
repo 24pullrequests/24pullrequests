@@ -73,6 +73,12 @@ describe ProjectSearch do
       expect(described_class.new(page: 3, per_page: 1).more?).to eq(false)
     end
 
+    it '#more? respects filters' do
+      expect(described_class.new(page: 1, per_page: 1, languages: 'Ruby').more?).to eq(false)
+      expect(described_class.new(page: 1, per_page: 1, labels: 'refactoring').more?).to eq(false)
+      expect(described_class.new(page: 1, per_page: 1, languages: %w(Ruby Elixir), labels: %w(refactoring tests)).more?).to eq(true)
+    end
+
     it 'random order' do
       expect(described_class.new.call.to_sql).to match('ORDER BY random()')
     end

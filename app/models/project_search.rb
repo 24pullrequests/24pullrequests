@@ -20,7 +20,7 @@ class ProjectSearch
   end
 
   def more?
-    (page * per_page) < Project.active.count
+    (page * per_page) < total_count
   end
 
   def page
@@ -36,6 +36,19 @@ class ProjectSearch
   end
 
   private
+
+  def total_count
+    @total_count ||= begin
+      scope = Project.active
+      scope = scope.by_languages(languages) if languages.present?
+      if labels.present?
+        scope = scope.by_labels(labels).except(:select)
+        scope.distinct.count(:id)
+      else
+        scope.count
+      end
+    end
+  end
 
   def projects
     @projects ||= Project.active.order(Arel.sql('random()')).page(page).per(per_page)
