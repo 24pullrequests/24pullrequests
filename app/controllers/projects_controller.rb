@@ -127,7 +127,7 @@ class ProjectsController < ApplicationController
     redirect_to user_path(current_user), notice: t('notices.only_own_projects') unless @project.present?
   end
 
-  def objectname
+  def object_name
     Project.find_by_id(params[:id]).try(:name)
   end
 end

@@ -268,6 +268,10 @@ describe Contribution, type: :model do
       it 'excludes ignored organisations' do
         expect(Contribution.excluding_organisations(%w{fooinc quxinc})).to contain_exactly(bar, baz)
       end
+
+      it 'treats regular expression characters literally' do
+        expect(Contribution.excluding_organisations(['Foo Inc (UK', 'N/A', '.*', 'quxinc'])).to contain_exactly(foo, bar, baz)
+      end
     end
 
     describe '.valid_date_range' do

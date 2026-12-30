@@ -190,6 +190,41 @@ describe 'Contribution', type: :request do
     end
   end
 
+  describe 'changing contributions the user cannot edit' do
+    let(:user) { create :user }
+    let(:not_authorized) { 'You can only edit contributions that you have created this year' }
+
+    before { login user }
+
+    it "does not update another user's contribution" do
+      contribution = create :contribution, state: nil, body: 'original'
+
+      page.driver.submit :patch, contribution_path(contribution), contribution: { body: 'changed' }
+
+      expect(page).to have_content not_authorized
+      expect(contribution.reload.body).to eq 'original'
+    end
+
+    it 'does not update a contribution from an earlier year' do
+      contribution = create :contribution, user: user, state: nil, body: 'original'
+      contribution.update_column(:created_at, 1.year.ago)
+
+      page.driver.submit :patch, contribution_path(contribution), contribution: { body: 'changed' }
+
+      expect(page).to have_content not_authorized
+      expect(contribution.reload.body).to eq 'original'
+    end
+
+    it "does not delete another user's contribution" do
+      contribution = create :contribution, state: nil
+
+      page.driver.submit :delete, contribution_path(contribution), {}
+
+      expect(page).to have_content not_authorized
+      expect(Contribution.exists?(contribution.id)).to be true
+    end
+  end
+
   describe 'contribution bodies' do
     let(:user) { create :user }
     let(:body) { "Fixes the bug\n<!-- an embedded comment -->\n[the docs](https://example.com/docs)" }

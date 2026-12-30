@@ -87,6 +87,7 @@ describe 'Projects', type: :request do
     it 'is visible to logged out visitors and shows the project details' do
       visit project_path(project)
       is_expected.to have_content 'octocat/hello'
+      is_expected.to have_title 'octocat/hello | 24 Pull Requests'
       is_expected.to have_content project.description
       is_expected.to have_content 'Contribulator score: 17'
       is_expected.to have_link 'View on GitHub', href: 'https://github.com/octocat/hello'
