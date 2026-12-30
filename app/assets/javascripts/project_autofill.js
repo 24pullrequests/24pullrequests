@@ -33,12 +33,6 @@ $(document).on('ready', function(){
       form.find('#project_description').val(data.repository.description);
       form.find('#project_main_language').val(data.repository.language);
 
-      // This version of typeahead has been deprecated in
-      // more recent versions of bootrap
-      // So to set the value here, I have to re-initialize
-      // the plugin again afer setting the value!
-      languageAutocomplete();
-
       if (data.labels) {
         form.find('.project_labels input').prop('checked', false);
 

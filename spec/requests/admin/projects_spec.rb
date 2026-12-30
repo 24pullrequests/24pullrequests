@@ -32,6 +32,9 @@ describe 'Admin Projects', type: :request do
     it 'editing a project', js: true do
       first(:link, 'Edit').trigger('click')
 
+      is_expected.to have_css "input#project_main_language[list='project-languages']"
+      is_expected.to have_css "datalist#project-languages option[value='Ruby']", visible: :all
+
       fill_in 'Name', with: 'Pugalicious'
       click_on 'Update Project'
 
