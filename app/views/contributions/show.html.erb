@@ -33,7 +33,7 @@
     <%= link_to t("contributions.show.destroy_contribution"), @contribution, data: { confirm: I18n.t("contributions.show.confirm_destroy") }, method: :delete, class: "btn btn-danger" %>
   <% end %>
   <br>
-  <div class="js-emoji contribution-body">
+  <div class="contribution-body">
     <%= format_markdown @contribution.body %>
   </div>
 </div>

@@ -9,8 +9,8 @@
     <span class="project-title" lang="en">
       <%= project.name %>
     </span>
-    <p class="js-emoji">
-      <%= project.description %>
+    <p>
+      <%= emojify project.description %>
     </p>
     <% unless project.contributing_url.blank? %>
       <p class="contributing-url">

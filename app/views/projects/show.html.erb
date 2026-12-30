@@ -5,7 +5,7 @@
   <div class="col-sm-9 profile-details">
     <h2 class="username"><%= @project.name %></h2>
     <div class="profile-item">
-      <div class="js-emoji"><%= @project.description %></div>
+      <div><%= emojify @project.description %></div>
     </div>
     <div class="profile-item">
       <% if @project.main_language.present? %>

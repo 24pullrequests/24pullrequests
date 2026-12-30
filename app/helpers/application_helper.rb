@@ -44,9 +44,18 @@ module ApplicationHelper
         tagfilter: true,
         autolink: true,
         table: true,
-        strikethrough: true
+        strikethrough: true,
+        shortcodes: true
       }
     }
     Commonmarker.to_html(str, options: options).html_safe
+  end
+
+  # Replaces :shortcode: with its emoji in plain text, leaving unknown codes alone.
+  def emojify(text)
+    h(text).gsub(/:[\w+-]+:/) do |code|
+      emoji = strip_tags(Commonmarker.to_html(code, options: { extension: { shortcodes: true } })).strip
+      emoji.ascii_only? ? code : emoji
+    end.html_safe
   end
 end

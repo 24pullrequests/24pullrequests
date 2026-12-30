@@ -55,5 +55,30 @@ describe ApplicationHelper, type: :helper do
     it 'renders new lines and carriage returns as hard breaks' do
       expect(helper.format_markdown("Test\nNew Line\rCarriage Return")).to eql("<p>Test<br />\nNew Line<br />\nCarriage Return</p>\n")
     end
+
+    it 'renders emoji shortcodes' do
+      expect(helper.format_markdown('Fixed it :tada:')).to eql("<p>Fixed it 🎉</p>\n")
+    end
+  end
+
+  describe '#emojify' do
+    it 'replaces shortcodes with emoji' do
+      expect(helper.emojify(':rocket: Fast builds :+1:')).to eql('🚀 Fast builds 👍')
+    end
+
+    it 'leaves unknown shortcodes and other text alone' do
+      expect(helper.emojify('ratio 1:2:3 :_nope_: :not_real:')).to eql('ratio 1:2:3 :_nope_: :not_real:')
+    end
+
+    it 'escapes HTML' do
+      html = helper.emojify('<script>alert(1)</script> :tada:')
+
+      expect(html).to eql('&lt;script&gt;alert(1)&lt;/script&gt; 🎉')
+      expect(html).to be_html_safe
+    end
+
+    it 'returns an empty string for nil' do
+      expect(helper.emojify(nil)).to eql('')
+    end
   end
 end

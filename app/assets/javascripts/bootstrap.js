@@ -12,7 +12,3 @@ jQuery(function() {
     $(this).tab("show");
   });
 });
-
-$(document).on("ready page:load", function() {
-  Emojify.replace(".js-emoji");
-});
