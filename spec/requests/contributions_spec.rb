@@ -174,6 +174,22 @@ describe 'Contribution', type: :request do
     end
   end
 
+  describe 'a stored issue_url that is not http or https' do
+    let(:user) { create :user }
+
+    it 'is not rendered as a link' do
+      contribution = create :contribution, user: user, state: nil, repo_name: 'octocat/hello'
+      contribution.update_column(:issue_url, 'javascript:alert(1)')
+
+      [user_path(user), contribution_path(contribution), contributions_path].each do |path|
+        visit path
+
+        expect(page).to have_content 'octocat/hello'
+        expect(page.body).not_to include 'javascript:alert(1)'
+      end
+    end
+  end
+
   describe 'contribution bodies' do
     let(:user) { create :user }
     let(:body) { "Fixes the bug\n<!-- an embedded comment -->\n[the docs](https://example.com/docs)" }

@@ -1,7 +1,8 @@
 class Event < ApplicationRecord
   belongs_to :user
+  normalizes :url, with: ->(url) { url.strip }
   validates :name, :location, :url, :start_time, :description, presence: true
-  validates :url, format: URI::Parser.new.make_regexp(%w(http https))
+  validates :url, format: /\Ahttps?:\/\/\S+\z/i
   validate :validate_start_time_is_in_range, if: :start_time
   validate :validate_start_time_is_not_in_the_past, if: :start_time
 

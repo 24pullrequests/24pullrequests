@@ -13,6 +13,19 @@ describe Event, type: :model do
   context 'validations' do
     let(:event) { FactoryBot.build(:event) }
 
+    it 'should strip whitespace around the url' do
+      event.url = ' http://example.com '
+      event.valid?
+      expect(event.errors[:url].count).to eq 0
+      expect(event.url).to eq 'http://example.com'
+    end
+
+    it 'should not pass with a url that only contains an http url' do
+      event.url = 'javascript:alert(1)//http://example.com'
+      event.valid?
+      expect(event.errors[:url].count).to eq 1
+    end
+
     it 'should not pass with a start_at outside of 1st December - 24th December' do
       Timecop.freeze(Time.parse('1st January 1970')) do
         event.start_time = Time.parse('30th November')
