@@ -29,10 +29,10 @@
   <!--[if lt IE 9]>
     <script src="http://html5shim.googlecode.com/svn/trunk/html5.js" type="text/javascript"></script>
   <![endif]-->
-  <script>
+  <%= javascript_tag nonce: true do %>
     document.documentElement.className =
     document.documentElement.className.replace('no-js', 'js');
-  </script>
+  <% end %>
   <!--  For third-generation iPad with high-resolution Retina display:
   -->
   <!--  Size should be 144 x 144 pixels
