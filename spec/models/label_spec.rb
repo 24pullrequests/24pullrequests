@@ -5,14 +5,16 @@ describe Label, type: :model do
 
   context 'validations' do
     it 'must have a name' do
-      is_expected.to have(1).error_on(:name)
+      subject.valid?
+
+      expect(subject.errors[:name].size).to eq 1
     end
 
     it 'the name must be unique' do
       Label.create name: 'documentation'
       label = Label.create name: 'documentation'
 
-      expect(label).to have(1).error_on(:name)
+      expect(label.errors[:name].size).to eq 1
     end
   end
 end

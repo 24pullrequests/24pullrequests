@@ -4,10 +4,10 @@ describe ThankYouMailer, type: :mailer do
   describe 'thank_you' do
     let(:token) { 'abcdefg12345' }
     let(:user) do
-      mock_model(User, nickname:            'David',
-                       email:               'david@example.com',
-                       contributions_count: 24,
-                       confirmation_token:  token)
+      build_stubbed(:user, nickname:            'David',
+                           email:               'david@example.com',
+                           contributions_count: 24,
+                           confirmation_token:  token)
     end
     let(:mail) { ThankYouMailer.thank_you(user) }
 

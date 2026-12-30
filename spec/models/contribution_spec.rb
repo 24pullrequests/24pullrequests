@@ -200,10 +200,8 @@ describe Contribution, type: :model do
       contribution.check_state
     end
 
-    subject { contribution }
-
-    its(:comments_count) { should eq 5        }
-    its(:state)          { should eq 'closed' }
+    it { expect(contribution.comments_count).to eq 5 }
+    it { expect(contribution.state).to eq 'closed' }
   end
 
   context '#scopes' do
@@ -299,7 +297,9 @@ describe Contribution, type: :model do
     let(:contribution) { create :contribution }
 
     context 'for an admin' do
-      let(:user) { mock_model(User, admin?: true) }
+      let(:user) { build_stubbed(:user) }
+
+      before { allow(user).to receive(:admin?).and_return(true) }
 
       it 'should return true' do
         expect(contribution.can_edit?(user)).to be true
@@ -313,7 +313,9 @@ describe Contribution, type: :model do
     end
 
     context 'when the user is the contribution owner logged in' do
-      let(:user) { mock_model(User, admin?: false) }
+      let(:user) { build_stubbed(:user) }
+
+      before { allow(user).to receive(:admin?).and_return(false) }
 
       it 'should return true when created in the current year' do
         contribution.user_id = user.id
@@ -328,7 +330,9 @@ describe Contribution, type: :model do
     end
 
     context 'when the user is not the contribution owner' do
-      let(:user) { mock_model(User, admin?: false) }
+      let(:user) { build_stubbed(:user) }
+
+      before { allow(user).to receive(:admin?).and_return(false) }
 
       it 'should return false' do
         contribution.user_id = 2
