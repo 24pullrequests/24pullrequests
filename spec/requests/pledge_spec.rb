@@ -62,7 +62,7 @@ describe 'Pledge', type: :request do
 
     before do
       mock_github_auth user
-      visit new_event_path
+      visit new_project_path
       click_button I18n.t('homepage.login_with_github')
     end
 
@@ -72,7 +72,7 @@ describe 'Pledge', type: :request do
       check I18n.t('pledge.agree')
       click_button I18n.t('pledge.continue')
 
-      expect(current_path).to eq new_event_path
+      expect(current_path).to eq new_project_path
     end
   end
 

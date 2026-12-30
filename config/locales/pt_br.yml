@@ -24,11 +24,6 @@ pt_br:
           attributes:
             created_at:
               invalid_date_range: deve estar entre %{earliest} e %{latest}
-        event:
-          attributes:
-            start_time:
-              in_past: Não é possivel criar eventos que já aconteceram
-              not_in_range: Eventos só podem ser criados do dia 1 até 24 de dezembro
         user:
           attributes:
             email:
@@ -115,44 +110,6 @@ pt_br:
     title: Deletar sua conta
   edit: Editar
   email_preferences_link: Email preferences link
-  events:
-    admin:
-      search: Busque por repositório no GitHub
-      title: Gerenciar projetos
-    details: Você não precisa participar sozinho este natal! Organize um evento do 24 Pull Requests na sua empresa, meetup ou na sua comunidade local. Ou você pode ir a algum evento e participar!
-    edit:
-      title: Editar sugestão
-    index:
-      host_an_event: Host an event
-      no_upcoming_events: No upcoming events
-      past_24_pull_requests_events: Past 24 Pull Requests Events
-      show_past_24_pull_requests_events: Show Past 24 Pull Requests Events
-    new:
-      form:
-        description: Descrição
-        description_placeholder: Faça uma pequena descrição do grupo e do evento
-        location: Localização
-        location_placeholder: e.g. Bristol, UK
-        map: Marcador de localização
-        name: Nome do evento
-        name_placeholder: Bristol Ruby Group Pull-request-a-thon
-        start_time: Quando
-        url: URL
-        url_placeholder: A URL do seu evento
-      title: Organize um evento do 24 Pull Requests
-    notice:
-      destroy_success: Evento removido com sucesso!
-      edit_success: Evendo atualizado com sucesso!
-      new_success: Evento criado com sucesso!
-      not_authorized: Vocë só pode editar eventos que você mesmo criou
-      not_logged_in: Você precisa estar logado para criar ou editar eventos
-    save_event: Save event
-    show:
-      confirm_destroy: Tem certeza que deseja remover este evento?
-      destroy_event: Remover evento
-      edit_event: Editar evento
-      view_event_details: Ver detalhes do evento
-    title: Eventos
   everything: Tudo
   exempli_gratia: 'Ex.:'
   featured_projects: Featured Projects
@@ -173,11 +130,6 @@ pt_br:
     about: Sobre o que é isso tudo?
     about_text: "<p>24 Pull Requests é uma iniciativa anual para encorajar desenvolvedores de todo o planeta a enviar pull requests todos os dias do mês de dezembro até o natal.</p> <p> Este site ajuda a promover esse projeto, destacando porque, como e onde enviar seu pull requests.</p><p>Entre com sua conta do GitHub e nós vamos monitorar e destacar todos os seus pull requests e seus projetos sugeridos.</p>"
     description: Devolvendo pequenos códigos de presente para o Natal
-    event:
-      description: Este ano nós encorajamos organizadores pelo mundo a fazer hacks com o projeto do 24 Pull Requests. Participe neste natal!
-      host_an_event: Organize um evento
-      title: Eventos
-      view_events: Ver eventos
     give_to_open_source: Você foi beneficiado pelo uso de projetos open source durante todo o ano, agora é a hora de agradecer aos mantenedores desses projetos, e um passarinho me contou que eles adorariam receber pull requests!
     greeting: Esta é a época
     involved:
@@ -241,10 +193,6 @@ pt_br:
     dashboards:
       preferences: Preferences
       show: Dashboard
-    events:
-      edit: Edit
-      index: Events
-      new: New Event
     gifts:
       edit: Edit Gift
       index: Gifted Code

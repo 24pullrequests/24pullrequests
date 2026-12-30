@@ -24,11 +24,6 @@ zh_Hant:
           attributes:
             created_at:
               invalid_date_range: 必須介於 %{earliest} 與 %{latest} 之間
-        event:
-          attributes:
-            start_time:
-              in_past: 活動不能建立在過去的時間中
-              not_in_range: 活動只能建立在 12 月 1 到 24 號之間
         user:
           attributes:
             email:
@@ -115,44 +110,6 @@ zh_Hant:
     title: 刪除你的帳號
   edit: 編輯
   email_preferences_link: Email preferences link
-  events:
-    admin:
-      search: 搜尋 GitHub 上的 Repository
-      title: 管理專案
-    details: 你不需要獨自一人在聖誕節寫程式！在你的公司或是技術社群聚會舉辦 24 Pull Requests 黑客活動。或是你可以加入一個活動一起寫程式。
-    edit:
-      title: 編輯建議
-    index:
-      host_an_event: Host an event
-      no_upcoming_events: No upcoming events
-      past_24_pull_requests_events: Past 24 Pull Requests Events
-      show_past_24_pull_requests_events: Show Past 24 Pull Requests Events
-    new:
-      form:
-        description: 描述
-        description_placeholder: 簡單介紹一下社群及活動
-        location: 位置
-        location_placeholder: 例如：Bristol, UK
-        map: 位置標記
-        name: 活動名稱
-        name_placeholder: 例如：Bristol Ruby Group Pull-request-a-thon
-        start_time: 開始時間
-        url: 網址
-        url_placeholder: 你的活動網頁 / 註冊頁面
-      title: 舉辦一個 24 Pull Requests 活動
-    notice:
-      destroy_success: 活動成功移除！
-      edit_success: 活動成功更新！
-      new_success: 活動成功建立！
-      not_authorized: 你只能編輯你所建立的活動
-      not_logged_in: 你需要登入才能編輯或是建立活動
-    save_event: Save event
-    show:
-      confirm_destroy: 你確定要移除活動嗎？
-      destroy_event: 移除活動
-      edit_event: 編輯活動
-      view_event_details: 查看活動細節
-    title: 活動
   everything: 所有一切
   exempli_gratia: 比如：
   featured_projects: Featured Projects
@@ -173,11 +130,6 @@ zh_Hant:
     about: 到底是要做什麼呢？
     about_text: "<p>24 Pull Requests 是發生在每年十二月的一個活動，目的在鼓勵世界各地的開發者於十二月中、聖誕節之前的每一天發出至少一個 Pull Request</p><p>這個網站是為了宣傳這個活動，以及如何發出 Pull Requests</p><p>用你的 GitHub 帳號註冊，我們就會開始記錄你送出的 Pull Requests，並且推薦你可能感興趣的專案。</p>"
     description: 拿程式碼作為聖誕禮物
-    event:
-      description: 今年我們開始鼓勵大家在世界各地舉辦 24 Pull Requests 的黑客松。歡迎在這個聖誕節和大家一起參加！
-      host_an_event: 舉辦活動
-      title: 社群活動
-      view_events: 所有活動
     give_to_open_source: 你在過去一整年中一直受益於開源專案，快趁著聖誕節前夕回報那些專案的維護者吧！有一隻小小鳥告訴我們，維護者們最想收到的聖誕節禮物就是你的 Pull Request！
     greeting: 聖誕節要到囉！
     involved:
@@ -241,10 +193,6 @@ zh_Hant:
     dashboards:
       preferences: Preferences
       show: Dashboard
-    events:
-      edit: Edit
-      index: Events
-      new: New Event
     gifts:
       edit: Edit Gift
       index: Gifted Code

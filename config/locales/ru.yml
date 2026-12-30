@@ -24,11 +24,6 @@ ru:
           attributes:
             created_at:
               invalid_date_range: должно быть между %{earliest} и %{latest}
-        event:
-          attributes:
-            start_time:
-              in_past: Событие не может быть создано в прошлом
-              not_in_range: События могут быть созданы только в промежутке с 1 декабря по 24 декабря
         user:
           attributes:
             email:
@@ -115,44 +110,6 @@ ru:
     title: Удалить учетную запись
   edit: Редактировать
   email_preferences_link: Email preferences link
-  events:
-    admin:
-      search: Поиск по GitHub репозиториям
-      title: Управление проектами
-    details: Вы не должны оставаться одни в это Рождество! Проведите 24 Pull Requests событие в вашей компании или в вашей дев-тусе. Или же вы можете присоединиться к событию и кодить вместе.
-    edit:
-      title: Редактировать предложение
-    index:
-      host_an_event: Организовать мероприятие
-      no_upcoming_events: No upcoming events
-      past_24_pull_requests_events: Последние мероприятия
-      show_past_24_pull_requests_events: Показать последние мероприятия
-    new:
-      form:
-        description: Описание
-        description_placeholder: Напишите небольшое описание вашего события
-        location: Местоположение
-        location_placeholder: напр. Россия, Москва
-        map: Местоположение
-        name: Имя события
-        name_placeholder: iOS хакатон
-        start_time: Когда
-        url: URL
-        url_placeholder: Страничка вашего события
-      title: Создайте событие 24 Pull Requests
-    notice:
-      destroy_success: Событие удалено!
-      edit_success: Событие обновлено!
-      new_success: Событие создано!
-      not_authorized: Вы можете изменять только те события, которые создали вы сами
-      not_logged_in: Вы должны авторизоваться для создания или редактирования события
-    save_event: Save event
-    show:
-      confirm_destroy: Вы действительно хотите удалить это событие?
-      destroy_event: Удалить событие
-      edit_event: Изменить событие
-      view_event_details: Посмотреть детали события
-    title: События
   everything: Всё
   exempli_gratia: например
   featured_projects: Featured Projects
@@ -173,11 +130,6 @@ ru:
     about: Где я и что здесь происходит?
     about_text: "<p>24 Пулл-реквеста является ежегодной инициативой для поощрения open source разработчиков по всему миру.</p> <p>Мы сделали этот сайт, чтобы помочь в продвижении проектов с открытым исходным кодом.</p><p>Войдите при помощи вашей учетной записи в GitHub, и мы будем следить за вашими новыми пулл-реквестами, а также посоветуем проекты, на которых вы можете быть полезным.</p>"
     description: Ваш код - лучший подарок на Рождество!
-    event:
-      description: В этом году мы поощряем организаторов по всему миру проводить мероприятия в поддержку 24 Pull Requests. Поучайствуйте в них на это Рождество.
-      host_an_event: Организовать мероприятие
-      title: Мероприятия
-      view_events: Смотреть мероприятия
     give_to_open_source: Вы весь год использовали прелести проектов с открытым исходным кодом, пришло время сказать спасибо их авторам! А что может быть лучше хорошего пулл-реквеста?!
     greeting: Время дарить подарки
     involved:
@@ -241,10 +193,6 @@ ru:
     dashboards:
       preferences: Preferences
       show: Dashboard
-    events:
-      edit: Edit
-      index: Events
-      new: New Event
     gifts:
       edit: Edit Gift
       index: Gifted Code

@@ -58,29 +58,4 @@
       <%= render projects %>
     </div>
   </div>
-  <div class="col-md-4">
-    <% if @events.any? %>
-      <div class="sidebar-block">
-        <h4 class="block-title">
-          <%= t("homepage.event.title") %>
-        </h4>
-        <% @events.each do |event| %>
-          <div class="event-item">
-            <strong>
-              <%= link_to event.name, event %>
-            </strong>
-            <br/>
-            <small>
-              <%= octicon "location", :height => 12 %>
-              <%= event.location %>
-              <br/>
-              <%= octicon "clock", :height => 12 %>
-              <%= event.formatted_date %>
-            </small>
-          </div>
-        <% end %>
-        <%= link_to t("view_all"), events_path, :class => 'btn btn-sm btn-default btn-block' %>
-      </div>
-    <% end %>
-  </div>
 </div>

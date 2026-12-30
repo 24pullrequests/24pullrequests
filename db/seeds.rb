@@ -12,7 +12,6 @@ if Rails.env.development? || Rails.env.test?
   User.delete_all
   Contribution.delete_all
   Gift.delete_all
-  Event.delete_all
   Project.delete_all
   Label.delete_all
 
@@ -29,8 +28,6 @@ if Rails.env.development? || Rails.env.test?
   pull_requests = (3..20)
   projects = Rails.env.test? ? 5 : 50
   december_first = Time.parse("1/12/#{Tfpullrequests::Application.current_year}")
-
-  events = ['PullRequest-a-thon', '24 Pull Requests Hack event', 'Open Source Hackday', 'Christmas Bugmash']
 
   Rails.logger.info 'Inserting some test data'
 
@@ -52,17 +49,6 @@ if Rails.env.development? || Rails.env.test?
   projects.times do
     project = create :project, submitted_by: User.take(1).first
     project.labels << labels.sample(2)
-  end
-
-  events.each do |event_name|
-    Event.create name: event_name,
-                 location: "#{Faker::Address.city}, #{Faker::Address.country}",
-                 url: Faker::Internet.url,
-                 start_time:  Faker::Time.between(from: [december_first, Time.zone.now].max, to: december_first + 23.days),
-                 latitude: Faker::Address.latitude,
-                 longitude: Faker::Address.longitude,
-                 description: Faker::Lorem.sentence(word_count: 3),
-                 user_id: User.take(1).first.id
   end
 
 end

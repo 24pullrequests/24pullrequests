@@ -12,7 +12,6 @@ Tfpullrequests::Application.routes.draw do
   get '/mergers', to: 'users#mergers', as: :mergers
   get '/users/unsubscribe/:token', to: 'users#unsubscribe', as: :user_unsubscribe
 
-  resources :events
 
   resources :projects do
     collection do

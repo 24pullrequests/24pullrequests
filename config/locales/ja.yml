@@ -24,11 +24,6 @@ ja:
           attributes:
             created_at:
               invalid_date_range: "%{earliest} から %{latest} までの間である必要があります"
-        event:
-          attributes:
-            start_time:
-              in_past: イベントの開始日時に過去は設定できません
-              not_in_range: イベントの開始日時は今年の12月1日から12月24日の間である必要があります
         user:
           attributes:
             email:
@@ -115,44 +110,6 @@ ja:
     title: Delete your account
   edit: 編集
   email_preferences_link: Email preferences link
-  events:
-    admin:
-      search: Search by GitHub repository
-      title: Manage Projects
-    details: You don't have to hack alone this Christmas! Host a 24 Pull Requests hack event at your company, technology meetup, or in your local community. Or you can join a hack event and code together.
-    edit:
-      title: イベントを編集する
-    index:
-      host_an_event: イベントを主催する
-      no_upcoming_events: No upcoming events
-      past_24_pull_requests_events: 過去に開催された 24 Pull Requests のイベント
-      show_past_24_pull_requests_events: 過去に開催された 24 Pull Requests のイベントを見る
-    new:
-      form:
-        description: 説明
-        description_placeholder: イベントグループの説明を記載してください
-        location: 場所
-        location_placeholder: 例. ブリストル、イギリス
-        map: 地図
-        name: イベント名
-        name_placeholder: ブリストル Ruby グループ Pull-request-a-thon
-        start_time: 開始日時
-        url: URL
-        url_placeholder: あなたのイベントページ / 登録
-      title: 24 Pull Requests のイベントを主催する
-    notice:
-      destroy_success: イベントを削除しました!
-      edit_success: イベントを更新しました!
-      new_success: イベントを作成しました!
-      not_authorized: 自身が作成したイベントのみ編集可能です
-      not_logged_in: イベントを作成または編集するにはログインが必要です
-    save_event: 保存
-    show:
-      confirm_destroy: このイベントを削除してもよいですか?
-      destroy_event: イベントを削除する
-      edit_event: イベントを編集する
-      view_event_details: イベントの詳細を見る
-    title: イベント
   everything: Everything
   exempli_gratia: e.g.
   featured_projects: Featured Projects
@@ -173,11 +130,6 @@ ja:
     about: What's it all about?
     about_text: "<p>24 Pull Requests is a yearly initiative to encourage contributors around the world to send 24 pull requests between December 1st and December 24th.</p> <p>This is the site to help promote the project, highlighting why, how and where to send your pull requests.</p><p>Log in with your GitHub account and we'll track and highlight all your pull requests and suggest projects to work on.</p>"
     description: Giving back little gifts of code for Christmas
-    event:
-      description: 今年は世界中で 24 Pull Requests ハックイベントを主催することを推奨しています。このクリスマスに参加してください。
-      host_an_event: イベントを主催する
-      title: イベント
-      view_events: イベントを見る
     give_to_open_source: あなたはオープンソースプロジェクトから通年にわたって恩恵を得られています。今こそ多くのオープンソースプロジェクトとそれをメンテナンスしてくれている人たちに感謝の言葉を伝えましょう。そしてPull Requestsを送られることは彼らはとても嬉しいことなのです。
     greeting: クリスマスがきた
     involved:
@@ -241,10 +193,6 @@ ja:
     dashboards:
       preferences: Preferences
       show: Dashboard
-    events:
-      edit: Edit
-      index: Events
-      new: New Event
     gifts:
       edit: Edit Gift
       index: Gifted Code

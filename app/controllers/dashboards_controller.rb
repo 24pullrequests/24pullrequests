@@ -11,7 +11,6 @@ class DashboardsController < ApplicationController
 
     projects      = current_user.suggested_projects.order(Arel.sql("RANDOM()")).limit(12).sort_by(&:name)
     gifted_today  = current_user.gift_for(today)
-    @events = Event.where(['start_time >= ?', Time.zone.today]).order('start_time').first(5)
 
     if giftable_range? && current_user.unspent_contributions.any? && !gifted_today
       gift      = current_user.new_gift
