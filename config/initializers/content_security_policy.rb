@@ -9,7 +9,7 @@ Rails.application.configure do
     # Views and the JavaScript plugins set style attributes.
     policy.style_src       :self, :unsafe_inline, 'https://fonts.googleapis.com'
     policy.font_src        :self, :data, 'https://fonts.gstatic.com'
-    # Avatars, map tiles, emoji and images in contribution Markdown come from many hosts.
+    # Avatars and images in contribution Markdown come from many hosts.
     policy.img_src         :self, :data, :https
     policy.connect_src     :self
     policy.object_src      :none

@@ -23,8 +23,8 @@
     </h4>
     <%= link_to project.github_repository, project.github_url, :target => '_blank' %>
   </div>
-  <p class="js-emoji">
-    <%= truncate project.description, :length => 200 %>
+  <p>
+    <%= emojify truncate(project.description, :length => 200) %>
   </p>
   <div class="language label label-info">
     <%= link_to project.main_language, language_path(project.main_language.downcase) %>
