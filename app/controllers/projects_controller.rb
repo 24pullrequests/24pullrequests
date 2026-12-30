@@ -4,7 +4,6 @@ class ProjectsController < ApplicationController
 
   respond_to :html
   respond_to :json, only: :index
-  respond_to :js, only: [:index]
 
   def index
     @labels = labels
@@ -12,7 +11,7 @@ class ProjectsController < ApplicationController
     session[:filter_options] = search_params.slice(:languages, :labels)
     search = ProjectSearch.new(search_params)
     @projects = search.call.includes(:labels)
-    @has_more_projects = search.more?
+    @total_pages = search.total_pages
     respond_with @projects
   end
 

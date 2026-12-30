@@ -19,8 +19,8 @@ class ProjectSearch
     projects
   end
 
-  def more?
-    (page * per_page) < total_count
+  def total_pages
+    (total_count.to_f / per_page).ceil
   end
 
   def page

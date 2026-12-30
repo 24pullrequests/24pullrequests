@@ -8,11 +8,9 @@
         <%= t("contributors_involved") %>
       <% end %>
     </h3>
-    <div class="js-user-pagination">
-      <ul class="clearfix avatar-list avatar-list-lg js-user-list">
-        <%= render @users %>
-      </ul>
-      <%= link_to_next_page @users, t("more"), params: params.permit(:year), remote: true, class: 'btn btn-success more' %>
-    </div>
+    <ul class="clearfix avatar-list avatar-list-lg">
+      <%= render @users %>
+    </ul>
+    <%= paginate @users %>
   </div>
 </div>

@@ -5,7 +5,6 @@ module Admin
     before_action :set_project, only: [:edit, :update, :destroy]
 
     respond_to :html
-    respond_to :js, only: :index
 
     def index
       @projects = Project.order('inactive desc').order(:name).filter_by_repository(repository).page params[:page]

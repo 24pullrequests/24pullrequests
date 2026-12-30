@@ -12,7 +12,7 @@
 <hr/>
 
 <h4><%= t("projects.filter.title") %></h4>
-<%= simple_form_for :project, url: projects_path, method: :get, remote: true, html: { id: 'filters' }  do |form| %>
+<%= simple_form_for :project, url: projects_path, method: :get, html: { id: 'filters' }  do |form| %>
 
   <div class="filter-group">
     <button type="button" class="filter-clear"><%= t("projects.filter.all_labels") %></button>
@@ -35,16 +35,10 @@
   </div>
 </div>
 
-<% if @has_more_projects %>
-  <div class="row" id="someprojects">
-    <div class="col-md-12">
-      <%= link_to_next_page @projects, t("more"), remote: true, class: 'btn btn-success more' %>
-    </div>
-  </div>
-<% end %>
+<%= paginate @projects, total_pages: @total_pages %>
 
-<div id="noprojects">
+<% if @projects.empty? %>
   <p>
     <%= t("projects.suggest", suggest_link: link_to(t("projects.suggest_link_text"), new_project_path)).html_safe %>
   </p>
-</div>
+<% end %>

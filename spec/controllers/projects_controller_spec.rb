@@ -32,7 +32,6 @@ describe ProjectsController, type: :controller do
         allow(ProjectSearch).to receive(:new).with({languages: %w(Ruby), labels: [], page: nil}).and_call_original
         get :index, params: {project: { languages: %w(Ruby) }}
         expect(assigns(:projects)).to match_array(ruby)
-        expect(assigns(:has_more_projects)).to eq(false)
         expect(assigns(:languages)).to eq(%w(Ruby))
         expect(assigns(:labels)).to eq([])
         expect(session[:filter_options]).to eq(languages: %w(Ruby), labels: [])
@@ -43,7 +42,6 @@ describe ProjectsController, type: :controller do
         allow(ProjectSearch).to receive(:new).with({languages: %w(Ruby), labels: [], page: nil}).and_call_original
         get :index
         expect(assigns(:projects)).to match_array(ruby)
-        expect(assigns(:has_more_projects)).to eq(false)
         expect(assigns(:languages)).to eq(%w(Ruby))
         expect(assigns(:labels)).to eq([])
         expect(session[:filter_options]).to eq(languages: %w(Ruby), labels: [])
@@ -54,7 +52,6 @@ describe ProjectsController, type: :controller do
         allow(ProjectSearch).to receive(:new).with({ languages: %w(Ruby), labels: [], page: nil }).and_call_original
         get :index
         expect(assigns(:projects)).to match_array(ruby)
-        expect(assigns(:has_more_projects)).to eq(false)
         expect(assigns(:languages)).to eq(%w(Ruby))
         expect(assigns(:labels)).to eq([])
         expect(session[:filter_options]).to eq({ languages: %w(Ruby), labels: [] })
@@ -64,7 +61,6 @@ describe ProjectsController, type: :controller do
         allow(ProjectSearch).to receive(:new).with({ languages: [], labels: [], page: nil }).and_call_original
         get :index, params: {project: { languages: [], labels: [] }}
         expect(assigns(:projects).length).to eq(10)
-        expect(assigns(:has_more_projects)).to eq(false)
         expect(assigns(:languages)).to eq([])
         expect(assigns(:labels)).to eq([])
         expect(session[:filter_options]).to eq({ languages: [], labels: [] })

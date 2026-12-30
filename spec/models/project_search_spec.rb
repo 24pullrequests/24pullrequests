@@ -67,16 +67,15 @@ describe ProjectSearch do
       expect(described_class.new(page: 3, per_page: 1).call.length).to eq(0)
     end
 
-    it '#more?' do
-      expect(described_class.new(page: 1, per_page: 1).more?).to eq(true)
-      expect(described_class.new(page: 2, per_page: 1).more?).to eq(false)
-      expect(described_class.new(page: 3, per_page: 1).more?).to eq(false)
+    it '#total_pages' do
+      expect(described_class.new(per_page: 1).total_pages).to eq(2)
+      expect(described_class.new(per_page: 2).total_pages).to eq(1)
     end
 
-    it '#more? respects filters' do
-      expect(described_class.new(page: 1, per_page: 1, languages: 'Ruby').more?).to eq(false)
-      expect(described_class.new(page: 1, per_page: 1, labels: 'refactoring').more?).to eq(false)
-      expect(described_class.new(page: 1, per_page: 1, languages: %w(Ruby Elixir), labels: %w(refactoring tests)).more?).to eq(true)
+    it '#total_pages respects filters' do
+      expect(described_class.new(per_page: 1, languages: 'Ruby').total_pages).to eq(1)
+      expect(described_class.new(per_page: 1, labels: 'refactoring').total_pages).to eq(1)
+      expect(described_class.new(per_page: 1, languages: %w(Ruby Elixir), labels: %w(refactoring tests)).total_pages).to eq(2)
     end
 
     it 'random order' do
