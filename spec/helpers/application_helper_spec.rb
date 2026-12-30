@@ -16,19 +16,6 @@ describe ApplicationHelper, type: :helper do
     end
   end
 
-  describe '#github_button' do
-    it 'renders the follow button for a nickname' do
-      expect(helper.github_button('akira')).to include('https://ghbtns.com/github-btn.html?user=akira&type=follow&count=true')
-    end
-
-    it 'encodes values that could break out of the src attribute' do
-      html = helper.github_button('x" onload="alert(document.domain)" a="')
-
-      expect(html).to include('user=x%22')
-      expect(html).not_to include('onload="alert')
-    end
-  end
-
   describe 'stats' do
     let(:user) { create(:user) }
     let(:last_year) { DateTime.now.year - 1 }

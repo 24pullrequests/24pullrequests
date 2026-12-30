@@ -3,11 +3,6 @@ module ApplicationHelper
     lang.gsub(/\+/, 'p').gsub(/\#/, 'sharp').parameterize if lang
   end
 
-  def github_button(nickname)
-    user = ERB::Util.url_encode(nickname.to_s)
-    %(<iframe src="https://ghbtns.com/github-btn.html?user=#{user}&type=follow&count=true" allowtransparency="true" frameborder="0" scrolling="0" width="300" height="20"></iframe>).html_safe
-  end
-
   def contributors_in(year)
     Contribution.publicly_visible.valid_date_range(year).load.map(&:user_id).uniq.length
   end

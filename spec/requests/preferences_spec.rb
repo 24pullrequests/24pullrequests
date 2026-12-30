@@ -62,10 +62,10 @@ describe 'User preferences', type: :request do
   end
 
   describe 'public profile' do
-    it 'renders the follow button for the stored nickname' do
+    it 'links to the GitHub profile for the stored nickname' do
       visit user_path(user)
 
-      expect(page).to have_css("iframe[src*='ghbtns.com/github-btn.html?user=akira']")
+      expect(page).to have_link 'github.com/akira', href: 'https://github.com/akira'
     end
   end
 end
