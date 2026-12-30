@@ -22,8 +22,4 @@ class GiftForm
       [Gift.format_gift_date(date), date.to_s]
     end
   end
-
-  def show_date_select?
-    !@giftable_dates.empty?
-  end
 end

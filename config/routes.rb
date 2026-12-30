@@ -10,7 +10,6 @@ Tfpullrequests::Application.routes.draw do
   resources :organisations, only: [:show, :index]
 
   get '/mergers', to: 'users#mergers', as: :mergers
-  get '/users/:id', to: 'users#show'
   get '/users/unsubscribe/:token', to: 'users#unsubscribe', as: :user_unsubscribe
 
   resources :events

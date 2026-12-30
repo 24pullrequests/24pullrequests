@@ -14,7 +14,7 @@ class Contribution < ApplicationRecord
   validates :created_at, presence: true, unless: :pull_request?
   validate :created_at_within_valid_range, unless: :pull_request?
 
-  after_create :autogift, :post_to_firehose
+  after_create :autogift
 
   has_many :gifts
 
@@ -50,10 +50,6 @@ class Contribution < ApplicationRecord
       [earliest, latest]
     end
 
-    def active_users(year)
-      User.where(id: Contribution.valid_date_range(year).map(&:user_id).compact.uniq)
-    end
-
     def in_date_range?
       return false if ENV['DISABLED'].present?
       earliest, latest = campaign_date_bounds
@@ -76,16 +72,6 @@ class Contribution < ApplicationRecord
            comments_count: pr.comments,
            merged: pr.merged,
            merged_by_id: pr.merged_by.try(:id))
-  end
-
-  def post_to_firehose
-    return unless Rails.env.production?
-    return unless user&.pledged?
-    return unless created_at.year == Tfpullrequests::Application.current_year
-    Typhoeus::Request.new(ENV['FIREHOSE_URL'],
-      method: :post,
-      body: self.to_json(include: { user: { only: [:uid, :nickname, :name, :blog, :location] } }),
-      headers: { 'Content-Type' => 'application/json' }).run
   end
 
   def gifted_state

@@ -329,19 +329,6 @@ describe User, type: :model do
     end
   end
 
-  describe '.download_contributions', wip: true do
-    let(:downloader)    { double('downloader', get_organisations: nil) }
-    let(:contribution)  { mock_pull_request }
-
-    before(:each) do
-      expect(Downloader).to receive(:new).and_return(downloader)
-      expect(downloader).to receive(:get_contributions)
-
-      user.download_contributions
-    end
-
-  end
-
   describe '.contributions_count' do
     subject { user.contributions_count }
 

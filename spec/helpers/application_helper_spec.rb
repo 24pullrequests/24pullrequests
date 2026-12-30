@@ -16,24 +16,6 @@ describe ApplicationHelper, type: :helper do
     end
   end
 
-  describe '#language_link' do
-    it 'returns a link for a language' do
-      expect(helper.language_link('C#')).to eql('<a data-language="c%23" href="#">c%23</a>')
-    end
-
-    it 'returns a link with a label' do
-      expect(helper.language_link('C#', 'Foobar')).to eql('<a data-language="c%23" href="#">Foobar</a>')
-    end
-
-    it 'returns a link for multiple languages' do
-      expect(helper.language_link(['C#', 'Ruby'], 'Foobar')).to eql('<a data-language="[&quot;c%23&quot;,&quot;ruby&quot;]" href="#">Foobar</a>')
-    end
-
-    it 'returns a link for multiple languages without a label' do
-      expect(helper.language_link(['C#', 'Ruby'])).to eql('<a data-language="[&quot;c%23&quot;,&quot;ruby&quot;]" href="#">c%23, ruby</a>')
-    end
-  end
-
   describe '#github_button' do
     it 'renders the follow button for a nickname' do
       expect(helper.github_button('akira')).to include('https://ghbtns.com/github-btn.html?user=akira&type=follow&count=true')

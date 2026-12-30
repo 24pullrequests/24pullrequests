@@ -47,10 +47,6 @@ class User < ApplicationRecord
     where('lower(nickname) = :login OR lower(email) = :login', login: login.downcase).take
   end
 
-  def self.create_from_auth_hash(hash)
-    create!(AuthHash.new(hash).user_info)
-  end
-
   def self.mergers(year = Tfpullrequests::Application.current_year)
     joins(:merged_contributions).
       where('EXTRACT(year FROM contributions.created_at) = ?', year).
