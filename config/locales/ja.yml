@@ -104,9 +104,6 @@ ja:
     not_december: 24 Pull Requests runs from 1st-24th December, come back then!
     pull_requests: Wonder what people up to this holiday? Check out these pull requests, or submit a pull request now and find yours here!
     synchronize: Pull Requests を同期
-    tweet_progress:
-      one:
-      other:
   deactivate: Deactivate
   delete: Delete
   delete_account:
@@ -159,7 +156,6 @@ ja:
   everything: Everything
   exempli_gratia: e.g.
   featured_projects: Featured Projects
-  follow_user: Follow @%{twitter}
   gifts:
     calendar_link: public calendar
     description: Here you can manage your pull requests and select &amp; curate your own set of "24 Pull Requests".
@@ -167,10 +163,7 @@ ja:
       date: Date
       gift_it: Gift it!
       pull_requests: Contributions
-      tweet: Tweet about your gift!
     give: Gift something meaningful to a project you love
-    link_twitter: Link Twitter account
-    link_twitter_desc: Want to share information about 24 Pull Requests and your gifts? %{link_twitter} and gift some code to open-source projects.
     no_pull_requests: You don’t have any pull-requests
     none: Nothing gifted yet.
     title: Gifted Code
@@ -190,7 +183,7 @@ ja:
     involved:
       contributing_path: 特別なページ
       description: オープンソースプロジェクトに貢献する方法はたくさんあります。例えば、ドキュメントを向上させる、バグや問題の解決を手助けする、コード品質を向上させたり、テストカバレッジを上げる、不足している機能を追加するなど様々です。
-      take_a_look: "もし、新しいオープンソースを探しているようであれば、ぜひ覗いてみてください。%{contributing_path}。"
+      take_a_look: もし、新しいオープンソースを探しているようであれば、ぜひ覗いてみてください。%{contributing_path}。
       title: 参加しよう
     join_the_chat: Gitter に参加してください（英語）, %{link_to_chat}.
     login_with_github: Log in with GitHub
@@ -241,14 +234,13 @@ ja:
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Edit
       index: Contributions
       new: New Contribution
     dashboards:
-      show: Dashboard
       preferences: Preferences
+      show: Dashboard
     events:
       edit: Edit
       index: Events
@@ -263,6 +255,7 @@ ja:
       edit: Edit
       index: Projects
       new: New Project
+    site_name: 24 Pull Requests
     static:
       about: About
       homepage: Home
@@ -283,6 +276,8 @@ ja:
     preferences: 設定
     profile: プロフィール
   no_suggestions: あなたはまだプロジェクトをオススメをしていません。
+  notices:
+    auth_failed: Authorization has failed.
   nov_reminder:
     how_to_contribute: to find out how to contribute 24 pull requests between December 1st and December 24th. Your contributions can be tiny, as simple as fixing a typo, to something incredible. Speed up Rails. Document Express. Fix a bug that you reported.
   open_source_yey: Open Source FTW!
@@ -310,14 +305,12 @@ ja:
     ignored_organisations: Ignored organisations
     information: 後からいつでもメールの設定を変更することができます。
     languages: あなたはどの言語を知っていますか?
-    remove: アカウントを削除する
     save: 保存
     save_and_continue: 保存後、続ける
     setup_help: 24 Pull Requests を始めるにあたり、まず最初に以下のフォームに記入してください。
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: アカウントを設定してください
-    twitter: Twitter アカウント
   preferred_languages: 好きな言語
   projects:
     admin:
@@ -358,15 +351,14 @@ ja:
   pull_request:
     download:
       tooltip: 通常、私たちは pull request を毎時チェックしますが、もし望むのであれば、今すぐ確認することができます。
-    twitter_message: 'I just gifted a pull request for https://24pullrequests.com, check it out: %{issue_url}'
   pull_requests:
     count: "%{count} の Pull Request が既に作成されました!"
-    language:
-      count: "%{language} で %{count} の Pull Requests が既に作成されました!"
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: "%{language} で %{count} の Pull Requests が既に作成されました!"
     latest:
       count: 最新の Pull Request (合計 %{count})
   reactivate: Reactivate
@@ -377,13 +369,6 @@ ja:
   suggested_projects: オススメのプロジェクト
   suggestions:
     title: 私のオススメ
-  twitter:
-    account_linked: あなたの Twitter アカウントとは既にリンクしています! あなたがOSSへの pull request をする度に私たちはツイートします。
-    account_removed: あなたの Twitter アカウントとのリンクを削除しました。
-    auth_failed: Authorization has failed.
-    link_account:
-      text: あなたの Twitter アカウントとリンクしましょう
-      tooltip: あなたの Twitter アカウントとリンクすると、あなたがOSSへの pull request をする度に私たちはツイートします!
   unsubscribe:
     invalid_token: Invalid subscription token
     login: GitHub username or email address

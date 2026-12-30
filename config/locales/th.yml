@@ -104,9 +104,6 @@ th:
     not_december: 24 Pull Requests runs from 1st-24th December, come back then!
     pull_requests: Wonder what people are up to this holiday? Check out these pull requests, or submit a pull request now and find yours here!
     synchronize: เชื่อมต่อข้อมูล pull request
-    tweet_progress:
-      one:
-      other:
   deactivate: Deactivate
   delete: Delete
   delete_account:
@@ -159,7 +156,6 @@ th:
   everything: ทั้งหมด
   exempli_gratia: e.g.
   featured_projects: Featured Projects
-  follow_user: ติดตาม @%{twitter}
   gifts:
     calendar_link: public calendar
     description: คุณสามารถจัดการ pull request หรือเลือก &amp; "24 Pull Requests" ของคุณเอง
@@ -167,10 +163,7 @@ th:
       date: Date
       gift_it: Gift it!
       pull_requests: Contributions
-      tweet: Tweet about your gift!
     give: ให้สิ่งที่มีความหมายกับโครงการที่คุณชื่นชอบ
-    link_twitter: Link Twitter account
-    link_twitter_desc: Want to share information about 24 Pull Requests and your gifts? %{link_twitter} and gift some code to open-source projects.
     no_pull_requests: You don’t have any pull-requests
     none: ยังไม่ได้ให้อะไร
     title: ของขวัญที่มอบให้
@@ -190,7 +183,7 @@ th:
     involved:
       contributing_path: Here's our primer
       description: คุณสามารถช่วยเหลือโครงการโอเพ่นซอร์สได้หลายวิธี อาทิเช่น การปรับปรุงข้อมูล แก้ไขบัค และเพิ่มลูกเล่นใหม่
-      take_a_look: "ถ้าคุณไม่มีประสบการณ์ในโครงการโอเพ่นซอร์สคุณสามารถศึกษาข้อมูลได้จากลิ้งค์ข้างต้น %{contributing_path}"
+      take_a_look: ถ้าคุณไม่มีประสบการณ์ในโครงการโอเพ่นซอร์สคุณสามารถศึกษาข้อมูลได้จากลิ้งค์ข้างต้น %{contributing_path}
       title: มีส่วนร่วม
     join_the_chat: พูดคุยได้ใน Gitter, %{link_to_chat}.
     login_with_github: Log in with GitHub
@@ -241,14 +234,13 @@ th:
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Edit
       index: Contributions
       new: New Contribution
     dashboards:
-      show: Dashboard
       preferences: Preferences
+      show: Dashboard
     events:
       edit: Edit
       index: Events
@@ -263,6 +255,7 @@ th:
       edit: Edit
       index: Projects
       new: New Project
+    site_name: 24 Pull Requests
     static:
       about: About
       homepage: Home
@@ -283,6 +276,8 @@ th:
     preferences: ตั้งค่า
     profile: ประวัติ
   no_suggestions: คุณยังไม่เคยแนะนำโครงการ
+  notices:
+    auth_failed: Authorization has failed.
   nov_reminder:
     how_to_contribute: to find out how to contribute 24 pull requests between December 1st and December 24th. Your contributions can be tiny, as simple as fixing a typo, to something incredible. Speed up Rails. Document Express. Fix a bug that you reported.
   open_source_yey: โอเพ่นซอร์ส จงเจริญ!
@@ -310,14 +305,12 @@ th:
     ignored_organisations: Ignored organisations
     information: คุณสามารถแก้ไขการตั้งค่าอีเมลได้ในภายหลัง
     languages: คุณรู้ภาษาไหนบ้าง?
-    remove: ลบบัญชี
     save: Save
     save_and_continue: บันทึก
     setup_help: To get started with 24 Pull Requests, please first fill up the following form.
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: ตั้งค่าอีเมล
-    twitter: บัญชีทวิตเตอร์
   preferred_languages: ภาาาที่เลือก
   projects:
     admin:
@@ -358,15 +351,14 @@ th:
   pull_request:
     download:
       tooltip: เราจะตรวจสอบ pull request ทุกๆชั่วโมงแต่คุณสามารถตรวจสอบได้ตอนนี้
-    twitter_message: ได้ส่ง pull request สำหรับ https://24pullrequests.com %{issue_url}
   pull_requests:
     count: "%{count} pull request ถูกส่งแล้ว"
-    language:
-      count: "%{count} pull request ที่ถูกสร้างใน %{language}!"
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: "%{count} pull request ที่ถูกสร้างใน %{language}!"
     latest:
       count: pull request ล่าสุด (ทั้งหมด %{count})
   reactivate: Reactivate
@@ -377,13 +369,6 @@ th:
   suggested_projects: โครงการที่เคยแนะนำ
   suggestions:
     title: My Suggestions
-  twitter:
-    account_linked: เชื่อมต่อกับบัญชีทวิตเตอร์ของคุณแล้ว เราจะโพสทุกครั้งที่มีการส่ง pull request
-    account_removed: ยกเลิกการเชื่อมต่อบัญชีทวิตเตอร์ของคุณแล้ว
-    auth_failed: Authorization has failed.
-    link_account:
-      text: เชื่อมต่อกับบัญชีทวิตเตอร์
-      tooltip: ถ้าคุณเชื่อมต่อบัญชีทวิตเตอร์เราจะโพสทุกครั้งที่คุณส่ง pull request
   unsubscribe:
     invalid_token: Invalid subscription token
     login: GitHub username or email address

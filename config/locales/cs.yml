@@ -104,9 +104,6 @@ cs:
     not_december: 24 Pull Requests probíhá od 1. do 24. prosince - přijďte později.
     pull_requests: Zajímá vás co ostatní dělají tyto Vánoce? Podívejte se na tyhle pull requesty a nebo pošlete nějaké vlastní - najdete je pak zde!
     synchronize: Synchronizovat pull requesty
-    tweet_progress:
-      one:
-      other:
   deactivate: Deactivate
   delete: Delete
   delete_account:
@@ -159,7 +156,6 @@ cs:
   everything: Vše
   exempli_gratia: e.g.
   featured_projects: Featured Projects
-  follow_user: Sleduj @%{twitter}
   gifts:
     calendar_link: veřejném kalendáři
     description: Tady můžete spravovat své pull requesty připravit si vlastní set "dvaceti čtyř pull requestů".
@@ -167,10 +163,7 @@ cs:
       date: Datum
       gift_it: Daruj!
       pull_requests: Pull Requesty
-      tweet: Tweetni o tomto dárku!
     give: Daruj něco dobrého projektům, které máš rád
-    link_twitter: Připojte Twitter account
-    link_twitter_desc: Chcete sdílet informace o 24 Pull Requests a dárcích? %{link_twitter} a darum nějaké dárky open source projektům.
     no_pull_requests: Nemáš žádné pull requesty
     none: Zatím nebylo nic darováno.
     title: Darovaný kód
@@ -190,7 +183,7 @@ cs:
     involved:
       contributing_path: special page
       description: 'Je tu mnoho cest jak se zapojit do open source projektů: vylepšete dokumentaci, opravujte problémy a bugy, zlepšete kvalitu kódu a vylepšete testy, nebo přidejte chybějící funkci.'
-      take_a_look: "Pokud jste noví v open source, prosím podívejte se. %{contributing_path}."
+      take_a_look: Pokud jste noví v open source, prosím podívejte se. %{contributing_path}.
       title: Zapojte se
     join_the_chat: Zapojte se do chatu na Gitteru, %{link_to_chat}.
     login_with_github: Log in with GitHub
@@ -241,14 +234,13 @@ cs:
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Edit
       index: Contributions
       new: New Contribution
     dashboards:
-      show: Dashboard
       preferences: Preferences
+      show: Dashboard
     events:
       edit: Edit
       index: Events
@@ -263,6 +255,7 @@ cs:
       edit: Edit
       index: Projects
       new: New Project
+    site_name: 24 Pull Requests
     static:
       about: About
       homepage: Home
@@ -283,6 +276,8 @@ cs:
     preferences: Nastavení
     profile: Profil
   no_suggestions: Zatím jsi nedoporučil žádné projekty.
+  notices:
+    auth_failed: Authorization has failed.
   nov_reminder:
     how_to_contribute: to find out how to contribute 24 pull requests between December 1st and December 24th. Your contributions can be tiny, as simple as fixing a typo, to something incredible. Speed up Rails. Document Express. Fix a bug that you reported.
   open_source_yey: Open Source FTW!
@@ -310,14 +305,12 @@ cs:
     ignored_organisations: Ignored organisations
     information: Vždy můžete své e-mailové nastavení upravit.
     languages: Jaké jazyky znáte?
-    remove: Odstranit účet
     save: Uložit
     save_and_continue: Uložit a pokračovat
     setup_help: Než začnete, prosím vyplňte tento formulář
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: Nastavte si své osobní preference
-    twitter: Twitter účet
   preferred_languages: Preferované jazyky
   projects:
     admin:
@@ -358,15 +351,14 @@ cs:
   pull_request:
     download:
       tooltip: Běžně aktualizujeme vaše pull requesty každou hodinu, můžete je ale aktualizovat hned.
-    twitter_message: 'Právě jsem daroval pull request pro https://24pullrequests.com, sledujte: %{issue_url}'
   pull_requests:
     count: "%{count} pull requestů již bylo odesláno!"
-    language:
-      count: "%{count} pull requestů v jazyce %{language} již bylo odesláno!"
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: "%{count} pull requestů v jazyce %{language} již bylo odesláno!"
     latest:
       count: Poslední pull requesty (%{count} celkem)
   reactivate: Reactivate
@@ -377,13 +369,6 @@ cs:
   suggested_projects: doporučených projektů
   suggestions:
     title: Mé návrhy
-  twitter:
-    account_linked: Váš Twitter účet byl připojen! Budeme tweetovat vaše pull requesty.
-    account_removed: Váš Twitter účet byl odebrán.
-    auth_failed: Authorization has failed.
-    link_account:
-      text: Připojte Váš Twitter účet
-      tooltip: Když připojíte Váš Twitter účet, tak budeme tweetovat vaše pull requesty!
   unsubscribe:
     invalid_token: Invalid subscription token
     login: GitHub username or email address

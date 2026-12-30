@@ -20,7 +20,6 @@ class GiftsController < ApplicationController
     gift = current_user.new_gift(gift_params)
 
     if gift.save
-      gift.contribution.post_tweet if tweet?
       gift_given
     else
       gift_failed(gift)
@@ -80,10 +79,6 @@ class GiftsController < ApplicationController
   end
 
   def gift_permitted_params
-    params.require(:gift).permit(:contribution_id, :date, :tweet)
-  end
-
-  def tweet?
-    gift_permitted_params[:tweet] == 'true'
+    params.require(:gift).permit(:contribution_id, :date)
   end
 end

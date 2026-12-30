@@ -104,9 +104,6 @@ de:
     not_december: 24 Pull Requests läuft vom 1. bis 24. Dezember, komm dann wieder!
     pull_requests: Fragst du dich, was die Leute an den Feiertagen vorhaben? Schau dir diese Pull Requests an or reiche eine eigenen ein!
     synchronize: Pull Requests synchronisieren
-    tweet_progress:
-      one:
-      other:
   deactivate: Deaktivieren
   delete: Löschen
   delete_account:
@@ -159,7 +156,6 @@ de:
   everything: Alles
   exempli_gratia: e.g.
   featured_projects: Ausgewählte Projekte
-  follow_user: Folge @%{twitter}
   gifts:
     calendar_link: öffentlicher Kalender
     description: Hier kannst du deine Pull Requests verwalten und deine eigenen "24 Pull Requests" ausgewählen.
@@ -167,10 +163,7 @@ de:
       date: Datum
       gift_it: Verschenke es!
       pull_requests: Beiträge
-      tweet: Tweete über dein Geschenk!
     give: Verschenke etwas Bedeutsames an ein Projekt, das du liebst
-    link_twitter: Twitter-Account verlinken
-    link_twitter_desc: Möchtest du Informationen zu 24 Pull Requests und deinen Geschenken teilen? %{link_twitter} und verschenke etwas Code an Open-Source Projekte.
     no_pull_requests: Du hast keine Pull Requests
     none: Noch nichts verschenkt.
     title: Geschenkter Code
@@ -190,7 +183,7 @@ de:
     involved:
       contributing_path: Hier ist unser Leitfaden
       description: 'Es gibt viele Wege, sich an einem Open-Source-Projekt zu beteiligen: Du kannst die Dokumentation verbessern, vorhandene Problemberichte bearbeiten, die Code-Qualität oder Testabdeckung verbessern oder auch neue Funktionen hinzufügen.'
-      take_a_look: "Schau nach, falls du neu in Open-Source bist. %{contributing_path}."
+      take_a_look: Schau nach, falls du neu in Open-Source bist. %{contributing_path}.
       title: Mach mit
     join_the_chat: Komm in den Chat im Gitter, %{link_to_chat}.
     login_with_github: Melde dich mit GitHub an
@@ -241,14 +234,13 @@ de:
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Bearbeiten
       index: Beiträge
       new: Neuer Beitrag
     dashboards:
-      show: Dashboard
       preferences: Einstellungen
+      show: Dashboard
     events:
       edit: Bearbeiten
       index: Events
@@ -263,6 +255,7 @@ de:
       edit: Bearbeiten
       index: Projekte
       new: Neues Projekt
+    site_name: 24 Pull Requests
     static:
       about: Über
       homepage: Startseite
@@ -283,6 +276,8 @@ de:
     preferences: Einstellungen
     profile: Profil
   no_suggestions: Du hast bisher keine vorgeschlagenen Projekte
+  notices:
+    auth_failed: Authorization has failed.
   nov_reminder:
     how_to_contribute: um herauszufinden, wie man im Advent 24 Pull Requests einreichen kann.
   open_source_yey: Open-Source FTW!
@@ -310,14 +305,12 @@ de:
     ignored_organisations: Ignorierte Organisationen
     information: Du kannst deine Email-Einstellungen auch später noch bearbeiten.
     languages: Welche Sprachen beherrschst Du?
-    remove: Konto löschen
     save: Speichern
     save_and_continue: Speichern und weiter
     setup_help: Um mit 24 Pull Requests zu beginnen, fülle bitte zuerst das folgende Formular aus.
     time_zone: Zeitzone
     time_zone_message: Wähle bitte eine Zeitzone, um deine Pull Requests korrekt anzuzeigen.
     title: Email-Einstellungen
-    twitter: Twitter-Konto
   preferred_languages: Bevorzugte Sprachen
   projects:
     admin:
@@ -358,15 +351,14 @@ de:
   pull_request:
     download:
       tooltip: Normalerweise suchen wir stündlich nach neuen Pull Requests, aber wenn du es wirklich willst können wir sofort nachsehen.
-    twitter_message: 'Ich habe gerade einen Pull Request für https://24pullrequests.com eröffnet, schau her: %{issue_url}'
   pull_requests:
     count: Bereits %{count} Pull Requests versendet!
-    language:
-      count: Bereits %{count} Pull Requests in %{language} versendet!
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: Bereits %{count} Pull Requests in %{language} versendet!
     latest:
       count: Neueste Pull Requests (%{count} insgesamt)
   reactivate: Reaktivieren
@@ -377,13 +369,6 @@ de:
   suggested_projects: Vorgeschlagene Projekte
   suggestions:
     title: Meine Vorschläge
-  twitter:
-    account_linked: Dein Twitter-Konto wurde verbunden! Wir werden für dich twittern wann immer du einen Pull Request eröffnest.
-    account_removed: Dein Twitter-Konto wurde entfernt.
-    auth_failed: Authorization has failed.
-    link_account:
-      text: Verbinde dein Twitter-Konto
-      tooltip: Wenn du dein Twitter-Konto verbindest, werden wir für dich twittern wann immer du eine Pull Request eröffnest!
   unsubscribe:
     invalid_token: Ungültiges Abonnement-Token
     login: GitHub-Benutzername oder -E-Mail-Adresse

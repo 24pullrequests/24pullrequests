@@ -1,4 +1,6 @@
 class User < ApplicationRecord
+  self.ignored_columns += %w[twitter_token twitter_secret twitter_nickname]
+
   attr_writer :gift_factory
 
   has_many :contributions,       dependent: :destroy

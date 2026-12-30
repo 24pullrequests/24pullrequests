@@ -153,9 +153,6 @@ en:
     not_december: 24 Pull Requests runs from 1st-24th December, come back then!
     pull_requests: Wonder what people are up to this holiday? Check out these contributions, or make a contribution now and find yours here!
     synchronize: Synchronize Pull Requests
-    tweet_progress:
-      one: I’ve made 1 contribution in December! Join me in giving back to open source with @24pullrequests.
-      other: I’ve made %{count} contributions in December! Join me in giving back to open source with @24pullrequests.
   date:
     formats:
       gift: '%B %-d'
@@ -229,7 +226,6 @@ en:
     see_you_html: See you on <strong>December 1st, %{year}</strong>, Happy Hacking!
     stats_html: In %{year}, over 24 days, <b>%{contributors}</b> contributors submitted <b>%{contributions}</b> contributions to <b>%{projects}</b> different open source projects.
     title: 24 Pull Requests is finished for %{year}
-  follow_user: Follow @%{twitter}
   gifts:
     calendar_link: public calendar
     description: Here you can manage your contributions and select &amp; curate your own set of “24 Pull Requests”.
@@ -237,10 +233,7 @@ en:
       date: Date
       gift_it: Gift it!
       pull_requests: Contributions
-      tweet: Tweet about your gift!
     give: Gift something meaningful to a project you love
-    link_twitter: Link Twitter account
-    link_twitter_desc: Want to share information about 24 Pull Requests and your gifts? %{link_twitter} and gift some code to open-source projects.
     no_pull_requests: You don’t have any pull-requests
     none: Nothing gifted yet.
     title: Gifted Code
@@ -382,6 +375,7 @@ en:
   no_suggestions: You haven’t suggested any projects yet.
   notices:
     account_deleted: Your account was successfully deleted
+    auth_failed: Authorization has failed.
     cannot_edit_project: You can't edit this project!
     confirmation_email_failed: Unable to send confirmation email. Please try again later.
     confirmation_email_sent: Confirmation email sent. Please check your inbox.
@@ -432,14 +426,12 @@ en:
       search_label: 'Search languages'
       selected: 'Selected languages'
     languages: Which languages do you prefer?
-    remove: Unlink Twitter Account
     save: Save
     save_and_continue: Save and Continue
     setup_help: To get started with 24 Pull Requests, please first fill up the following form.
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: Set your personal preferences
-    twitter: Twitter Account
   preferred_languages: Preferred Languages
   projects:
     admin:
@@ -511,7 +503,6 @@ en:
   pull_request:
     download:
       tooltip: We usually check for pull requests every hour, but you can check now.
-    twitter_message: 'I just gifted an open source contribution for https://24pullrequests.com, check it out: %{issue_url}'
   pull_requests:
     count: "%{count} contributions already made!"
     language:
@@ -547,13 +538,6 @@ en:
     suffixFromNow: 'from now'
     year: 'about a year'
     years: '%d years'
-  twitter:
-    account_linked: Your Twitter account has been linked! We’ll post a tweet whenever you make a contribution.
-    account_removed: Your Twitter account has been removed.
-    auth_failed: Authorization has failed.
-    link_account:
-      text: Link Your Twitter Account
-      tooltip: If you link your Twitter account, we’ll post a tweet whenever you make a contribution!
   unsubscribe:
     invalid_token: Invalid subscription token
     login: GitHub username or email address

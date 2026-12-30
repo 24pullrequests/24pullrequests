@@ -104,9 +104,6 @@ pl:
     not_december: 24 Pull Requests działa od 1-24 grudnia, wróć wtedy!
     pull_requests: Zastanawiasz się, jacy ludzie są do tego święta? Sprawdź te wkłady lub dokonaj wkładu teraz i znajdź swój tutaj!
     synchronize: Synchronizuj Pull Requesty
-    tweet_progress:
-      one: Stworzyłem 1 wkład w grudniu! Dołącz do mnie w odwdzięczaniu się dla open source z @24pullrequests.
-      other: Stworzyłem %{count} wkładów w grudniu! Dołącz do mnie w odwdzięczaniu się dla open source z @24pullrequests.
   deactivate: Dezaktywuj
   delete: Usuń
   delete_account:
@@ -159,7 +156,6 @@ pl:
   everything: Wszystko
   exempli_gratia: np.
   featured_projects: Wyróżnione projekty
-  follow_user: Obserwuj @%{twitter}
   gifts:
     calendar_link: publiczny kalendarz
     description: Tutaj możesz zarządzać swoimi wkładami i wybrać &amp; opiekuj się swoim własnym zestawem “24 Pull Requests”.
@@ -167,10 +163,7 @@ pl:
       date: Data
       gift_it: Podaruj to!
       pull_requests: Wkłady
-      tweet: Tweetuj o swoim prezencie!
     give: Podaruj coś znaczącego projektowi, który kochasz
-    link_twitter: Połącz konto na Twitterze
-    link_twitter_desc: Czy chcesz udostępnić informacje o 24 Pull Requests i swoich prezentach? %{link_twitter} i podaruj trochę kodu projektom open source.
     no_pull_requests: Nie masz żadnych pull-requestów
     none: Jeszcze nic nie podarowane.
     title: Podarowany kod
@@ -241,14 +234,13 @@ pl:
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Edit
       index: Contributions
       new: New Contribution
     dashboards:
-      show: Dashboard
       preferences: Preferences
+      show: Dashboard
     events:
       edit: Edit
       index: Events
@@ -263,6 +255,7 @@ pl:
       edit: Edit
       index: Projects
       new: New Project
+    site_name: 24 Pull Requests
     static:
       about: About
       homepage: Home
@@ -283,6 +276,8 @@ pl:
     preferences: Preferencje
     profile: Profil
   no_suggestions: Nie zaproponowałeś jeszcze żadnych projektów.
+  notices:
+    auth_failed: Autoryzacja nie powiodła się.
   nov_reminder:
     how_to_contribute: aby dowiedzieć się, jak dołączyć do 24 Pull Requests między 1 grudnia, a 24 grudnia. Twój wkład może być niewielki, tak prosty jak naprawienie literówki, lub też coś niesamowitego. Przyspiesz Rails. Dokumentuj Express. Napraw zgłoszony przez ciebie błąd.
   open_source_yey: Open Source FTW!
@@ -310,14 +305,12 @@ pl:
     ignored_organisations: Ignorowane organizacje
     information: Zawsze możesz zmienić swoje preferencje dotyczące poczty e-mail później.
     languages: Jakie języki preferujesz?
-    remove: Odłącz konto na Twitterze
     save: Zapisz
     save_and_continue: Zapisz i kontynuuj
     setup_help: Aby rozpocząć korzystanie z 24 Pull Requests, najpierw wypełnij poniższy formularz.
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: Ustaw swoje osobiste preferencje
-    twitter: Konto Twitter
   preferred_languages: Preferowane języki
   projects:
     admin:
@@ -358,15 +351,14 @@ pl:
   pull_request:
     download:
       tooltip: Zwykle sprawdzamy pull requesty co godzinę, ale możesz to sprawdzić teraz.
-    twitter_message: 'Właśnie podarowałem wkład open source dla https://24pullrequests.com, sprawdź to: %{issue_url}'
   pull_requests:
     count: "%{count} wkładków już wniesionych!"
-    language:
-      count: "%{count} wkładków już wniesionych w %{language}!"
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: "%{count} wkładków już wniesionych w %{language}!"
     latest:
       count: Najnowsze wkłady (%{count} total)
   reactivate: Reaktywuj
@@ -377,13 +369,6 @@ pl:
   suggested_projects: Sugerowane projekty
   suggestions:
     title: Moje sugestie
-  twitter:
-    account_linked: Twoje konto na Twitterze zostało połączone! Opublikujemy tweeta za każdym razem, gdy wniesiesz wkład.
-    account_removed: Twoje konto na Twitterze zostało odłączone.
-    auth_failed: Autoryzacja nie powiodła się.
-    link_account:
-      text: Połącz swoje konto na Twitterze
-      tooltip: Jeśli połączysz swoje konto na Twitterze, za każdym razem, gdy wniesiesz wkład, opublikujemy tweeta!
   unsubscribe:
     invalid_token: Nieprawidłowy token subskrypcji
     login: Nazwa użytkownika GitHub lub adres e-mail

@@ -104,9 +104,6 @@ ru:
     not_december: 24 пулл-реквеста проходят только с 1 по 24 декабря, приходите в это время!
     pull_requests: Интересно чем заняты люди в эти праздники? Проверьте эти пулл-реквесты, или пришлите ваш пулл-реквест и найдите здесь себя!
     synchronize: Синхронизировать
-    tweet_progress:
-      one:
-      other:
   deactivate: Выключить
   delete: Удалить
   delete_account:
@@ -159,7 +156,6 @@ ru:
   everything: Всё
   exempli_gratia: например
   featured_projects: Featured Projects
-  follow_user: Читать @%{twitter}
   gifts:
     calendar_link: календаре
     description: Здесь вы можете управлять вашими пулл-реквестами
@@ -167,10 +163,7 @@ ru:
       date: Дата
       gift_it: Подарить!
       pull_requests: Пулл-реквесты
-      tweet: Твитнуть о вашем подарке!
     give: Подарите проекту полезный код.
-    link_twitter: Ссылка на твиттер
-    link_twitter_desc: Хотите поделиться информацией о 24 Пулл-реквеста и ваших подарках? %{link_twitter} и подарите Ваш код в проекты с открытым кодом.
     no_pull_requests: У вас нет пулл-реквестов
     none: Пока ничего не подарено.
     title: Подаренный код
@@ -190,7 +183,7 @@ ru:
     involved:
       contributing_path: Here's our primer
       description: 'Есть множество способов помочь проектам с открытым исходным кодом: совершенствование документации, помощь в исправлении существующих проблем и ошибок, улучшение качества кода и покрытия тестами или добавление новых возможностей.'
-      take_a_look: "Если вы новичок в open source, то это продлится недолго. %{contributing_path}."
+      take_a_look: Если вы новичок в open source, то это продлится недолго. %{contributing_path}.
       title: Примите участие
     join_the_chat: Заходите в наш Gitter чат, %{link_to_chat}.
     login_with_github: Войти через GitHub
@@ -241,14 +234,13 @@ ru:
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Edit
       index: Contributions
       new: New Contribution
     dashboards:
-      show: Dashboard
       preferences: Preferences
+      show: Dashboard
     events:
       edit: Edit
       index: Events
@@ -263,6 +255,7 @@ ru:
       edit: Edit
       index: Projects
       new: New Project
+    site_name: 24 Pull Requests
     static:
       about: About
       homepage: Home
@@ -283,6 +276,8 @@ ru:
     preferences: Настройки
     profile: Профиль
   no_suggestions: Пока рекомендаций нет, и это печально.
+  notices:
+    auth_failed: Авторизация не удалась.
   nov_reminder:
     how_to_contribute: 'узнай как внести свой вклад в виде 24 пулл-реквестов с 1-го по 24-ое декабря. Ваша помощь может помощь может быть разной: от исправления опечатки до чего-то невообразимого. Ускорить Rails. Document Express. Исправление ошибки, о которой Вы сообщили.'
   open_source_yey: Open Source FTW!
@@ -310,14 +305,12 @@ ru:
     ignored_organisations: Ignored organisations
     information: Вы в любой момент сможете изменить настройки почтовой рассылки.
     languages: Какие языки вы предпочитаете?
-    remove: Удалить учетную запись
     save: Сохранить
     save_and_continue: Сохранить и продолжить
     setup_help: Для того, что бы начать 24 Пулл-реквеста, пожалуйста, сначала заполните следующую форму
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: Настройки рассылки
-    twitter: Twitter
   preferred_languages: Предпочитаемые языки
   projects:
     admin:
@@ -358,15 +351,14 @@ ru:
   pull_request:
     download:
       tooltip: Обычно мы проверяем пулл-реквесты каждый час, но никто не запрещает вам сделать это прямо сейчас.
-    twitter_message: 'Я только что послал пулл-реквест на https://24pullrequests.com, зацените: %{issue_url}'
   pull_requests:
     count: 'Уже сделано пулл-реквестов: %{count}'
-    language:
-      count: 'Пулл-реквестов на %{language}: %{count}'
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: 'Пулл-реквестов на %{language}: %{count}'
     latest:
       count: Недавние пулл-реквесты (%{count})
   reactivate: Reactivate
@@ -377,13 +369,6 @@ ru:
   suggested_projects: " — Рекомендованные проекты"
   suggestions:
     title: Рекомендации
-  twitter:
-    account_linked: Мы привязали вашу учетную запись в твиттере! Теперь мы будем автоматически твитить, как только вы сделаете пулл-реквест.
-    account_removed: Мы забыли про вашу учетную запись в твиттере.
-    auth_failed: Авторизация не удалась.
-    link_account:
-      text: Привязать ваш твиттер
-      tooltip: Если вы привяжете вашу учетную запись в твиттере, то мы сможем твитить про ваши пулл-реквесты!
   unsubscribe:
     invalid_token: Invalid subscription token
     login: GitHub username or email address

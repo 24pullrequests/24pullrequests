@@ -23,7 +23,7 @@ class SessionsController < ApplicationController
   end
 
   def failure
-    redirect_to(root_path, notice: I18n.t('twitter.auth_failed'))
+    redirect_to(root_path, notice: I18n.t('notices.auth_failed'))
   end
 
   private
