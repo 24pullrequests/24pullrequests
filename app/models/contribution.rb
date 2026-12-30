@@ -52,24 +52,6 @@ class Contribution < ApplicationRecord
       User.where(id: Contribution.valid_date_range(year).map(&:user_id).compact.uniq)
     end
 
-    def create_from_github(json)
-      create(initialize_from_github(json))
-    end
-
-    def initialize_from_github(json)
-      {
-        title:      json['payload']['pull_request']['title'],
-        issue_url:  json['payload']['pull_request']['_links']['html']['href'],
-        created_at: json['payload']['pull_request']['created_at'],
-        state:      json['payload']['pull_request']['state'],
-        body:       json['payload']['pull_request']['body'],
-        merged:     json['payload']['pull_request']['merged'],
-        merged_by_id: (json['payload']['pull_request']['merged_by'] || {})['id'],
-        repo_name:  json['repo']['name'],
-        language:   json['repo']['language']
-      }
-    end
-
     def in_date_range?
       return false if ENV['DISABLED'].present?
       earliest, latest = campaign_date_bounds
