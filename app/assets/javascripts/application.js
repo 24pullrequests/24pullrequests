@@ -19,5 +19,4 @@
 //= require bootstrap/tooltip
 //= require jquery.timeago
 //= require scroll_to_top
-//= require jquery.icheck
 //= require_tree .

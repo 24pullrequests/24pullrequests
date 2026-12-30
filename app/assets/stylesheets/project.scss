@@ -18,20 +18,67 @@
   }
 }
 
-#clear_languages, #clear_labels {
-  display: inline-block;
-  margin-left: 5px;
-  margin-bottom: 10px;
-  top: -3px;
-}
-
 .js #filters input[type="submit"] {
   display: none;
 }
 
-#filters .checkbox {
-  display: inline-block;
-  label {
-    padding: 0;
+.no-js #filters .filter-clear {
+  display: none;
+}
+
+#filters {
+  .filter-group {
+    margin-bottom: 10px;
+  }
+
+  .form-group {
+    display: inline;
+  }
+
+  .checkbox {
+    display: inline-block;
+    margin: 0 0 5px 5px;
+
+    label {
+      padding: 0;
+    }
+
+    input {
+      position: absolute;
+      opacity: 0;
+    }
+  }
+
+  .checkbox label span,
+  .filter-clear {
+    display: inline-block;
+    margin: 0;
+    padding: 7px 9px;
+    font-size: 13px;
+    line-height: 15px;
+    color: #fff;
+    background-color: rgba(188, 59, 59, 0.4);
+    border: 0;
+    border-radius: 3px;
+    cursor: pointer;
+
+    &:hover {
+      background-color: rgba(188, 59, 59, 0.7);
+    }
+  }
+
+  .filter-clear {
+    margin: 0 -4px 5px 5px;
+  }
+
+  .checkbox input:checked + span,
+  .filter-group:not(:has(input:checked)) .filter-clear {
+    background-color: #BC3B3B;
+  }
+
+  .checkbox input:focus-visible + span,
+  .filter-clear:focus-visible {
+    outline: 2px solid #333;
+    outline-offset: 1px;
   }
 }
