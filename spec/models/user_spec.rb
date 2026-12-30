@@ -427,6 +427,15 @@ describe User, type: :model do
 
       expect(gifted_days).to eq(first => 22, second => 2, third => 1)
     end
+
+    it 'gifts the earliest contribution of a day on that day' do
+      later = create(:contribution, user: user, created_at: Time.zone.local(year, 12, 22, 15))
+      earlier = create(:contribution, user: user, created_at: Time.zone.local(year, 12, 22, 9))
+
+      user.gift_unspent_contributions!
+
+      expect(gifted_days).to eq(earlier => 22, later => 1)
+    end
   end
 
   describe '.admin?' do
