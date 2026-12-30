@@ -141,7 +141,6 @@ tr:
   contributors_using_language: "%{language} kullanan katkıcılar"
   dashboard:
     christmas_activity: Yılbaşına giden süreçte senin için takip ettiğimiz tüm aktiviteleri burada görebilirsin.
-    gift_it: Hediye et!
     give_a_gift: Görünüşe göre bugün hiç kod hediye etmedin. Yeni katkılarını hediye etmek ister misin?
     help_out: Katkıda bulunmak istediğin bir proje aklına gelmiyor mu? Popüler projelerden bir liste hazırladık.
     no_pull_requests: Henüz hiç katkı yapmadın, ne bekliyorsun?!
@@ -239,11 +238,8 @@ tr:
   how_to_contribute: Nasıl katkıda bulunulur?
   information:
     codetriage: CodeTriage ile açık kaynağa her seferinde bir issue ile karşılık ver. Favori deponuzdan her gün bir issue alırsın; böylece daha derine iner, daha çok öğrenir ve kullandığın kodla bağını korursun.
-    get_ready: Her şeyi yeniden yapacağımız 24 Pull Requests %{year} için hazır ol!
     happy_holidays_see_you: Mutlu yıllar, her şeyi yeniden yapacağımız gelecek yıl görüşmek üzere!
     help_open_source: 'Bu arada açık kaynak projelere yardım etmek ister misin? Şu harika girişimlere göz at:'
-    last_year_stats: "%{year} yılında, 24 gün boyunca <b>%{contributors}</b> katkıcı, <b>%{projects}</b> farklı açık kaynak projeye <b>%{pull_requests}</b> katkı yaptı."
-    title: 24 Pull Requests %{year} başladı
   language:
     contributors:
       count: "%{language} kullanan %{count} katkıcı"

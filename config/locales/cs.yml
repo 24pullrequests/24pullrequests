@@ -92,7 +92,6 @@ cs:
   contributors_using_language: vývojářů používá %{language}
   dashboard:
     christmas_activity: Zde pro vás trackujeme všechnu vaši aktivitu v průběhu prosince
-    gift_it: Daruj!
     give_a_gift: Vypadá to, že jste dnes zatím neposlali žádný pull request. Chcete poslat svůj dnešní pull request?
     help_out: Nevíte jakému projektu pomoci? Dali jsme do kupy seznam projektů, které by vás mohli zajímat.
     no_pull_requests: Zatím jsi neposlal žádný pull request, na co čekáš?!
@@ -148,11 +147,8 @@ cs:
   how_to_contribute: Jak se zapojit?
   information:
     codetriage: Give back to open source, one issue at a time, with CodeTriage. You’ll get one issue from your favorite repo per day to help you dig deeper, learn more, and stay involved with the code you rely on.
-    get_ready: Připravte se na 24 Pull Requests %{year}, kdy to celé zopakujeme.
     happy_holidays_see_you: Veselé svátky a uvidíme se znovu za rok!
     help_open_source: 'Chceš mezitím pomoci open source projektům? Sleduj ostatní skvělé akce:'
-    last_year_stats: V roce %{year}, v průběhu dvaceti čtyř dnů, <b>%{contributors}</b> vývojářů poslalo <b>%{pull_requests}</b> pull requestů do <b>%{projects}</b> různých open source projektů.
-    title: 24 Pull Requests %{year} je tu
   language:
     contributors:
       count: "%{count} vývojářů používá %{language}"

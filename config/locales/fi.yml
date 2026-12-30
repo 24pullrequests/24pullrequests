@@ -92,7 +92,6 @@ fi:
   contributors_using_language: Kehittäjää käyttää %{language}
   dashboard:
     christmas_activity: Täältä näet kaikki tapahtumat mitä olemme jäljittäneet sinulle tämän Joulun juoksusta.
-    gift_it: Gift it!
     give_a_gift: Näyttää siltä että et ole lahjoittanut yhtään koodia tänään. Haluaisitko lahjoittaa
     help_out: 'Etkö keksi projektia mitä haluaisit auttaa? Me olemme laittaneet yhteen listan suosituista projekteista:'
     no_pull_requests: Et ole lähettänyt yhtään vetopyyntöä, mitä oikein odotat?!
@@ -148,11 +147,8 @@ fi:
   how_to_contribute: Miten auttaa?
   information:
     codetriage: Anna takaisin avoimelle lähdekoodille, yksi issue kerralla CodeTriagella. Saat yhden issuen lempi repostasi päivässä auttaen sinua kaivamaan syvemmälle, oppimaan uutta ja pitämään sinut mukana koodissa josta olet riippuvainen.
-    get_ready: Valmistaudu 24 Pull Requests %{year} jolloin teemme tämän kaiken uudestaan!
     happy_holidays_see_you: Happy Holidays and see you all next year when we do it all again!
     help_open_source: 'Haluatko auttaa avoimen lähdekoodin projekteja sillä välin? Katso myös nämä muut loistava aloitteet:'
-    last_year_stats: Vuonna %{year}, yli 24 päivää, <b>%{contributors}</b> kehittäjää lähetti <b>%{pull_requests}</b> vetopyyntöä <b>%{projects}</b> eriin avoimen lähdekoodin projektiin.
-    title: 24 Pull Requests %{year} on jo ovella
   language:
     contributors:
       count: "%{count} Kehittäjää käyttää %{language}"

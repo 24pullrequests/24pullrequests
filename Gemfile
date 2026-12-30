@@ -17,7 +17,6 @@ gem 'simple_form'
 gem 'rails-i18n'
 gem 'octicons_helper', '~> 19.43'
 gem 'rack-canonical-host'
-gem 'draper'
 gem 'responders'
 gem 'sassc-rails'
 gem 'puma'
@@ -35,7 +34,7 @@ group :development do
   gem 'web-console'
 end
 
-group :development, :test, :cucumber do
+group :development, :test do
   gem 'minitest', '< 7'
   gem 'i18n-tasks'
   gem 'rspec-rails'

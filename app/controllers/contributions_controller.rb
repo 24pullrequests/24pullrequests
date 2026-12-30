@@ -48,8 +48,12 @@ class ContributionsController < ApplicationController
   end
 
   def meta
-    @pull_requests_decorator = PullRequestsDecorator.new(pull_requests)
-    respond_with @pull_requests_decorator
+    @pull_requests = pull_requests.page(1)
+
+    respond_to do |format|
+      format.html
+      format.json { render json: { count: pull_requests.count, total_pages: @pull_requests.total_pages } }
+    end
   end
 
   protected

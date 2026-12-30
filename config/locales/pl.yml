@@ -92,7 +92,6 @@ pl:
   contributors_using_language: Współtwórcy używający %{language}
   dashboard:
     christmas_activity: Tutaj możesz zobaczyć całą aktywność, którą śledziliśmy dla ciebie w okresie poprzedzającym święta.
-    gift_it: Podaruj to!
     give_a_gift: Wygląda na to, że nie podarowałeś dzisiaj żadnego kodu. Czy chciałbyś podarować swój nowy wkład?
     help_out: Nie możesz wymyślić projektu, w którym chciałbyś pomóc? Zebraliśmy tutaj listę popularnych projektów.
     no_pull_requests: Nie dokonałeś żadnych wkładów, na co czekasz?!
@@ -148,11 +147,8 @@ pl:
   how_to_contribute: Jak wnieść swój wkład?
   information:
     codetriage: Odwdzięcz się dla open source, jedno issue na raz, z CodeTriage. Będziesz otrzymywać jedno issue ze swojego ulubionego repozytorium dziennie, aby pomóc ci zagłębić się w szczegóły, dowiedzieć się więcej i pozostać zaangażowanym w kod, na którym polegasz.
-    get_ready: Przygotuj się na 24 Pull Requests %{year} kiedy zrobimy to wszystko ponownie!
     happy_holidays_see_you: Wesołych Świąt i do zobaczenia w przyszłym roku, kiedy zrobimy to wszystko ponownie!
     help_open_source: 'Chcesz w międzyczasie pomóc w projektach open source? Sprawdź te inne wspaniałe inicjatywy:'
-    last_year_stats: W %{year}, ponad 24 dni, <b>%{contributors}</b> współtwórcy stworzyli <b>%{pull_requests}</b> wkłady do <b>%{projects}</b> różnych projektów open source.
-    title: Przed nami 24 Pull Requests %{year}
   language:
     contributors:
       count: "%{count} Współtwórcy używający język %{language}"

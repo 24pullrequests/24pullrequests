@@ -92,7 +92,6 @@ uk:
   contributors_using_language: Розробники, які використовують %{language}
   dashboard:
     christmas_activity: Тут ви можете побачити всю діяльність, яку ми зібрали для вас напередодні Різдва.
-    gift_it: Gift it!
     give_a_gift: Схоже ви ще не подарували нікому код сьогодні. Ви б хотіли зробити подарунок?
     help_out: Не знаєте якому проекту допомогти? Ми зібрали список популярних проектів
     no_pull_requests: Ви не послали жодного пул реквесту, що ж ви чекаєте?!
@@ -148,11 +147,8 @@ uk:
   how_to_contribute: Як розпочати?
   information:
     codetriage: Віддячте open source проектам разом з CodeTriage. Отримайте одне завдання на день, з ваших улюбленних репозиторіїв, та набувайте досвіду.
-    get_ready: Готуймося до 24 Пулл Реквеста %{year}, покажем на що ми здатні!
     happy_holidays_see_you: Happy Holidays and see you all next year when we do it all again!
     help_open_source: 'Готовий допомогти проекту? Ця інформація стенется в нагоді:'
-    last_year_stats: В %{year}, за 24 дні, <b>%{contributors}</b> розробників надіслалі <b>%{pull_requests}</b> пул рекстів до <b>%{projects}</b> різноманітних open source проектів.
-    title: 24 Пулл Реквеста %{year} вже близько
   language:
     contributors:
       count: "%{count} розробників використовує %{language}"

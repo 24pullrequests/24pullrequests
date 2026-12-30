@@ -8,7 +8,7 @@ ja:
     more_info: またこのサイトは、支援するプロジェクトの提案、貢献するためのガイド、毎日投稿される pull request の紹介も提供します。
     on_github: 'このサイトは GitHub 上でオープンソースとして開発されています:'
     on_gitter: 'Chat with the community on Gitter:'
-    on_mastodon: 'Twitter アカウントもあります:'
+    on_mastodon: 'Mastodon アカウントもあります:'
     sponsors:
       details: 24 Pull Requests はスポンサーのご支援、ご寄付によって成り立っています。
       get_in_touch: 'あなたがスポンサーシップや何か他のことについて連絡を取りたい場合は、私たちにメールを送ってください:'
@@ -92,7 +92,6 @@ ja:
   contributors_using_language: Contributors using %{language}
   dashboard:
     christmas_activity: ここではクリスマスまでにあなたが行い、トレースされたすべての活動を見ることができます。
-    gift_it: Gift it!
     give_a_gift: Looks like you haven't gifted any code today. Would you like to gift your new pull requests?
     help_out: 貢献したいプロジェクトが思いつきませんか? ここにポピュラーなプロジェクトを集めたので、参考にしてください。
     no_pull_requests: あなたはまだ pull request を送信していません、何を待っているのですか!?
@@ -148,11 +147,8 @@ ja:
   how_to_contribute: 貢献するには？
   information:
     codetriage: Give back to open source, one issue at a time, with CodeTriage. You'll get one issue from your favorite repo per day to help you dig deeper, learn more, and stay involved with the code you rely on.
-    get_ready: Get ready for 24 Pull Requests %{year} when we do it all again!
     happy_holidays_see_you: Happy Holidays and see you all next year when we do it all again!
     help_open_source: 'Want to help out with open source projects in the meantime? Check out these other great initiatives:'
-    last_year_stats: In %{year}, over 24 days, <b>%{contributors}</b> contributors submitted <b>%{pull_requests}</b> pull requests to <b>%{projects}</b> different open source projects.
-    title: 24 Pull Requests %{year} is upon us
   language:
     contributors:
       count: "%{count} Contributors using %{language}"
