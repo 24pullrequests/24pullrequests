@@ -1,4 +1,4 @@
-$(document).on('ready', function(){
+$(function(){
   var form       = $('form#new_project[action="/projects"]'),
       github_url = form.find('#project_github_url'),
       text       = github_url.data('autofill-text') || 'Fill out the form from the github repo',
@@ -27,7 +27,7 @@ $(document).on('ready', function(){
       }
     });
 
-    req.success(function(data){
+    req.done(function(data){
       github_url.val(data.repository.html_url);
       form.find('#project_name').val(data.repository.name);
       form.find('#project_description').val(data.repository.description);
@@ -54,7 +54,7 @@ $(document).on('ready', function(){
       }
     });
 
-    req.complete(function(data){
+    req.always(function(){
       button.text(text);
     });
   });
