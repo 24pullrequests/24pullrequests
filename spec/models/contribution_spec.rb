@@ -25,6 +25,13 @@ describe Contribution, type: :model do
       expect(contribution.errors[:issue_url].count).to eq 0
     end
 
+    it 'strips whitespace around the url' do
+      contribution.issue_url = " https://24pullrequests.com/\n"
+      contribution.valid?
+      expect(contribution.errors[:issue_url].count).to eq 0
+      expect(contribution.issue_url).to eq "https://24pullrequests.com/"
+    end
+
     it 'allows empty url' do
       contribution.issue_url = ""
       contribution.valid?
@@ -35,6 +42,14 @@ describe Contribution, type: :model do
       contribution.issue_url = "24pullrequests.com/"
       contribution.valid?
       expect(contribution.errors[:issue_url].count).to eq 1
+    end
+
+    it 'errors on a url that is not http or https' do
+      ['javascript:alert(1)', 'data:text/html,x', "javascript:alert(1)//\nhttps://example.com"].each do |url|
+        contribution.issue_url = url
+        contribution.valid?
+        expect(contribution.errors[:issue_url].count).to eq 1
+      end
     end
 
     it 'errors on long body' do

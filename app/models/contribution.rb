@@ -4,8 +4,10 @@ class Contribution < ApplicationRecord
   after_save { if user then user.update_contribution_count end }
   after_destroy { if user then user.update_contribution_count end }
 
+  normalizes :issue_url, with: ->(url) { url.strip }
+
   validates :issue_url, uniqueness: { scope: :user_id }, if: :pull_request?
-  validates_format_of :issue_url, :with => URI::regexp(), allow_blank: true
+  validates_format_of :issue_url, :with => /\Ahttps?:\/\/\S+\z/i, allow_blank: true
 
   validates :body, presence: true, length: { maximum: 300 }, unless: :pull_request?
   validates :repo_name, presence: true, unless: :pull_request?
