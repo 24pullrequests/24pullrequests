@@ -2,7 +2,6 @@ class UsersController < ApplicationController
   before_action :ensure_logged_in, only: [:projects]
 
   respond_to :html, :json
-  respond_to :js, only: [:index, :mergers]
 
   def index
     @users = User.order('contributions_count desc, nickname asc').page params[:page]
