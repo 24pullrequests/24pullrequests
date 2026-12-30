@@ -4,7 +4,9 @@
   <%= form.input :repo_name, label: t("contributions.new.form.repo_name"), placeholder: t("contributions.new.form.repo_name_placeholder"), required: true, disabled: !Contribution.in_date_range? %>
   <%= form.input :issue_url, label: t("contributions.new.form.issue_url"), placeholder: t("contributions.new.form.issue_url_placeholder"), disabled: !Contribution.in_date_range? %>
   <%= form.input :body, label: t("contributions.new.form.body"), placeholder: t("contributions.new.form.body_placeholder"), required: true, input_html: {rows: 5}, disabled: !Contribution.in_date_range? %>
-  <%= form.input :created_at, label: t("contributions.new.form.created_at"), as: :string, input_html: { class: "js-contribution-datetimepicker", value: form.object.created_at || Time.current.to_formatted_s(:db) }, required: true, disabled: !Contribution.in_date_range? %>
+  <% created_at = (form.object.created_at || Time.current).utc.strftime("%Y-%m-%dT%H:%M") %>
+  <% year = Tfpullrequests::Application.current_year %>
+  <%= form.input :created_at, label: t("contributions.new.form.created_at"), as: :string, input_html: { type: "datetime-local", class: "js-contribution-date", value: created_at, data: { utc: created_at }, min: "#{year}-12-01T00:00", max: "#{year}-12-24T23:59" }, required: true, disabled: !Contribution.in_date_range? %>
   <div class="form-group">
     <div class="col-sm-offset-2 col-sm-10 col-md-4">
       <%= form.submit t("contributions.new.save"), class: "btn btn-success", disabled: !Contribution.in_date_range? %>

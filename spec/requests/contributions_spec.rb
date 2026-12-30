@@ -97,7 +97,7 @@ describe 'Contribution', type: :request do
   describe 'contribution times from a browser outside UTC', js: true do
     let!(:user) { create :user }
     let(:year) { Tfpullrequests::Application.current_year }
-    let(:field) { '.js-contribution-datetimepicker' }
+    let(:field) { '.js-contribution-date' }
 
     before do
       login user
@@ -109,19 +109,25 @@ describe 'Contribution', type: :request do
 
       fill_in 'contribution_repo_name', with: 'octocat/hello'
       fill_in 'contribution_body', with: 'Fixed a bug'
-      page.execute_script("document.querySelector('#{field}').value = '#{year}/12/10 15:30'")
+      page.execute_script("document.querySelector('#{field}').value = '#{year}-12-10T15:30'")
       click_on 'Record your contribution'
 
       expect(page).to have_content 'octocat/hello'
       expect(user.contributions.last.created_at).to eq Time.utc(year, 12, 10, 4, 30)
     end
 
-    it 'stores the same instant when the field already holds the UTC ISO string' do
+    it 'keeps the picked time when the form is shown again with an error' do
       visit new_contribution_path
 
       fill_in 'contribution_repo_name', with: 'octocat/hello'
+      page.execute_script("document.querySelector('#{field}').value = '#{year}-12-10T15:30'")
+      page.execute_script("document.querySelector('form.simple_form').noValidate = true")
+      click_on 'Record your contribution'
+
+      expect(page).to have_css '.contribution_body.has-error'
+      expect(find(field).value).to eq "#{year}-12-10T15:30"
+
       fill_in 'contribution_body', with: 'Fixed a bug'
-      page.execute_script("document.querySelector('#{field}').value = '#{year}-12-10T04:30:00.000Z'")
       click_on 'Record your contribution'
 
       expect(page).to have_content 'octocat/hello'
@@ -133,7 +139,7 @@ describe 'Contribution', type: :request do
 
       visit edit_contribution_path(contribution)
 
-      expect(find(field).value).to eq "#{year}/12/11 02:30"
+      expect(find(field).value).to eq "#{year}-12-11T02:30"
 
       fill_in 'contribution_body', with: 'New test'
       click_on 'Record your contribution'
