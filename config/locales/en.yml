@@ -141,7 +141,6 @@ en:
   contributors_using_language: Contributors using %{language}
   dashboard:
     christmas_activity: This is where you can see all the activity we’ve tracked for you in the run up to the holidays.
-    gift_it: Gift it!
     give_a_gift: Looks like you haven’t gifted any code today. Would you like to gift your new contributions?
     help_out: Can’t think of a project you’d like to help contribute to? We’ve put together a list of popular projects here.
     no_pull_requests: You’ve not made any contributions, what are you waiting for?!
@@ -239,11 +238,8 @@ en:
   how_to_contribute: How to contribute?
   information:
     codetriage: Give back to open source, one issue at a time, with CodeTriage. You’ll get one issue from your favorite repo per day to help you dig deeper, learn more, and stay involved with the code you rely on.
-    get_ready: Get ready for 24 Pull Requests %{year} when we do it all again!
     happy_holidays_see_you: Happy Holidays and see you all next year when we do it all again!
     help_open_source: 'Want to help out with open source projects in the meantime? Check out these other great initiatives:'
-    last_year_stats: In %{year}, over 24 days, <b>%{contributors}</b> contributors made <b>%{pull_requests}</b> contributions to <b>%{projects}</b> different open source projects.
-    title: 24 Pull Requests %{year} is upon us
   language:
     contributors:
       count: "%{count} Contributors using %{language}"

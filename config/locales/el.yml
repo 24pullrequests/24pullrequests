@@ -92,7 +92,6 @@ el:
   contributors_using_language: Προγραμματιστες χρησιμοποιουν %{language}
   dashboard:
     christmas_activity: Εδώ μπορείς να δεις τη δραστηριότητα σου για τις μέρες μέχρι τα Χριστούγεννα.
-    gift_it: Δώρισε το!
     give_a_gift: Δεν έχετε δωρίσει κώδικα σήμερα. Θέλεις να δώσεις ένα δώρο;
     help_out: Δεν μπορείς να σκεφτείς κάποιο project που μπορείς να βοηθήσεις; Δημιουργήσαμε μια λίστα με δημοφιλή projects.
     no_pull_requests: Δεν έχεις στείλει καθόλου pull requests, τί περιμένεις;!
@@ -148,11 +147,8 @@ el:
   how_to_contribute: Πώς να συνεισφέρετε
   information:
     codetriage: Δώσε πίσω στον ανοικτό κώδικα, με το CodeTriage. Θα λάβεις ένα πρόβλημα από το αγαπημένο σου repo κάθε μέρα για να σε βοηθήσεις να μάθεις περισσότερα, να σκάψεις βαθύτερα και να μείνεις αναμεμειγμένος με κώδικα στον οποίο μπορείς να βασιστείς.
-    get_ready: Ετοιμαστείτε για το 24 Pull Requests %{year}, όπου θα ξανακάνουμε το ίδιο!
     happy_holidays_see_you: Καλές Γιορτές και θα τα ξαναπούμε του χρόνου!
     help_open_source: 'Θέλεις να βοηθήσεις με projects ανοικτού κώδικα μέχρι τότε? Κοίταξε σε αυτές τις άλλες μεγάλες πρωτοβουλίες:'
-    last_year_stats: Το %{year}, σε 24 days, <b>%{contributors}</b> προγραμματιστές υπόβαλαν <b>%{pull_requests}</b> pull requests σε <b>%{projects}</b> διαφορετικά projects ανοικτού κώδικα.
-    title: 24 Pull Requests %{year} εχει φτασει!
   language:
     contributors:
       count: "%{count} Προγραμματιστες χρησιμοποιουν %{language}"

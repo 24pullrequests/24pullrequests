@@ -92,7 +92,6 @@ zh_Hans:
   contributors_using_language: 开发者使用 %{language}
   dashboard:
     christmas_activity: 在这里，您可以看到直至圣诞节前您所有被记录的活动。
-    gift_it: 赠与！
     give_a_gift: 看起来你今天还没有赠送任何代码。你想现在去赠出一份代码吗？
     help_out: 想不出你想要参与的项目吗？我们帮您整理好了一些热门的项目：
     no_pull_requests: 您还没有发送任何合并请求(pull request)， 你还等什么呢？！
@@ -148,11 +147,8 @@ zh_Hans:
   how_to_contribute: 如何贡献？
   information:
     codetriage: 感恩回馈开源，一次一个问题(issue)，CodeTriage与你同行。你会每天从你喜欢的项目那分配到一个问题（issue），并引导你越学越多，参与撰写大家日常所依赖的代码里。
-    get_ready: 准备好，24 Pull Requests %{year}！ 让我们再次做到这一切！
     happy_holidays_see_you: Happy Holidays and see you all next year when we do it all again!
     help_open_source: 还想要同时帮助其他开源项目吗？去看看这几个开源项目倡议吧：
-    last_year_stats: 在 %{year}年， 的24天里， <b>%{contributors}</b> 名开发者提交了 <b>%{pull_requests}</b> 次合并请求(pull request) 提供给 <b>%{projects}</b> 个不同的开源项目。
-    title: 24 Pull Requests %{year} is upon us
   language:
     contributors:
       count: "%{count} 名开发者使用 %{language}"

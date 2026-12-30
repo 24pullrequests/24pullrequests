@@ -92,7 +92,6 @@ pt_br:
   contributors_using_language: Desenvolvedores usando %{language}
   dashboard:
     christmas_activity: Aqui é onde você pode ver todas as atividades que nós estamos monitorando para você na corrida até o Natal.
-    gift_it: Preseteie!
     give_a_gift: Parece que você não presenteou ninguém hoje. Você gostaria de presentear alguem
     help_out: Não consegue pensar em um projeto para ajudar? Nós juntamos uma lista de projetos populares para você
     no_pull_requests: Você ainda não enviou nenhum pull request, o que você está esperando?!
@@ -148,11 +147,8 @@ pt_br:
   how_to_contribute: Como contribuir?
   information:
     codetriage: Ajude os projetos open sources, um issue de cada vez, com CodeTriage. Você pegará um issue do seu repositório favorito por dia para ajudar a ir mais fundo, aprenda mais, se envolva mais com o código de você usa.
-    get_ready: Se prepare para 24 Pull Requests %{year} quando faremos tudo novamente!
     happy_holidays_see_you: Boas festas e vejo vocês no próximo ano, quando faremos tudo novamente!
     help_open_source: 'Quer ajudar projetos open source enquanto isso? Dê uma olhada nessas ótimas iniciativas:'
-    last_year_stats: Em %{year}, durante 24 dias, <b>%{contributors}</b> desenvolvedores fizeram <b>%{pull_requests}</b> pull requests para <b>%{projects}</b> diferentes projetos open source.
-    title: 24 Pull Requests %{year} está entre nós
   language:
     contributors:
       count: "%{count} desenvolvedores usando %{language}"

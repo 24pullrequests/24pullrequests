@@ -52,10 +52,6 @@ GEM
       globalid (>= 0.3.6)
     activemodel (8.1.4.1)
       activesupport (= 8.1.4.1)
-    activemodel-serializers-xml (1.0.3)
-      activemodel (>= 5.0.0.a)
-      activesupport (>= 5.0.0.a)
-      builder (~> 3.1)
     activerecord (8.1.4.1)
       activemodel (= 8.1.4.1)
       activesupport (= 8.1.4.1)
@@ -133,13 +129,6 @@ GEM
     database_cleaner-core (2.1.0)
     date (3.7.1)
     diff-lcs (1.6.2)
-    draper (4.0.6)
-      actionpack (>= 5.0)
-      activemodel (>= 5.0)
-      activemodel-serializers-xml (>= 1.0)
-      activesupport (>= 5.0)
-      request_store (>= 1.0)
-      ruby2_keywords
     drb (2.3.2)
     erb (6.1.0)
     erubi (1.13.1)
@@ -376,8 +365,6 @@ GEM
     regexp_parser (2.14.0)
     reline (0.8.0)
       io-console (~> 0.9)
-    request_store (1.7.0)
-      rack (>= 1.4)
     responders (3.2.1)
       actionpack (>= 7.0)
       railties (>= 7.0)
@@ -400,7 +387,6 @@ GEM
       rspec-support (>= 3.13.0, < 5.0.0)
     rspec-support (3.13.8)
     ruby-progressbar (1.13.0)
-    ruby2_keywords (0.0.5)
     sassc (2.4.0)
       ffi (~> 1.9)
     sassc-rails (2.1.2)
@@ -477,7 +463,6 @@ DEPENDENCIES
   commonmarker (~> 3.0)
   cuprite
   database_cleaner
-  draper
   factory_bot_rails (= 6.5.1)
   faker
   faraday (= 2.17.0)
