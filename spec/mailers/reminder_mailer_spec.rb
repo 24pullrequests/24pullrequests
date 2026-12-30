@@ -4,16 +4,14 @@ describe ReminderMailer, type: :mailer do
   let(:user) do
     allow(Project).to receive_message_chain(:order, :limit).and_return(Project.where(nil))
 
-    mock_model(User,
-    {
-      nickname: 'David',
-      email: 'david@example.com',
-      languages: ['Ruby'],
-      skills: [],
-      contributions: double(:contribution, year: []),
-      suggested_projects: Project.all,
-      unsubscribe_token: 'unsubscribe-token'
-    })
+    build_stubbed(:user, nickname: 'David', email: 'david@example.com', unsubscribe_token: 'unsubscribe-token').tap do |user|
+      allow(user).to receive_messages(
+        languages: ['Ruby'],
+        skills: [],
+        contributions: double(:contribution, year: []),
+        suggested_projects: Project.all
+      )
+    end
   end
 
   shared_examples :reminder_mailer do |subject:, this_time:, next_time:|

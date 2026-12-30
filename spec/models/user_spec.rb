@@ -218,9 +218,7 @@ describe User, type: :model do
   end
 
   describe '.avatar_url' do
-    subject { user }
-
-    its(:avatar_url) { is_expected.to eq "https://avatars.githubusercontent.com/u/#{user.uid}?size=80" }
+    it { expect(user.avatar_url).to eq "https://avatars.githubusercontent.com/u/#{user.uid}?size=80" }
   end
 
   describe '.check_email_changed' do
@@ -309,8 +307,7 @@ describe User, type: :model do
       allow_any_instance_of(User).to receive(:repo_languages).and_return(repo_languages)
     end
 
-    subject { user }
-    its(:skills) { should have(3).skills }
+    it { expect(user.skills.size).to eq 3 }
   end
 
   describe '.languages' do

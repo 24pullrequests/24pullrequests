@@ -4,9 +4,9 @@ describe ConfirmationMailer, type: :mailer do
   describe 'confirmation' do
     let(:token) { 'abcdefg12345' }
     let(:user) do
-      mock_model(User, nickname:           'David',
-                       email:              'david@example.com',
-                       confirmation_token: token)
+      build_stubbed(:user, nickname:           'David',
+                           email:              'david@example.com',
+                           confirmation_token: token)
     end
     let(:mail) { ConfirmationMailer.confirmation(user) }
 

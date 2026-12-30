@@ -41,9 +41,6 @@ group :development, :test, :cucumber do
   gem 'rspec-rails'
   gem 'rails-controller-testing'
 
-  gem 'rspec-its', require: false
-  gem 'rspec-collection_matchers', require: false
-  gem 'rspec-activemodel-mocks', require: false
   gem 'factory_bot_rails', '6.5.1'
   gem 'faker'
   gem 'brakeman'
