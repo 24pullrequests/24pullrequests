@@ -30,10 +30,6 @@ class Organisation < ApplicationRecord
     end
   end
 
-  def active_languages
-    contributions.map(&:language).uniq!
-  end
-
   def to_param
     login
   end

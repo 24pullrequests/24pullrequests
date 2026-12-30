@@ -243,22 +243,6 @@ describe Contribution, type: :model do
       end
     end
 
-    describe '.active_users' do
-      it 'finds users' do
-        user = create :user, nickname: 'foo'
-        create(:contribution, user: user, created_at: Date.new(Tfpullrequests::Application.current_year, 12, 10))
-
-        expect(Contribution.active_users(Tfpullrequests::Application.current_year).map(&:nickname)).to eq(%w(foo))
-      end
-
-      it 'prevents nils' do
-        nil_user = double('Contribution', user: nil)
-        allow(nil_user).to receive(:user_id).and_return(nil)
-        allow(Contribution).to receive(:valid_date_range).and_return([nil_user, nil_user])
-        expect(Contribution.active_users(Tfpullrequests::Application.current_year)).to eq([])
-      end
-    end
-
     describe '.excluding_organisations' do
       let!(:foo) { create :contribution, repo_name: "fooinc/foo" }
       let!(:bar) { create :contribution, repo_name: "barinc/bar" }

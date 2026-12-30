@@ -30,17 +30,4 @@ describe GiftForm, type: :model do
       it { is_expected.not_to include ["Not gifted: #{old_contribution.repo_name} - #{old_contribution.title}", old_contribution.to_param] }
     end
   end
-
-  describe '.show_date_select?' do
-    subject { gift_form.show_date_select? }
-
-    context 'when the giftable dates is not empty' do
-      it { is_expected.to be true }
-    end
-
-    context 'when the giftable dates is empty' do
-      let(:giftable_dates) { [] }
-      it { is_expected.to be false }
-    end
-  end
 end

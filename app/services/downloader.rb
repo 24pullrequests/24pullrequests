@@ -45,12 +45,4 @@ class Downloader
   def user_downloader
     @user_downloader ||= Rails.application.config.pull_request_downloader.call(user.nickname, @access_token)
   end
-
-  def gifted_any_today?
-    user.gift_for(Time.zone.today).present?
-  end
-
-  def auto_gift_today(pull_request)
-    user.gifts.create(contribution_id: pull_request.id, date: Time.zone.today)
-  end
 end
