@@ -18,7 +18,6 @@
 //= require bootstrap/tab
 //= require bootstrap/tooltip
 //= require jquery.timeago
-//= require jquery.datetimepicker
 //= require scroll_to_top
 //= require jquery.icheck
 //= require_tree .
