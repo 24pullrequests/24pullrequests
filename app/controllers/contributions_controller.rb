@@ -28,7 +28,7 @@ class ContributionsController < ApplicationController
 
   def update
     @contribution = current_user.contributions.find_by_id(params[:id])
-    redirect_to root_path, notice: t('contributions.notice.not_authorized') unless @contribution.present? && @contribution.can_edit?(current_user)
+    return redirect_to root_path, notice: t('contributions.notice.not_authorized') unless @contribution.present? && @contribution.can_edit?(current_user)
     if @contribution.update(contribution_params)
       redirect_to @contribution, notice: t('contributions.notice.edit_success')
     else
@@ -42,7 +42,7 @@ class ContributionsController < ApplicationController
 
   def destroy
     @contribution = current_user.contributions.find_by_id(params[:id])
-    redirect_to root_path, notice: t('contributions.notice.not_authorized') unless @contribution.present?
+    return redirect_to root_path, notice: t('contributions.notice.not_authorized') unless @contribution.present?
     @contribution.destroy!
     redirect_back(fallback_location: root_path, notice: t('contributions.notice.destroy_success'))
   end
