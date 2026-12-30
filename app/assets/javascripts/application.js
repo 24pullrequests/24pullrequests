@@ -12,8 +12,11 @@
 //
 //= require jquery
 //= require jquery_ujs
-//= require bootstrap-sprockets
-//= require typeahead.min
+//= require bootstrap/transition
+//= require bootstrap/alert
+//= require bootstrap/dropdown
+//= require bootstrap/tab
+//= require bootstrap/tooltip
 //= require jquery.timeago
 //= require jquery.datetimepicker
 //= require emojione

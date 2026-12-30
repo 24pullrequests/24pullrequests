@@ -7,7 +7,10 @@
   <%= form.input :homepage %>
   <%= form.input :featured %>
   <%= form.input :description, :input_html => {:rows => 5}, :label => 'Summary' %>
-  <%= form.input :main_language, :input_html => {:data => {:provide => "typeahead", :source => Project::LANGUAGES}, :autocomplete => 'off', :placeholder => "Ruby, C++, Java, Python..."} %>
+  <%= form.input :main_language, :input_html => {:list => "project-languages", :placeholder => "Ruby, C++, Java, Python..."} %>
+  <datalist id="project-languages">
+    <%= options_for_select(Project::LANGUAGES) %>
+  </datalist>
   <%= form.association :labels, collection: Label.all, as: :check_boxes %>
   <div class="form-group">
     <div class="col-md-offset-2 col-sm-10">

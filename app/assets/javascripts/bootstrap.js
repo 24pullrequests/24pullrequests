@@ -1,22 +1,7 @@
-window.languageAutocomplete = function() {
-  var $typeahead = $("[data-provide=typeahead]");
-
-  if (!$typeahead.length) {
-    return false;
-  }
-
-  var projectLanguages = $typeahead.data("source");
-
-  $typeahead.typeahead({
-    local: projectLanguages
-  });
-};
-
 jQuery.timeago.settings.allowFuture = true;
 jQuery.extend(jQuery.timeago.settings.strings, jQuery(document.body).data("timeago-strings") || {});
 
 jQuery(function() {
-  $("a[rel=popover]").popover();
   $(".tooltip").tooltip();
   $("[rel=tooltip]").tooltip();
 
@@ -25,8 +10,6 @@ jQuery(function() {
   $("#presents a").click(function(e) {
     e.preventDefault();
     $(this).tab("show");
-
-    languageAutocomplete();
   });
 });
 
