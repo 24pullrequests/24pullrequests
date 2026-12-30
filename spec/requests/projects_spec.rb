@@ -213,7 +213,7 @@ describe 'Projects', type: :request do
       end
 
       it 'should display projects for any selected languages' do
-        all('.icheckbox_line', text: 'Java').first.click
+        find('#filters label', text: 'Java').click
 
         within '#projects' do
           expect(page).to have_css('.ruby')
@@ -222,7 +222,7 @@ describe 'Projects', type: :request do
       end
 
       it 'should reset active filter when clicking "All Languages"' do
-        all('.icheckbox_line', text: 'All Languages').first.click
+        click_button 'All Languages'
         within '#projects' do
           expect(page).to have_css('.ruby')
           expect(page).to have_css('.java')
