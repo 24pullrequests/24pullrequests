@@ -104,9 +104,6 @@ it:
     not_december: 24 Pull Requests runs from 1st-24th December, come back then!
     pull_requests: Wonder what people are up to this holiday? Check out these pull requests, or submit a pull request now and find yours here!
     synchronize: Sincronizza pull request
-    tweet_progress:
-      one:
-      other:
   deactivate: Deactivate
   delete: Delete
   delete_account:
@@ -159,7 +156,6 @@ it:
   everything: Tutto
   exempli_gratia: p.e.
   featured_projects: Featured Projects
-  follow_user: Segui @%{twitter}
   gifts:
     calendar_link: calendario pubblico
     description: Da qui puoi gestire le tue pull request e curare il tuo set di  "24 Pull Requests".
@@ -167,10 +163,7 @@ it:
       date: Data
       gift_it: Regalalo!
       pull_requests: Pull Request
-      tweet: Twitta a proposito del tuo regalo!
     give: Regala qualcosa di importante ai progetti che ami
-    link_twitter: Link Twitter account
-    link_twitter_desc: Want to share information about 24 Pull Requests and your gifts? %{link_twitter} and gift some code to open-source projects.
     no_pull_requests: You don’t have any pull-requests
     none: Nessun regalo fatto.
     title: Codici regalati
@@ -190,7 +183,7 @@ it:
     involved:
       contributing_path: pagina speciale
       description: 'Ci sono un sacco di modi per contribuire ai progetti open source: migliorare la documentazione, sistemare problemi e bugs, migliorare la qualità del codice e dei test o aggiungendo nuove funzionalità.'
-      take_a_look: "Se sei nuovo nel mondo dell'open source, inizia da qui. %{contributing_path}."
+      take_a_look: Se sei nuovo nel mondo dell'open source, inizia da qui. %{contributing_path}.
       title: Partecipa
     join_the_chat: Raggiungici sulla chat Gitter, %{link_to_chat}.
     login_with_github: Log in with GitHub
@@ -241,14 +234,13 @@ it:
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Edit
       index: Contributions
       new: New Contribution
     dashboards:
-      show: Dashboard
       preferences: Preferences
+      show: Dashboard
     events:
       edit: Edit
       index: Events
@@ -263,6 +255,7 @@ it:
       edit: Edit
       index: Projects
       new: New Project
+    site_name: 24 Pull Requests
     static:
       about: About
       homepage: Home
@@ -283,6 +276,8 @@ it:
     preferences: Preferenze
     profile: Profilo
   no_suggestions: Non hai consigliato nessun progetto.
+  notices:
+    auth_failed: Authorization has failed.
   nov_reminder:
     how_to_contribute: to find out how to contribute 24 pull requests between December 1st and December 24th. Your contributions can be tiny, as simple as fixing a typo, to something incredible. Speed up Rails. Document Express. Fix a bug that you reported.
   open_source_yey: Open Source FTW!
@@ -310,14 +305,12 @@ it:
     ignored_organisations: Ignored organisations
     information: Puoi sempre modificare le tue preferenze email più tardi.
     languages: Che linguaggi conosci?
-    remove: Rimuovi profilo
     save: Save
     save_and_continue: Salva e continua
     setup_help: To get started with 24 Pull Requests, please first fill up the following form.
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: Imposta le notifiche
-    twitter: Profilo Twitter
   preferred_languages: Lingue preferite
   projects:
     admin:
@@ -358,15 +351,14 @@ it:
   pull_request:
     download:
       tooltip: Di solito controlliamo le pull request ogni ora, ma puoi controllare ora se proprio vuoi.
-    twitter_message: 'Ho appena regalato una pull request per https://24pullrequests.com, dai un''occhiata: %{issue_url}'
   pull_requests:
     count: Sono state fatte %{count} pull request!
-    language:
-      count: Sono state fatte %{count} pull request per %{language}!
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: Sono state fatte %{count} pull request per %{language}!
     latest:
       count: Ultime pull requests (%{count} in totale)
   reactivate: Reactivate
@@ -377,13 +369,6 @@ it:
   suggested_projects: Progetti consigliati
   suggestions:
     title: I miei suggerimenti
-  twitter:
-    account_linked: Il tuo account Twitter è stato collegato! Posteremo un tweet ogni volta che apri una pull request.
-    account_removed: Il tuo account Twitter è stato rimosso.
-    auth_failed: Authorization has failed.
-    link_account:
-      text: Collega il tuo account Twitter
-      tooltip: Se colleghi il tuo account Twitter, posteremo ogni volta che aprirai una pull request!
   unsubscribe:
     invalid_token: Invalid subscription token
     login: GitHub username or email address

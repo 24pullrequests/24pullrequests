@@ -153,9 +153,6 @@ tr:
     not_december: 24 Pull Requests 1-24 Aralık tarihleri arasında yapılır, o zaman tekrar gel!
     pull_requests: Bu tatilde insanların neler yaptığını merak mı ediyorsun? Bu katkılara göz at ya da hemen bir katkı yap ve kendininkini burada gör!
     synchronize: Pull Request'leri Senkronize Et
-    tweet_progress:
-      one: Aralık'ta 1 katkı yaptım! @24pullrequests ile açık kaynağa karşılık vermek için sen de katıl.
-      other: Aralık'ta %{count} katkı yaptım! @24pullrequests ile açık kaynağa karşılık vermek için sen de katıl.
   date:
     formats:
       gift: '%-d %B'
@@ -229,7 +226,6 @@ tr:
     see_you_html: <strong>1 Aralık %{year}</strong> tarihinde görüşmek üzere, iyi kodlamalar!
     stats_html: "%{year} yılında, 24 gün boyunca <b>%{contributors}</b> katkıcı, <b>%{projects}</b> farklı açık kaynak projeye <b>%{contributions}</b> katkı gönderdi."
     title: 24 Pull Requests %{year} sona erdi
-  follow_user: "@%{twitter} hesabını takip et"
   gifts:
     calendar_link: herkese açık takviminde
     description: Buradan katkılarını yönetebilir, kendi “24 Pull Requests” setini seçip düzenleyebilirsin.
@@ -237,10 +233,7 @@ tr:
       date: Tarih
       gift_it: Hediye et!
       pull_requests: Katkılar
-      tweet: Hediyen hakkında tweet at!
     give: Sevdiğin bir projeye anlamlı bir hediye ver
-    link_twitter: Twitter hesabını bağla
-    link_twitter_desc: 24 Pull Requests ve hediyelerin hakkında paylaşım yapmak ister misin? %{link_twitter} ve açık kaynak projelere kod hediye et.
     no_pull_requests: Hiç pull request'in yok
     none: Henüz hiçbir şey hediye edilmedi.
     title: Hediye Edilen Kod
@@ -382,6 +375,7 @@ tr:
   no_suggestions: Henüz hiç proje önermedin.
   notices:
     account_deleted: Hesabınız başarıyla silindi
+    auth_failed: Yetkilendirme başarısız oldu.
     cannot_edit_project: Bu projeyi düzenleyemezsiniz!
     confirmation_email_failed: Doğrulama e-postası gönderilemedi. Lütfen daha sonra tekrar deneyin.
     confirmation_email_sent: Doğrulama e-postası gönderildi. Lütfen gelen kutunuzu kontrol edin.
@@ -432,14 +426,12 @@ tr:
       search_label: 'Dil ara'
       selected: 'Seçili diller'
     languages: Hangi dilleri tercih ediyorsun?
-    remove: Twitter Hesabının Bağlantısını Kaldır
     save: Kaydet
     save_and_continue: Kaydet ve Devam Et
     setup_help: 24 Pull Requests'e başlamak için lütfen önce aşağıdaki formu doldur.
     time_zone: Saat Dilimi
     time_zone_message: Pull request'lerini doğru gösterebilmemiz için lütfen bir saat dilimi seç.
     title: Kişisel tercihlerini ayarla
-    twitter: Twitter Hesabı
   preferred_languages: Tercih Edilen Diller
   projects:
     admin:
@@ -497,7 +489,6 @@ tr:
   pull_request:
     download:
       tooltip: Pull request'leri genellikle saatte bir kontrol ederiz ama istersen şimdi kontrol edebilirsin.
-    twitter_message: 'https://24pullrequests.com için bir açık kaynak katkısı hediye ettim, göz at: %{issue_url}'
   pull_requests:
     count: Şimdiye kadar %{count} katkı yapıldı!
     language:
@@ -533,13 +524,6 @@ tr:
     suffixFromNow: 'sonra'
     year: 'yaklaşık 1 yıl'
     years: '%d yıl'
-  twitter:
-    account_linked: Twitter hesabın bağlandı! Her katkı yaptığında bir tweet paylaşacağız.
-    account_removed: Twitter hesabın kaldırıldı.
-    auth_failed: Yetkilendirme başarısız oldu.
-    link_account:
-      text: Twitter Hesabını Bağla
-      tooltip: Twitter hesabını bağlarsan, her katkı yaptığında bir tweet paylaşacağız!
   unsubscribe:
     invalid_token: Geçersiz abonelik anahtarı
     login: GitHub kullanıcı adı veya e-posta adresi

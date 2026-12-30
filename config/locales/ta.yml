@@ -104,9 +104,6 @@ ta:
     not_december: 24 Pull Requests runs from 1st-24th December, come back then!
     pull_requests: Wonder what people are up to this holiday? Check out these pull requests, or submit a pull request now and find yours here!
     synchronize: Pull Request-களை ஒத்தியக்கம் செய்
-    tweet_progress:
-      one:
-      other:
   deactivate: Deactivate
   delete: Delete
   delete_account:
@@ -159,7 +156,6 @@ ta:
   everything: எல்லாம்
   exempli_gratia: எ.கா.
   featured_projects: Featured Projects
-  follow_user: "@%{twitter} பின்பற்று"
   gifts:
     calendar_link: பொது காலண்டர்
     description: இங்கே நீங்கள் உங்கள் pull requests-களை  நிர்வகிக்க  மற்றும் உங்கள் சொந்த  "24 Pull Requests"-களை தேர்வு செய்ய முடியும்  .
@@ -167,10 +163,7 @@ ta:
       date: தேதி
       gift_it: பரிசு கொடு!
       pull_requests: Contributions
-      tweet: உங்கள் பரிசு பற்றி ட்வீட்  செய்!
     give: நீங்கள் விரும்பும் ஒரு project-க்கு அர்த்தமுள்ள பரிசு ஏதாவது
-    link_twitter: Link Twitter account
-    link_twitter_desc: Want to share information about 24 Pull Requests and your gifts? %{link_twitter} and gift some code to open-source projects.
     no_pull_requests: You don’t have any pull-requests
     none: இன்னும் எதுவும் பரிசாக அளிக்கப்படவில்லை.
     title: பரிசு அளிக்கப்பட்ட கோட்
@@ -241,14 +234,13 @@ ta:
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Edit
       index: Contributions
       new: New Contribution
     dashboards:
-      show: Dashboard
       preferences: Preferences
+      show: Dashboard
     events:
       edit: Edit
       index: Events
@@ -263,6 +255,7 @@ ta:
       edit: Edit
       index: Projects
       new: New Project
+    site_name: 24 Pull Requests
     static:
       about: About
       homepage: Home
@@ -283,6 +276,8 @@ ta:
     preferences: என் விருப்பங்கள்
     profile: சுயவிவரம்
   no_suggestions: நீங்கள் பிராஜக்ட் ஒன்றையும் பரிந்துரைக்கவில்லை
+  notices:
+    auth_failed: Authorization has failed.
   nov_reminder:
     how_to_contribute: to find out how to contribute 24 pull requests between December 1st and December 24th. Your contributions can be tiny, as simple as fixing a typo, to something incredible. Speed up Rails. Document Express. Fix a bug that you reported.
   open_source_yey: ஒபன்சோர்ஸ் வாழ்க!
@@ -310,14 +305,12 @@ ta:
     ignored_organisations: Ignored organisations
     information: நீங்கள் எப்போது வேண்டுமானாலும் உங்கள் மின்னஞ்சல் விருப்பங்களை மாற்ற முடியும்.
     languages: எந்த மொழிகள் உங்களுக்கு தெரியும்?
-    remove: கணக்கை நீக்குக
     save: Save
     save_and_continue: சேமிக்கவும் மற்றும் தொடரவும்
     setup_help: To get started with 24 Pull Requests, please first fill up the following form.
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: உங்கள் தனிப்பட்ட விருப்பங்களை அமைக்கவும்
-    twitter: ட்விட்டர் கணக்கு
   preferred_languages: விருப்பப்பட்ட மொழிகள்
   projects:
     admin:
@@ -358,15 +351,14 @@ ta:
   pull_request:
     download:
       tooltip: பொதுவாக நாங்கள் 'pull request'-களை ஒவ்வொரு மணிதோரும் பார்க்கிறோம். நீங்கள் விரும்பினால் இப்போதே பார்க்கலாம்
-    twitter_message: 'நான் ஒரு ''pull request''-ஐ  https://24pullrequests.com-க்கு பரிசளித்துள்ளேன். இங்கு சென்று பாருங்கள்: %{issue_url}'
   pull_requests:
     count: " ஏற்கனவே, %{count} Pull Requests உருவக்கப்பட்டது!"
-    language:
-      count: ஏற்கனவே, %{count} pull requests %{language}-ல்  உருவக்கப்பட்டது!
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: ஏற்கனவே, %{count} pull requests %{language}-ல்  உருவக்கப்பட்டது!
     latest:
       count: சமீபத்திய  Pull Requests (மொத்தம் %{count})
   reactivate: Reactivate
@@ -377,13 +369,6 @@ ta:
   suggested_projects: பரிந்துரைக்கப்பட்ட பிராஜக்ட்கள்
   suggestions:
     title: என் பரிந்துரைகள்
-  twitter:
-    account_linked: உங்கள் ட்விட்டர் கணக்கு இணைக்கப்பட்டுவிட்டது! நீங்கள் ஒவ்வொரு 'pull request' கொடுக்கும்போது ட்வீட் செய்வோம்.
-    account_removed: உங்கள் ட்விட்டர் கணக்கு நீக்கப்பட்டது.
-    auth_failed: Authorization has failed.
-    link_account:
-      text: ட்விட்டர் கணக்கை இணைத்திடுங்க
-      tooltip: உங்கள் ட்விட்டர் கணக்கை இணைத்தால், நீங்கள் ஒவ்வொரு 'pull request' கொடுக்கும்போது ட்வீட் செய்வோம்
   unsubscribe:
     invalid_token: Invalid subscription token
     login: GitHub username or email address

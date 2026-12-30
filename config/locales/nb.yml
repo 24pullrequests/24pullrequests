@@ -104,9 +104,6 @@ nb:
     not_december: 24 Pull Requests runs from 1st-24th December, come back then!
     pull_requests: Wonder what people are up to this holiday? Check out these pull requests, or submit a pull request now and find yours here!
     synchronize: Synkronisér pull requests
-    tweet_progress:
-      one:
-      other:
   deactivate: Deactivate
   delete: Delete
   delete_account:
@@ -159,7 +156,6 @@ nb:
   everything: Alt
   exempli_gratia: f.eks.
   featured_projects: Featured Projects
-  follow_user: Følg @%{twitter}
   gifts:
     calendar_link: offentlige kalender
     description: Her kan du administrere dine pull requests og velge ditt eget sett av "24 Pull Requests".
@@ -167,10 +163,7 @@ nb:
       date: Dato
       gift_it: Gi!
       pull_requests: Contributions
-      tweet: Tweet om gaven din!
     give: Gi noe meningsfylt til et prosjekt du elsker
-    link_twitter: Link Twitter account
-    link_twitter_desc: Want to share information about 24 Pull Requests and your gifts? %{link_twitter} and gift some code to open-source projects.
     no_pull_requests: You don’t have any pull-requests
     none: Ingenting gitt enda.
     title: Gitt kode
@@ -190,7 +183,7 @@ nb:
     involved:
       contributing_path: spesiell side
       description: 'Det er masse måter du kan involvere deg i et open-source prosjekt på: forbedre dokumentasjon, hjelpe til med å fikse eksisterende problemer og bugs, forbedre kodekvalitet og testdekning, eller legge til manglende features.'
-      take_a_look: "Om du er ny i open-source, ta gjerne en titt. %{contributing_path}."
+      take_a_look: Om du er ny i open-source, ta gjerne en titt. %{contributing_path}.
       title: Involvér deg
     join_the_chat: Bli med i chatten på Gitter, %{link_to_chat} (stort sett engelsk).
     login_with_github: Log in with GitHub
@@ -241,14 +234,13 @@ nb:
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Edit
       index: Contributions
       new: New Contribution
     dashboards:
-      show: Dashboard
       preferences: Preferences
+      show: Dashboard
     events:
       edit: Edit
       index: Events
@@ -263,6 +255,7 @@ nb:
       edit: Edit
       index: Projects
       new: New Project
+    site_name: 24 Pull Requests
     static:
       about: About
       homepage: Home
@@ -283,6 +276,8 @@ nb:
     preferences: Innstillinger
     profile: Profil
   no_suggestions: Du har ikke foreslått noen prosjekter enda.
+  notices:
+    auth_failed: Authorization has failed.
   nov_reminder:
     how_to_contribute: to find out how to contribute 24 pull requests between December 1st and December 24th. Your contributions can be tiny, as simple as fixing a typo, to something incredible. Speed up Rails. Document Express. Fix a bug that you reported.
   open_source_yey: Open-source FTW!
@@ -310,14 +305,12 @@ nb:
     ignored_organisations: Ignored organisations
     information: Du kan alltid endre dine epost-preferanser senere.
     languages: Hvilke språk kan du?
-    remove: Fjern konto
     save: Save
     save_and_continue: Lagre og fortsett
     setup_help: To get started with 24 Pull Requests, please first fill up the following form.
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: Velg dine preferanser
-    twitter: Twitter-konto
   preferred_languages: Foretrukkede språk
   projects:
     admin:
@@ -358,15 +351,14 @@ nb:
   pull_request:
     download:
       tooltip: Vi ser vanligvis etter pull requests hver time, med du kan sjekke nå om du ønsker.
-    twitter_message: 'Jeg gav nettopp en pull request for https://24pullrequests.com, sjekk det ut: %{issue_url}'
   pull_requests:
     count: "%{count} pull requests laget allerede!"
-    language:
-      count: "%{count} pull requests allerede laget i %{language}!"
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: "%{count} pull requests allerede laget i %{language}!"
     latest:
       count: Siste pull requests (%{count} totalt)
   reactivate: Reactivate
@@ -377,13 +369,6 @@ nb:
   suggested_projects: Foreslåtte prosjekter
   suggestions:
     title: Mine forslag
-  twitter:
-    account_linked: Twitter-kontoen din er linket opp! Vi legger ut en tweet når du åpner en pull request.
-    account_removed: Twitter-kontoen din er fjernet.
-    auth_failed: Authorization has failed.
-    link_account:
-      text: Link opp din Twitter-konto
-      tooltip: Om du linker opp Twitter-kontoen din så legger vi et en tweet når du åpner en pull request!
   unsubscribe:
     invalid_token: Invalid subscription token
     login: GitHub username or email address

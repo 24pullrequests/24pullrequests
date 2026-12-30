@@ -104,9 +104,6 @@ hi:
     not_december: 24 पुल अनुरोध 1-24 दिसंबर से चलाया जाता हैं, फिर वापस आऐं!
     pull_requests: आश्चर्य है कि लोग इस छुट्टी के लिए क्या कर रहे हैं? इन पुल अनुरोधों को देखें, या एक Pull Request अभी सबमिट करें और यहां आपका पता लगाएं!
     synchronize: पुल अनुरोधों को समकालीन करें
-    tweet_progress:
-      one: I’ve sent %{count} pull request in December! Join me in giving back to open source with @24pullrequests.
-      other: I’ve sent %{count} pull requests in December! Join me in giving back to open source with @24pullrequests.
   deactivate: निष्क्रिय करें
   delete: हटाऐं
   delete_account:
@@ -159,7 +156,6 @@ hi:
   everything: सबकुछ
   exempli_gratia: जैसे
   featured_projects: चुनिंदा परियोजनाएं
-  follow_user: "@%{twitter} का अनुसरण करें"
   gifts:
     calendar_link: सार्वजनिक कैलेंडर
     description: यहां आप अपने Pull Requests को प्रबंधित कर सकते हैं और ?amp; अपनी खुद की "24 Pull Requests" सेट करें
@@ -167,10 +163,7 @@ hi:
       date: तारीख
       gift_it: इसे उपहार करें!
       pull_requests: Contributions
-      tweet: अपने उपहार के बारे में ट्वीट करें!
     give: एक प्रोजेक्ट के लिए सार्थक उपहार जो आपको पसंद है
-    link_twitter: लिंक ट्विटर अकाउंट
-    link_twitter_desc: 24 पुल अनुरोधों और आपके उपहारों के बारे में जानकारी साझा करना चाहते हैं? %{link_twitter} और उपहार के लिए कुछ कोड खुले स्रोत परियोजनाओं
     no_pull_requests: आपके पास कोई Pull Requests नहीं है
     none: कुछ भी भेंट नहीं अभी तक
     title: उपहार कोड
@@ -190,7 +183,7 @@ hi:
     involved:
       contributing_path: विशेष पृष्ठ
       description: 'ओपन सोर्स प्रोजेक्ट में शामिल होने के बहुत सारे तरीके हैं: दस्तावेज में सुधार, मुद्दों और बग फिक्सिंग, कोड की गुणवत्ता में सुधार और कवरेज का परीक्षण, या लापता सुविधाओं को जोड़ने के लिए।'
-      take_a_look: "यदि आप स्रोत खोलने के लिए नए हैं, तो कृपया एक नज़र डालें। %{contributing_path}."
+      take_a_look: यदि आप स्रोत खोलने के लिए नए हैं, तो कृपया एक नज़र डालें। %{contributing_path}.
       title: शामिल हो जाएं
     join_the_chat: Gitter पर चैट में शामिल हों, %{link_to_chat}
     login_with_github: GitHub से प्रवेश करें
@@ -241,14 +234,13 @@ hi:
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Edit
       index: Contributions
       new: New Contribution
     dashboards:
-      show: Dashboard
       preferences: Preferences
+      show: Dashboard
     events:
       edit: Edit
       index: Events
@@ -263,6 +255,7 @@ hi:
       edit: Edit
       index: Projects
       new: New Project
+    site_name: 24 Pull Requests
     static:
       about: About
       homepage: Home
@@ -283,6 +276,8 @@ hi:
     preferences: पसंद
     profile: प्रोफाइल
   no_suggestions: आपने अभी तक किसी भी परियोजना का सुझाव नहीं दिया है।
+  notices:
+    auth_failed: ट्विटर के साथ प्राधिकरण विफल हो गया है
   nov_reminder:
     how_to_contribute: 1 दिसंबर और 24 दिसंबर के बीच 24 Pull Requests का योगदान करने के बारे में जानने के लिए आपका योगदान छोटा हो सकता है, एक टाइपो फिक्स करने के लिए, अविश्वसनीय कुछ के लिए पटरियों को गति दें दस्तावेज़ एक्सप्रेस आपके द्वारा रिपोर्ट की गई बग को ठीक करें
   open_source_yey: ओपन सोर्स FTW!
@@ -312,14 +307,12 @@ hi:
     ignored_organisations: Ignored organisations
     information: आप हमेशा अपनी ईमेल प्राथमिकताएं बाद में बदल सकते हैं।
     languages: आप किन भाषाओं को पसंद करते हैं?
-    remove: ट्विटर खाता अनलिंक करें
     save: सहेजें
     save_and_continue: सहेजें और जारी रखें
     setup_help: 24 पुल अनुरोधों के साथ आरंभ करने के लिए, कृपया पहले निम्न फ़ॉर्म को भरें।
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: अपनी व्यक्तिगत प्राथमिकताओं को सेट करें
-    twitter: ट्विटर खाता
   preferred_languages: पसंदीदा भाषाएं
   projects:
     admin:
@@ -360,15 +353,14 @@ hi:
   pull_request:
     download:
       tooltip: हम आमतौर पर हर घंटे पुल अनुरोधों की जांच करते हैं, लेकिन अब आप जांच सकते हैं
-    twitter_message: 'मैं सिर्फ https://24pullrequests.com के लिए एक पुल अनुरोध उपहार में दिया, इसे देखें: %{issue_url}'
   pull_requests:
     count: "%{count} पुल अनुरोध पहले ही बनाये गये हैं!"
-    language:
-      count: "%{count} पुल पहले से ही %{language} में किए गए अनुरोध खींचें!"
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: "%{count} पुल पहले से ही %{language} में किए गए अनुरोध खींचें!"
     latest:
       count: नवीनतम पुल अनुरोध (%{count} total)
   reactivate: Reactivate
@@ -379,13 +371,6 @@ hi:
   suggested_projects: सुझाए गए परियोजनाएं
   suggestions:
     title: मेरे सुझाव
-  twitter:
-    account_linked: आपका ट्विटर अकाउंट लिंक किया गया है! जब भी आप एक Pull Request खोलते हैं तो मैं एक ट्वीट पोस्ट करूंगा
-    account_removed: आपका ट्विटर खाता हटा दिया गया है
-    auth_failed: ट्विटर के साथ प्राधिकरण विफल हो गया है
-    link_account:
-      text: अपने ट्विटर अकाउंट लिंक करें
-      tooltip: यदि आप अपने ट्विटर अकाउंट से लिंक करते हैं, तो जब भी आप एक Pull Requests खोलते हैं हम एक ट्वीट पोस्ट करेंगे!
   unsubscribe:
     invalid_token: अमान्य सदस्यता टोकन
     login: GitHub उपयोगकर्ता नाम या ईमेल पता

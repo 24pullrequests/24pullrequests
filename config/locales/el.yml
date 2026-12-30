@@ -104,9 +104,6 @@ el:
     not_december: 24 Pull Requests runs from 1st-24th December, come back then!
     pull_requests: Wonder what people are up to this holiday? Check out these pull requests, or submit a pull request now and find yours here!
     synchronize: Συγχρόνισε τα Pull Requests σου
-    tweet_progress:
-      one:
-      other:
   deactivate: Deactivate
   delete: Delete
   delete_account:
@@ -159,7 +156,6 @@ el:
   everything: Ολα
   exempli_gratia: e.g.
   featured_projects: Featured Projects
-  follow_user: Ακολούθησε τον χρήστη @%{twitter}
   gifts:
     calendar_link: public calendar
     description: Εδώ μπορείς να διαχειριστείς τα pull requests σου και να διαρρυθμίσεις τη δική σου συλλογή των "24 Pull Requests".
@@ -167,10 +163,7 @@ el:
       date: Date
       gift_it: Gift it!
       pull_requests: Contributions
-      tweet: Tweet about your gift!
     give: Δωρισε κατι ουσιαστικο σε ενα project που αγαπας
-    link_twitter: Link Twitter account
-    link_twitter_desc: Want to share information about 24 Pull Requests and your gifts? %{link_twitter} and gift some code to open-source projects.
     no_pull_requests: You don’t have any pull-requests
     none: Δεν έχεις δωρίσει κάτι.
     title: Δωρισμενος Κωδικας
@@ -190,7 +183,7 @@ el:
     involved:
       contributing_path: Here's our primer
       description: Υπάρχουν πολλοί τρόποι που μπορείτε να βοηθήσετε ένα project ανοικτού κώδικα, βελτιώνοντας τις οδηγίες χρήσης, διορθώνοντας υπάρχοντα προβλήματα, βελτιώνοντας την ποιότητα του κώδικα και προσθέτοντας tests ή καινούργιες λειτουργίες.
-      take_a_look: "Αν τώρα ξεκινάς με τον ανοικτό κώδικα, ρίξε μια ματιά. %{contributing_path}."
+      take_a_look: Αν τώρα ξεκινάς με τον ανοικτό κώδικα, ρίξε μια ματιά. %{contributing_path}.
       title: Βοηθησε!
     join_the_chat: Λάβε μέρος στη συζήτηση στο Gitter στο %{link_to_chat}.
     login_with_github: Log in with GitHub
@@ -241,14 +234,13 @@ el:
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Edit
       index: Contributions
       new: New Contribution
     dashboards:
-      show: Dashboard
       preferences: Preferences
+      show: Dashboard
     events:
       edit: Edit
       index: Events
@@ -263,6 +255,7 @@ el:
       edit: Edit
       index: Projects
       new: New Project
+    site_name: 24 Pull Requests
     static:
       about: About
       homepage: Home
@@ -283,6 +276,8 @@ el:
     preferences: Διαχείριση προφίλ
     profile: Προφιλ
   no_suggestions: Δεν έχεις εισηγηθεί projects ακόμη
+  notices:
+    auth_failed: Authorization has failed.
   nov_reminder:
     how_to_contribute: to find out how to contribute 24 pull requests between December 1st and December 24th. Your contributions can be tiny, as simple as fixing a typo, to something incredible. Speed up Rails. Document Express. Fix a bug that you reported.
   open_source_yey: Ανοικτός Κώδικας; Για τη νίκη!
@@ -310,14 +305,12 @@ el:
     ignored_organisations: Ignored organisations
     information: Mπορείς να αλλάξεις τη συχνότητα που θα λαμβάνεις το email αργότερα
     languages: Ποιες γλώσσες σε ενδιαφέρουν;
-    remove: Remove Account
     save: Save
     save_and_continue: Αποθήκευση επιλογων
     setup_help: To get started with 24 Pull Requests, please first fill up the following form.
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: Προτιμήσεις ηλεκτρονικου ταχυδρομείου
-    twitter: Λογαριασμός Twitter
   preferred_languages: Προτιμωμενες γλωσσες
   projects:
     admin:
@@ -358,15 +351,14 @@ el:
   pull_request:
     download:
       tooltip: Συνήθως ελέγχουμε τα pull requests κάθε ώρα, αλλά μπορείς να ελέγξεις τώρα αν θέλεις.
-    twitter_message: 'I just gifted a pull request for https://24pullrequests.com, check it out: %{issue_url}'
   pull_requests:
     count: "%{count} Pull Requests εχουν ηδη γινει!"
-    language:
-      count: "%{count} pull requests στη %{language}!"
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: "%{count} pull requests στη %{language}!"
     latest:
       count: Τελευταια Pull Requests (%{count} συνολικα)
   reactivate: Reactivate
@@ -379,14 +371,7 @@ el:
     title: Οι εισηγησεις μου
   time:
     formats:
-      event: '%A %d %B %Y %H:%M'
-  twitter:
-    account_linked: Ο λογαριασμός του twitter σου έχει συνδεθεί! Θα στέλνουμε ένα tweet κάθε φορά που ανοίγεις ένα καινούριο pull request.
-    account_removed: Ο λογαριασμός του twitter σου έχει αφαιρεθεί.
-    auth_failed: Authorization has failed.
-    link_account:
-      text: Σύνδεσε το twitter σου
-      tooltip: Αν συνδέσεις το λογαριασμό του twitter σου, θα στέλνουμε ένα tweet κάθε φορά που ανοίγεις ένα καινούριο pull request
+      event: "%A %d %B %Y %H:%M"
   unsubscribe:
     invalid_token: Invalid subscription token
     login: GitHub username or email address

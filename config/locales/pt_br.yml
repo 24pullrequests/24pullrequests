@@ -104,9 +104,6 @@ pt_br:
     not_december: 24 Pull Requests runs from 1st-24th December, come back then!
     pull_requests: Se perguntando o que a galera anda fazendo neste feriado? Veja estes pull requests e envie o seu agora!
     synchronize: Sincronizar Pull Requests
-    tweet_progress:
-      one:
-      other:
   deactivate: Deactivate
   delete: Delete
   delete_account:
@@ -159,7 +156,6 @@ pt_br:
   everything: Tudo
   exempli_gratia: 'Ex.:'
   featured_projects: Featured Projects
-  follow_user: Siga @%{twitter}
   gifts:
     calendar_link: Calendário publico
     description: Aqui você pode gerenciar seus pull requests, selecionar e organizar seu próprio conjunto do 24 Pull Requests.
@@ -167,10 +163,7 @@ pt_br:
       date: Data
       gift_it: Presenteie
       pull_requests: Contributions
-      tweet: Tweete este presente!
     give: Presenteie algo significativo para os projetos que você gosta.
-    link_twitter: Link Twitter account
-    link_twitter_desc: Want to share information about 24 Pull Requests and your gifts? %{link_twitter} and gift some code to open-source projects.
     no_pull_requests: You don’t have any pull-requests
     none: Nenhum presenteado ainda.
     title: Presentes
@@ -190,7 +183,7 @@ pt_br:
     involved:
       contributing_path: Here's our primer
       description: Existem várias maneiras de se envolver em um projeto open source, melhorando a documentação, ajudando a acertar problemas e bugs, melhorando a qualidade do código e a cobertura dos testes ou mesmo adicionardo uma funcionalidade nova
-      take_a_look: "Se você é novo em projetos open source, por favor, dê uma olhada. %{contributing_path}."
+      take_a_look: Se você é novo em projetos open source, por favor, dê uma olhada. %{contributing_path}.
       title: Se envolva
     join_the_chat: Entre no chat no Gitter, %{link_to_chat}.
     login_with_github: Log in with GitHub
@@ -241,14 +234,13 @@ pt_br:
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Edit
       index: Contributions
       new: New Contribution
     dashboards:
-      show: Dashboard
       preferences: Preferences
+      show: Dashboard
     events:
       edit: Edit
       index: Events
@@ -263,6 +255,7 @@ pt_br:
       edit: Edit
       index: Projects
       new: New Project
+    site_name: 24 Pull Requests
     static:
       about: About
       homepage: Home
@@ -283,6 +276,8 @@ pt_br:
     preferences: Preferências
     profile: Perfil
   no_suggestions: Você ainda não sugeriu nenhum projeto.
+  notices:
+    auth_failed: Authorization has failed.
   nov_reminder:
     how_to_contribute: to find out how to contribute 24 pull requests between December 1st and December 24th. Your contributions can be tiny, as simple as fixing a typo, to something incredible. Speed up Rails. Document Express. Fix a bug that you reported.
   open_source_yey: Open Source FTW!
@@ -310,14 +305,12 @@ pt_br:
     ignored_organisations: Ignored organisations
     information: Você pode trocar suas preferências de email a qualquer momento.
     languages: Quais linguagens você conhece?
-    remove: Remover conta
     save: Salvar
     save_and_continue: Salvar e continuar
     setup_help: Para começar a participar do 24 Pull Requests, por favor preencha o formulário abaixo.
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: Configure suas preferências de email
-    twitter: Twitter
   preferred_languages: Linguagens de preferência
   projects:
     admin:
@@ -339,7 +332,7 @@ pt_br:
         summary: Índice
       info: Uma das maneiras de incentivar a participação da comunidade open source é deixar que os usuários saibam quais projetos valem a pena contribuir. Nós selecionamos os nossos favoritos, mas estamos sempre abertos a sugestões. Tem alguma ideia? Compartilhe conosco abaixo!
       issue_link_text: abrir um issue
-      suggestion: 'Tem uma sugestão para este projeto? Somos todo ouvidos! Se existe algo que você gostaria de ver acertado, fique a vontade para %{issue_link}.'
+      suggestion: Tem uma sugestão para este projeto? Somos todo ouvidos! Se existe algo que você gostaria de ver acertado, fique a vontade para %{issue_link}.
       title: Sugerir um projeto
     show:
       contributors: Contributors (%{count})
@@ -358,15 +351,14 @@ pt_br:
   pull_request:
     download:
       tooltip: Normalmente checamos os pull requests a cada hora, mas você pode checar agora se você realmente quiser.
-    twitter_message: Eu acabei de fazer um pull request para o https://24pullrequests.com, o que acha? %{issue_url}
   pull_requests:
     count: "%{count} Pull Requests feitos!"
-    language:
-      count: "%{count} pull requests feitos em %{language}!"
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: "%{count} pull requests feitos em %{language}!"
     latest:
       count: Ultimos Pull Requests (%{count} no total)
   reactivate: Reactivate
@@ -377,13 +369,6 @@ pt_br:
   suggested_projects: Projetos Sugeridos
   suggestions:
     title: Minhas sugestões
-  twitter:
-    account_linked: Sua conta no Twitter foi integrada! A partir de agora nós vamos tweetar sempre que você fizer um pull request.
-    account_removed: Sua conta do Twitter foi removida
-    auth_failed: Authorization has failed.
-    link_account:
-      text: Integre sua conta do Twitter
-      tooltip: Se você integrar sua conta do Twitter, nós iramos tweetar sempre que você fizer em pull request!
   unsubscribe:
     invalid_token: Invalid subscription token
     login: GitHub username or email address

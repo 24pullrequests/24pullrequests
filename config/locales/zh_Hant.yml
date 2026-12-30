@@ -104,9 +104,6 @@ zh_Hant:
     not_december: 24 Pull Requests 是在 12 月 1 到 24 舉辦的活動，到時候再回來！
     pull_requests: 這邊列出了參與者們最新送出的 Pull Requests。現在送出 Pull Request 就也可以看到你的唷！
     synchronize: 同步 Pull Requests
-    tweet_progress:
-      one:
-      other:
   deactivate: 取消
   delete: Delete
   delete_account:
@@ -159,7 +156,6 @@ zh_Hant:
   everything: 所有一切
   exempli_gratia: 比如：
   featured_projects: Featured Projects
-  follow_user: 跟隨 @%{twitter}
   gifts:
     calendar_link: 公開日曆
     description: 在這裡管理你所送出的 Pull Requests，並且精選出你自己獨一無二的「24 Pull Requests」。
@@ -167,10 +163,7 @@ zh_Hant:
       date: 日期
       gift_it: 贈與！
       pull_requests: Pull Request
-      tweet: 發個推文說說你的 Pull Request
     give: 獻給你愛的專案一點有意義的禮物
-    link_twitter: 連結 Twitter 帳號
-    link_twitter_desc: 想要和大家分享你送出了哪些程式碼嗎？%{link_twitter}後我們就會幫你和大家分享每一個禮物。
     no_pull_requests: 你還沒有送出任何 Pull Request
     none: 沒有送出任何禮物
     title: 送出的程式碼
@@ -190,7 +183,7 @@ zh_Hant:
     involved:
       contributing_path: 貢獻指南
       description: 要貢獻開源專案有很多方法，例如：寫更好的教學文件、幫助修復專案中的 issues 和 bugs、改善程式碼品質、寫更多測試以提高覆蓋率，或開發缺少的功能。
-      take_a_look: "如果你是剛接觸開源，快去看看吧。%{contributing_path}。"
+      take_a_look: 如果你是剛接觸開源，快去看看吧。%{contributing_path}。
       title: 共襄盛舉
     join_the_chat: 我們在 Gitter 上有個聊天室：%{link_to_chat}，歡迎你一起來和大家討論、分享。
     login_with_github: 透過 GitHub 登入
@@ -241,14 +234,13 @@ zh_Hant:
     zh_Hans: 简体中文
     zh_Hant: 正體中文
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Edit
       index: Contributions
       new: New Contribution
     dashboards:
-      show: Dashboard
       preferences: Preferences
+      show: Dashboard
     events:
       edit: Edit
       index: Events
@@ -263,6 +255,7 @@ zh_Hant:
       edit: Edit
       index: Projects
       new: New Project
+    site_name: 24 Pull Requests
     static:
       about: About
       homepage: Home
@@ -283,6 +276,8 @@ zh_Hant:
     preferences: 偏好設定
     profile: 個人頁面
   no_suggestions: 你還沒有推薦過任何專案。
+  notices:
+    auth_failed: Authorization has failed.
   nov_reminder:
     how_to_contribute: to find out how to contribute 24 pull requests between December 1st and December 24th. Your contributions can be tiny, as simple as fixing a typo, to something incredible. Speed up Rails. Document Express. Fix a bug that you reported.
   open_source_yey: 開源萬歲！
@@ -310,14 +305,12 @@ zh_Hant:
     ignored_organisations: Ignored organisations
     information: 你之後也隨時可以再修改這些設定
     languages: 你知道哪些程式語言？
-    remove: 刪除帳號
     save: 儲存
     save_and_continue: 儲存並繼續
     setup_help: 在開始參與 24 Pull Requests 之前，請先設定個人偏好。
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: 設定你的個人喜好
-    twitter: Twitter 帳號
   preferred_languages: 語言偏好
   projects:
     admin:
@@ -358,15 +351,14 @@ zh_Hant:
   pull_request:
     download:
       tooltip: 我們每個小時會檢查一次你帳號中的 Pull Requests，你也可以手動要求檢查並更新。
-    twitter_message: 我送出了一個 Pull Request，來看看吧！ %{issue_url}
   pull_requests:
     count: "%{count} 次 Pull Request 被發起!"
-    language:
-      count: "%{count} 次 Pull Request 使用 %{language}!"
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: "%{count} 次 Pull Request 使用 %{language}!"
     latest:
       count: 最新的 Pull Requests（總共 %{count} 則）
   reactivate: Reactivate
@@ -377,13 +369,6 @@ zh_Hant:
   suggested_projects: 大家推薦的專案
   suggestions:
     title: 我的建議
-  twitter:
-    account_linked: 你的 Twitter 帳號已經成功連結！我們會在你送出  Pull Request 時自動發送一則推文。
-    account_removed: 你的 Twitter 帳號連結已經成功移除。
-    auth_failed: Authorization has failed.
-    link_account:
-      text: 連結你的 Twitter 帳號
-      tooltip: 如果你選擇連結你的 Twitter 帳號，我們會在你送出 Pull Request 時自動發一則推文！
   unsubscribe:
     invalid_token: 無效的訂閱代碼
     login: GitHub 帳號或信箱

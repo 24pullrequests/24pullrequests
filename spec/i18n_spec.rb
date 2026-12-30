@@ -16,9 +16,7 @@ RSpec.describe 'I18n' do
   [
     ['fr', 'organisations.members', 0, '0 membre'],
     ['hi', 'organisations.members', 0, '0 सदस्य'],
-    ['ru', 'organisations.members', 21, '21 Участник'],
-    ['hi', 'dashboard.tweet_progress', 0,
-     'I’ve sent 0 pull request in December! Join me in giving back to open source with @24pullrequests.']
+    ['ru', 'organisations.members', 21, '21 Участник']
   ].each do |locale, key, count, expected|
     it "interpolates #{count} in #{locale}.#{key} with its locale plural rule" do
       backend = I18n::Backend::Simple.new.extend(I18n::Backend::Pluralization)

@@ -104,9 +104,6 @@ fi:
     not_december: 24 Pull Requests runs from 1st-24th December, come back then!
     pull_requests: Wonder what people are up to this holiday? Check out these pull requests, or submit a pull request now and find yours here!
     synchronize: Synkronoi vetopyynnöt
-    tweet_progress:
-      one:
-      other:
   deactivate: Deactivate
   delete: Delete
   delete_account:
@@ -159,7 +156,6 @@ fi:
   everything: Kaikki
   exempli_gratia: e.g.
   featured_projects: Featured Projects
-  follow_user: Seuraa @%{twitter}
   gifts:
     calendar_link: public calendar
     description: Täällä voit hallita vetopyyntöjäsi ja valita &amp; curate your own set of "24 Pull Requests".
@@ -167,10 +163,7 @@ fi:
       date: Date
       gift_it: Gift it!
       pull_requests: Contributions
-      tweet: Tweet about your gift!
     give: Lahjoita jotain merkittävää rakastamaasi projektiin
-    link_twitter: Link Twitter account
-    link_twitter_desc: Want to share information about 24 Pull Requests and your gifts? %{link_twitter} and gift some code to open-source projects.
     no_pull_requests: You don’t have any pull-requests
     none: Mitään ei ole vielä lahjoitettu.
     title: Lahjoitettu koodi
@@ -190,7 +183,7 @@ fi:
     involved:
       contributing_path: Here's our primer
       description: On olemassa tuhansia tapoja osallistua avoimen lähdekoodin projekteihin, paranna dokumentointia, auta korjaamaan olemassa olevia ongelmia ja bugeja, paranna koodin laatua ja testaa kattavuus, tai lisää puuttuvia ominaisuuksia.
-      take_a_look: "Jos olet uusi avoimelle lähdekoodille, katso tämä. %{contributing_path}."
+      take_a_look: Jos olet uusi avoimelle lähdekoodille, katso tämä. %{contributing_path}.
       title: Osallistu
     join_the_chat: 'Liity keskusteluun Gitter: %{link_to_chat}.'
     login_with_github: Log in with GitHub
@@ -240,16 +233,14 @@ fi:
     uk: Українська
     zh_Hans: 简体中文
     zh_Hant: 正體中文
-  more: Lisää
   meta_titles:
-    site_name: 24 Pull Requests
     contributions:
       edit: Edit
       index: Contributions
       new: New Contribution
     dashboards:
-      show: Dashboard
       preferences: Preferences
+      show: Dashboard
     events:
       edit: Edit
       index: Events
@@ -264,6 +255,7 @@ fi:
       edit: Edit
       index: Projects
       new: New Project
+    site_name: 24 Pull Requests
     static:
       about: About
       homepage: Home
@@ -273,6 +265,7 @@ fi:
       mergers: Mergers
       projects: My Suggestions
       unsubscribe: Unsubscribe
+  more: Lisää
   navigation:
     all_projects: Kaikki Projektit
     dashboard: Ohjausnäkymä
@@ -283,6 +276,8 @@ fi:
     preferences: Asetukset
     profile: Profiili
   no_suggestions: Et ole vielä suositellut yhtään projektia.
+  notices:
+    auth_failed: Authorization has failed.
   nov_reminder:
     how_to_contribute: to find out how to contribute 24 pull requests between December 1st and December 24th. Your contributions can be tiny, as simple as fixing a typo, to something incredible. Speed up Rails. Document Express. Fix a bug that you reported.
   open_source_yey: Avoin lähdekoodi FTW!
@@ -310,14 +305,12 @@ fi:
     ignored_organisations: Ignored organisations
     information: Voit aina vaihtaa sähköpostisi asetuksia.
     languages: Mitä kieliä tiedät?
-    remove: Poista tili
     save: Save
     save_and_continue: Tallenna ja Jatka
     setup_help: To get started with 24 Pull Requests, please first fill up the following form.
     time_zone: Time Zone
     time_zone_message: To correctly display your pull requests, please choose a time zone.
     title: Aseta sähköposti asetukset
-    twitter: Twitter Tili
   preferred_languages: Toivotut kielet
   projects:
     admin:
@@ -358,15 +351,14 @@ fi:
   pull_request:
     download:
       tooltip: Yleensä katsomme vetopyynnöt tunnin välein, mutta voit tarkistaa sen nyt jos todella haluat.
-    twitter_message: 'Avasin juuri vetopyynnön https://24pullrequests.com, check it out: %{issue_url}'
   pull_requests:
     count: "%{count} Vetopyyntöä jo tehty!"
-    language:
-      count: "%{count} vetopyyntöä jo tehty %{language} kielellä!"
     empty:
       description_html: Contributions made between December 1st and December 24th will show up here as soon as they are tracked. Check back then, or %{link} to get ready.
       link: find a project
       title: No contributions yet this year!
+    language:
+      count: "%{count} vetopyyntöä jo tehty %{language} kielellä!"
     latest:
       count: Uusimmat vetopyynnöt (%{count} total)
   reactivate: Reactivate
@@ -377,13 +369,6 @@ fi:
   suggested_projects: Suositellut Projektit
   suggestions:
     title: My Suggestions
-  twitter:
-    account_linked: Twitter tilisi on yhdistetty! Lähetämme tweetin aina kun avaat vetopyynnön.
-    account_removed: Twitter tilisi on poistettu.
-    auth_failed: Authorization has failed.
-    link_account:
-      text: Yhdistä Twitter tilisi
-      tooltip: Jos yhdistät twitter tilisi, lähetämme tweetin aina kun avaat vetopyynnön!
   unsubscribe:
     invalid_token: Invalid subscription token
     login: GitHub username or email address
