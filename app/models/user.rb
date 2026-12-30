@@ -218,7 +218,7 @@ class User < ApplicationRecord
 
   def unspent_contributions
     gifted_contributions = gifts.map(&:contribution)
-    contributions_ignoring_organisations.year(Tfpullrequests::Application.current_year).reject { |pr| gifted_contributions.include?(pr) }
+    contributions_ignoring_organisations.year(Tfpullrequests::Application.current_year).order(:created_at, :id).reject { |pr| gifted_contributions.include?(pr) }
   end
 
   def pledged?
