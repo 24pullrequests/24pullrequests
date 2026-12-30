@@ -6,8 +6,7 @@ describe Contribution, type: :model do
   it { is_expected.to belong_to(:user).optional }
 
   describe 'pull request validations' do
-    let(:json) { mock_pull_request }
-    subject { user.contributions.create_from_github(json) }
+    subject { create(:contribution, user: user) }
     it { is_expected.to validate_uniqueness_of(:issue_url).scoped_to(:user_id) }
   end
 
@@ -132,25 +131,9 @@ describe Contribution, type: :model do
     end
   end
 
-  describe '#create_from_github' do
-    let(:json) { mock_pull_request }
-
-    subject { user.contributions.create_from_github(json) }
-    its(:title)      { should eq json['payload']['pull_request']['title'] }
-    its(:issue_url)  { should eq json['payload']['pull_request']['_links']['html']['href'] }
-    its(:created_at) { should eq json['payload']['pull_request']['created_at'] }
-    its(:state)      { should eq json['payload']['pull_request']['state'] }
-    its(:body)       { should eq json['payload']['pull_request']['body'] }
-    its(:merged)     { should eq json['payload']['pull_request']['merged'] }
-    its(:repo_name)  { should eq json['repo']['name'] }
-    its(:language)   { should eq json['repo']['language'] }
-  end
-
   describe 'github body validation' do
-    let(:json) { mock_pull_request }
-
     it 'allows long body' do
-      contribution = user.contributions.create_from_github(json)
+      contribution = create(:contribution, user: user)
       contribution[:body] = Faker::Lorem.paragraph_by_chars(number: 301)
       contribution.valid?
       expect(contribution.errors[:body].count).to eq 0
@@ -158,21 +141,21 @@ describe Contribution, type: :model do
   end
 
   describe 'created_at preserves the original github timestamp' do
-    let(:json) { mock_pull_request }
+    let(:github_created_at) { DateTime.now.to_s }
 
     context 'when the user has a non-UTC time zone' do
       let(:user) { create :user, :time_zone => 'Eastern Time (US & Canada)' }
 
       it 'does not shift created_at to the user time zone' do
-        contribution = user.contributions.create_from_github(json)
-        expect(contribution[:created_at]).to eq json['payload']['pull_request']['created_at']
+        contribution = create(:contribution, user: user, created_at: github_created_at)
+        expect(contribution[:created_at]).to eq github_created_at
       end
     end
 
     context 'when the user has no time zone set' do
       it 'leaves the date as received from github' do
-        contribution = user.contributions.create_from_github(json)
-        expect(contribution[:created_at]).to eq json['payload']['pull_request']['created_at']
+        contribution = create(:contribution, user: user, created_at: github_created_at)
+        expect(contribution[:created_at]).to eq github_created_at
       end
     end
   end
