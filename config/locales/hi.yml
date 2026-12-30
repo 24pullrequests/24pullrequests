@@ -24,11 +24,6 @@ hi:
           attributes:
             created_at:
               invalid_date_range: "%{earliest} और %{latest} के बीच होना चाहिए"
-        event:
-          attributes:
-            start_time:
-              in_past: स्पर्धियाँ अतीत में नहीं बनाई जा सकती है
-              not_in_range: स्पर्धियाँ 1 दिसंबर और 24 दिसंबर के बीच ही बनाई जा सकती हैं
         user:
           attributes:
             email:
@@ -115,44 +110,6 @@ hi:
     title: अपने खाते को नष्ट करो
   edit: संपादित करें
   email_preferences_link: Email preferences link
-  events:
-    admin:
-      search: GitHub भंडार द्वारा खोजें
-      title: परियोजनाओं को प्रबंधित करें
-    details: आप इस क्रिसमस अकेले हैक करने के लिए नहीं है! अपनी कंपनी, प्रौद्योगिकी बैठक, या अपने स्थानीय समुदाय में एक 24 Pull Requests का आयोजन करें। या आप एक हैक इवेंट और कोड को एक साथ जोड़ सकते हैं।
-    edit:
-      title: ईवेंट संपादित करें
-    index:
-      host_an_event: एक प्रसंग मेजबान करें
-      no_upcoming_events: No upcoming events
-      past_24_pull_requests_events: पिछले 24 पुल अनुरोध घटनाक्रम
-      show_past_24_pull_requests_events: पिछले 24 Pull Requests घटनाक्रम दिखाएँ
-    new:
-      form:
-        description: विवरण
-        description_placeholder: समूह और घटना का एक छोटा विवरण दें
-        location: स्थान
-        location_placeholder: जैसे ब्रिस्टल, यूके
-        map: स्थान मार्कर
-        name: कार्यक्रम नाम
-        name_placeholder: ब्रिस्टल रूबी समूह Pull-Request-a-thon
-        start_time: कब
-        url: URL
-        url_placeholder: आपका इवेंट पेज / पंजीकरण
-      title: एक 24 Pull Requests प्रसंग होस्ट करें
-    notice:
-      destroy_success: प्रसंग सफलतापूर्वक हटा दिया गया!
-      edit_success: प्रसंग सफलतापूर्वक अपडेट किया गया!
-      new_success: प्रसंग सफलतापूर्वक बनाया गया!
-      not_authorized: आप केवल उन प्रसंग को संपादित कर सकते हैं जिन्हें आपने बनाया है
-      not_logged_in: प्रसंग बनाने या संपादित करने के लिए आपको लॉग इन करना होगा
-    save_event: प्रसंग सहेजें
-    show:
-      confirm_destroy: क्या आप वाकई इस प्रसंग को हटाना चाहते हैं?
-      destroy_event: प्रसंग निकालें
-      edit_event: प्रसंग संपादित करें
-      view_event_details: प्रसंग विवरण देखें
-    title: प्रसंग
   everything: सबकुछ
   exempli_gratia: जैसे
   featured_projects: चुनिंदा परियोजनाएं
@@ -173,11 +130,6 @@ hi:
     about: यह सब किसके बारे में है?
     about_text: 24 Pull Requests एक वार्षिक पहल है जो दुनिया भर के डेवलपर्स को 1 दिसंबर से 24 दिसम्बर के बीच 24 Pull Requests भेजने के लिए प्रोत्साहित करता है। </p><p> यह परियोजना को बढ़ावा देने में मदद करने वाली साइट है, क्यों और आपके पुल अनुरोधों को कहां भेजें। </p><p> अपने GitHub खाते से प्रवेश करें और हम अपने सभी Pull Requests को ट्रैक और हाइलाइट करेंगे और परियोजनाओं को काम करने का सुझाव देंगे। </p>
     description: वापस क्रिसमस के लिए कोड के छोटे उपहार देते हुए
-    event:
-      description: इस साल हम दुनिया भर के आयोजकों को 24 Pull Requests को पकड़ने के लिए प्रोत्साहित कर रहे हैं। इस क्रिसमस में शामिल हो जाओ
-      host_an_event: एक घटना होस्ट करें
-      title: घटना
-      view_events: ईवेंट देखें
     give_to_open_source: आप सभी वर्ष ओपन सोर्स परियोजनाओं के इस्तेमाल से लाभान्वित हो रहे हैं। अब उन प्रोजेक्ट के रखरखावों के लिए धन्यवाद कहने का समय है, और थोड़ा सा पक्षी मुझे बताता है कि उन्हें पुल अनुरोध प्राप्त करना पसंद है!
     greeting: मौसम का तीसरा
     involved:
@@ -241,10 +193,6 @@ hi:
     dashboards:
       preferences: Preferences
       show: Dashboard
-    events:
-      edit: Edit
-      index: Events
-      new: New Event
     gifts:
       edit: Edit Gift
       index: Gifted Code

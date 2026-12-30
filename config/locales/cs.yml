@@ -24,11 +24,6 @@ cs:
           attributes:
             created_at:
               invalid_date_range: musí být mezi %{earliest} a %{latest}
-        event:
-          attributes:
-            start_time:
-              in_past: Události nemohou být vytvořeny v minulosti
-              not_in_range: Události mohou být vytvořeny pouze mezi prvním a dvacátýmčtvrtým prosincem
         user:
           attributes:
             email:
@@ -115,44 +110,6 @@ cs:
     title: Odstranit účet
   edit: Upravit
   email_preferences_link: Email preferences link
-  events:
-    admin:
-      search: Hledat GitHub repositář
-      title: Spravovat projekty
-    details: Určitě nejsi jedin(ý/á) v okolí, kdo letošní Vánoce posílá pull requesty! Uspořádej 24 Pull Requests hack event ve své firmě, ve škole či pro lokální komunitu. Nebo přijď na jiný event a programuj s ostatními.
-    edit:
-      title: Upravit návrh
-    index:
-      host_an_event: Host an event
-      no_upcoming_events: No upcoming events
-      past_24_pull_requests_events: Past 24 Pull Requests Events
-      show_past_24_pull_requests_events: Show Past 24 Pull Requests Events
-    new:
-      form:
-        description: Popis
-        description_placeholder: Stručný popis události
-        location: Místo
-        location_placeholder: e.g. Bristol, UK
-        map: Location marker
-        name: Jméno události
-        name_placeholder: Bristol Ruby Group Pull-request-a-thon
-        start_time: Kdy
-        url: URL
-        url_placeholder: Stránka události / registrace
-      title: Uspořádej 24 Pull Requests event
-    notice:
-      destroy_success: Událost odstraněna!
-      edit_success: Událost upravena!
-      new_success: Událost vytvořena!
-      not_authorized: Můžete upravovat pouze události, které jste vytvořil(a)
-      not_logged_in: Pro přidávání/úpravu událostí musíte být přihlášen(a)
-    save_event: Save event
-    show:
-      confirm_destroy: Opravdu chcete odstranit tuto událost?
-      destroy_event: Odstranit událost
-      edit_event: Upravit událost
-      view_event_details: Zobrazit detaily o události
-    title: Události
   everything: Vše
   exempli_gratia: e.g.
   featured_projects: Featured Projects
@@ -173,11 +130,6 @@ cs:
     about: O co jde?
     about_text: "<p>24 Pull Requests je každoroční iniciativa podporující vývojáře po celém světě poslat každý den před Vánoci pull request.</p> <p>Tohle je stránka pomáhající v propagaci tohoto projektu, zdůraznění proč, jak a kde poslat svůje pull requesty.</p><p>Přihlašte se svým GitHub účtem and my budeme sledovat a zvýraznovat všechny vaše pull requesty a doporučovat projekty, na kterých můžete pracovat.</p>"
     description: Darujte na Vánoce malé dárečky kódu
-    event:
-      description: Tento rok jsme požádali organizátory po celém světě a vy se před Vánoci můžete zapojit do 24 Pull Requests hack eventů.
-      host_an_event: Uspořádat event
-      title: Události
-      view_events: Zobrazit eventy
     give_to_open_source: Celý rok benefitujete z opensource projektů. Nastal čas poděkovat všem správcům těchto projektům, a andílci mi říkají že oni milují pull requesty!
     greeting: Už je čas
     involved:
@@ -241,10 +193,6 @@ cs:
     dashboards:
       preferences: Preferences
       show: Dashboard
-    events:
-      edit: Edit
-      index: Events
-      new: New Event
     gifts:
       edit: Edit Gift
       index: Gifted Code

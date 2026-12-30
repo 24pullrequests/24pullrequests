@@ -24,11 +24,6 @@ es:
           attributes:
             created_at:
               invalid_date_range: debe estar entre %{earliest} y %{latest}
-        event:
-          attributes:
-            start_time:
-              in_past: Los eventos no pueden ser creados con anterioridad
-              not_in_range: Los eventos tan sólo pueden ser creados entre el 1 y el 24 de Diciembre
         user:
           attributes:
             email:
@@ -115,44 +110,6 @@ es:
     title: Eliminar mi cuenta
   edit: Editar
   email_preferences_link: Email preferences link
-  events:
-    admin:
-      search: Buscar por Repositorio de Github
-      title: Administrar Proyectos
-    details: "¡No tienes que hackear solo estas Navidades! Inicia un evento 24 Pull Requests en tu compañía, meetup de tecnología, o en tu comunidad local. O puedes unirte a un evento ya formado."
-    edit:
-      title: Editar Evento
-    index:
-      host_an_event: Acoge un evento
-      no_upcoming_events: No upcoming events
-      past_24_pull_requests_events: Past 24 Pull Requests Events
-      show_past_24_pull_requests_events: Muestra Eventos 24 Pull Requests Pasados
-    new:
-      form:
-        description: Descripción
-        description_placeholder: Proporciona una pequeña descripción del grupo y el evento
-        location: Localización
-        location_placeholder: 'Por ejemplo: Vigo, SP'
-        map: Marcador de localización
-        name: Nombre del evento
-        name_placeholder: Python Vigo Hack-A-Ton 24PR's
-        start_time: Cuando
-        url: URL
-        url_placeholder: Tu página del evento / registro
-      title: Acoge un evento 24 Pull Requests
-    notice:
-      destroy_success: "¡Evento eliminado con éxito!"
-      edit_success: "¡Evento actualizado con éxito!"
-      new_success: "¡Evento creado con éxito!"
-      not_authorized: Sólo puedes editar eventos que tú has creado
-      not_logged_in: Debes estar idenfiticado para crear o editar eventos
-    save_event: Guardar evento
-    show:
-      confirm_destroy: "¿Estás seguro de que quieres eliminar este evento?"
-      destroy_event: Eliminar evento
-      edit_event: Editar evento
-      view_event_details: Ver detalles del evento
-    title: Eventos
   everything: Todo
   exempli_gratia: ej.
   featured_projects: Featured Projects
@@ -173,11 +130,6 @@ es:
     about: "¿De qué se trata?"
     about_text: "<p>24 Pull Requests es una iniciativa anual para incentivar a los desarrolladores de todo el mundo contribuyan a enviar 24 Pull Requests entre el 1 y el 24 de Diciembre.</p><p>Este site promueve la ayuda a proyectos, destacando el por qué, cómo y dónde debes enviar tus Pull Requests.</p><p>Inicia sesión con tu cuenta de GitHub. Daremos seguimiento y destacaremos todos tus Pull Requests y proyectos sugeridos para trabajar.</p>"
     description: Devolviendo pequeños regalos de código por Navidad
-    event:
-      description: Este año estamos alentando a organizadores de todo el mundo a que acojan eventos de hacking '24 Pull Requests'. Participa estas Navidades.
-      host_an_event: Acoge un evento
-      title: Eventos
-      view_events: Ver eventos
     give_to_open_source: Te has estado beneficiando del uso de proyectos de código abierto durante todo el año. Es el momento de dar las gracias a los administradores de esos proyectos, ¡y un pajarillo nos ha contado que les encanta recibir Pull Requests!
     greeting: "¡Es la temporada!"
     involved:
@@ -241,10 +193,6 @@ es:
     dashboards:
       preferences: Preferences
       show: Dashboard
-    events:
-      edit: Edit
-      index: Events
-      new: New Event
     gifts:
       edit: Edit Gift
       index: Gifted Code

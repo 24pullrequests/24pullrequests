@@ -24,11 +24,6 @@ el:
           attributes:
             created_at:
               invalid_date_range: πρέπει να είναι μεταξύ %{earliest} και %{latest}
-        event:
-          attributes:
-            start_time:
-              in_past: Events cannot be created in the past
-              not_in_range: Events can only be created between December 1st and 24th
         user:
           attributes:
             email:
@@ -115,44 +110,6 @@ el:
     title: Διαγραφη λογαριασμου
   edit: Τροποποιηση
   email_preferences_link: Email preferences link
-  events:
-    admin:
-      search: Search by GitHub repository
-      title: Manage Projects
-    details: Ενθαρρύνουμε όλους τους οργανωτές event σε όλο τον κόσμο να φιλοξενήσουν εκδηλώσεις 24pullrequests. Λάβετε μέρος και εσείς αυτά τα Χριστούγεννα!
-    edit:
-      title: Edit Event
-    index:
-      host_an_event: Καταχώρηση εκδήλωσης
-      no_upcoming_events: No upcoming events
-      past_24_pull_requests_events: Past 24 Pull Requests Events
-      show_past_24_pull_requests_events: Show Past 24 Pull Requests Events
-    new:
-      form:
-        description: Περιγραφή
-        description_placeholder: Δώστε μια μικρή περιγραφή της ομάδας και εκδήλωσης
-        location: Τοποθεσία
-        location_placeholder: e.g. Bristol, UK
-        map: Δείκτης τοποθεσίας
-        name: Όνομα
-        name_placeholder: Bristol Ruby Group Pull-request-a-thon
-        start_time: Ημερομηνία
-        url: URL
-        url_placeholder: Σελίδα εκδήλωσης / εγγραφές
-      title: Δημιουργία εκδήλωσης 24pullrequests
-    notice:
-      destroy_success: Η εκδήλωση έχει διαγραφεί
-      edit_success: Η εκδήλωση έχει ενημερωθει
-      new_success: Η εκδήλωση έχει δημιουργηθεί
-      not_authorized: Μπορείς να τροποποιήσεις μόνο εκδηλώσεις που δημιούργησες
-      not_logged_in: Για να δημιουργήσετε ή να τροποποιήσετε εκδηλώσεις πρέπει να είστε συνδεδεμένος.
-    save_event: Save event
-    show:
-      confirm_destroy: Είστε σίγουρος ότι θέλετε να διαγράψετε την εκδήλωση;
-      destroy_event: Διαγραφή
-      edit_event: Ενημέρωση
-      view_event_details: View event details
-    title: Εκδηλώσεις
   everything: Ολα
   exempli_gratia: e.g.
   featured_projects: Featured Projects
@@ -173,11 +130,6 @@ el:
     about: Τι ειναι ολα αυτα;
     about_text: "<p>24 Pull Requests είναι μια ετήσια πρωτοβουλία για να ενθαρρύνει προγραμματιστές από όλο τον κόσμο να στείλουν pull requests κάθε μέρα του Δεκέμβρη μέχρι τα Χριστούγεννα.</p> <p>Αυτή η σελίδα βοηθά στην προώθηση του project, τονίζοντας το γιατί, πως και που να στείλετε τα pull requests σας.</p><p>Συνδεθείτε με το λογαριασμό GitHub σας για να παρακολουθήσουμε και να δείξουμε όλα τα pull requests σου και να εισηγηθούμε projects στα οποία μπορείς να δουλέψεις.</p>"
     description: Δινοντας πισω δωρακια κωδικα για τα Χριστουγεννα
-    event:
-      description: This year we are encouraging organisers around the world to hold 24 Pull Requests hack events. Get involved this Christmas.
-      host_an_event: Host an event
-      title: Events
-      view_events: View events
     give_to_open_source: Επωφελείσαι από τη χρήση project ανοικτού κώδικα όλο το χρόνο, τώρα είναι η ώρα να ευχαριστήσεις αυτούς που τα διατηρούν. Ένα μικρό πουλάκι μου έχει πει πως αγαπούν να λαμβάνουν pull requests!
     greeting: "'Tis the season"
     involved:
@@ -241,10 +193,6 @@ el:
     dashboards:
       preferences: Preferences
       show: Dashboard
-    events:
-      edit: Edit
-      index: Events
-      new: New Event
     gifts:
       edit: Edit Gift
       index: Gifted Code
@@ -369,9 +317,6 @@ el:
   suggested_projects: Εισηγήσεις
   suggestions:
     title: Οι εισηγησεις μου
-  time:
-    formats:
-      event: "%A %d %B %Y %H:%M"
   unsubscribe:
     invalid_token: Invalid subscription token
     login: GitHub username or email address

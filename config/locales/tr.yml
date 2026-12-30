@@ -24,11 +24,6 @@ tr:
           attributes:
             created_at:
               invalid_date_range: "%{earliest} ile %{latest} arasında olmalıdır"
-        event:
-          attributes:
-            start_time:
-              in_past: Geçmiş bir tarihe etkinlik oluşturulamaz
-              not_in_range: Etkinlikler yalnızca 1 ile 24 Aralık arasına oluşturulabilir
         gift:
           attributes:
             contribution:
@@ -178,44 +173,6 @@ tr:
     unprocessable:
       body: Belki de erişim iznin olmayan bir şeyi değiştirmeye çalıştın.
       title: İstediğin değişiklik reddedildi.
-  events:
-    admin:
-      search: GitHub deposuna göre ara
-      title: Projeleri Yönet
-    details: Bu yılbaşında tek başına kod yazmak zorunda değilsin! Şirketinde, bir teknoloji buluşmasında ya da yerel topluluğunda bir 24 Pull Requests hack etkinliği düzenle. Ya da bir hack etkinliğine katılıp birlikte kod yaz.
-    edit:
-      title: Etkinliği Düzenle
-    index:
-      host_an_event: Etkinlik düzenle
-      no_upcoming_events: Yaklaşan etkinlik yok
-      past_24_pull_requests_events: Geçmiş 24 Pull Requests Etkinlikleri
-      show_past_24_pull_requests_events: Geçmiş 24 Pull Requests Etkinliklerini Göster
-    new:
-      form:
-        description: Açıklama
-        description_placeholder: Grup ve etkinlik hakkında kısa bir açıklama yazın
-        location: Konum
-        location_placeholder: örn. İstanbul, Türkiye
-        map: Konum işareti
-        name: Etkinlik adı
-        name_placeholder: İstanbul Ruby Grubu Pull Request Maratonu
-        start_time: Ne zaman
-        url: URL
-        url_placeholder: Etkinlik sayfanız / kayıt bağlantısı
-      title: Bir 24 Pull Requests etkinliği düzenle
-    notice:
-      destroy_success: Etkinlik başarıyla kaldırıldı!
-      edit_success: Etkinlik başarıyla güncellendi!
-      new_success: Etkinlik başarıyla oluşturuldu!
-      not_authorized: Yalnızca kendi oluşturduğunuz etkinlikleri düzenleyebilirsiniz
-      not_logged_in: Etkinlik oluşturmak veya düzenlemek için giriş yapmalısınız
-    save_event: Etkinliği kaydet
-    show:
-      confirm_destroy: Bu etkinliği kaldırmak istediğinizden emin misiniz?
-      destroy_event: Etkinliği kaldır
-      edit_event: Etkinliği düzenle
-      view_event_details: Etkinlik ayrıntılarını gör
-    title: Etkinlikler
   everything: Her şey
   exempli_gratia: örn.
   featured_projects: Öne Çıkan Projeler
@@ -264,11 +221,6 @@ tr:
     about: Bu iş ne hakkında?
     about_text: "<p>24 Pull Requests, dünyanın dört bir yanındaki katkıcıları 1 Aralık ile 24 Aralık arasında 24 pull request göndermeye teşvik eden yıllık bir girişimdir.</p> <p>Bu site, katkılarınızı neden, nasıl ve nereye göndereceğinizi göstererek projeyi tanıtmak için var.</p><p>GitHub hesabınızla giriş yapın; tüm katkılarınızı takip edip öne çıkaralım ve üzerinde çalışabileceğiniz projeler önerelim.</p>"
     description: Yılbaşında açık kaynağa karşılık vermek
-    event:
-      description: Bu yıl dünyanın dört bir yanındaki organizatörleri 24 Pull Requests hack etkinlikleri düzenlemeye teşvik ediyoruz. Bu yılbaşı sen de katıl.
-      host_an_event: Etkinlik düzenle
-      title: Etkinlikler
-      view_events: Etkinlikleri gör
     give_to_open_source: Bütün yıl açık kaynak projelerden faydalandın. Şimdi bu projelerin sorumlularına teşekkür etme zamanı; kulağımıza çalınanlara göre katkı almaya bayılıyorlar!
     greeting: Yılbaşı ruhu
     involved:
@@ -337,10 +289,6 @@ tr:
     dashboards:
       show: Panel
       preferences: Tercihler
-    events:
-      edit: Düzenle
-      index: Etkinlikler
-      new: Yeni Etkinlik
     gifts:
       edit: Hediyeyi Düzenle
       index: Hediye Edilen Kod
@@ -507,9 +455,6 @@ tr:
   suggested_projects: Önerilen Projeler
   suggestions:
     title: Önerilerim
-  time:
-    formats:
-      event: '%d %B %Y %A, %H:%M'
   timeago:
     day: '1 gün'
     days: '%d gün'

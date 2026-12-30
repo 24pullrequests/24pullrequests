@@ -24,11 +24,6 @@ de:
           attributes:
             created_at:
               invalid_date_range: muss zwischen %{earliest} und %{latest} liegen
-        event:
-          attributes:
-            start_time:
-              in_past: Events können nicht in der Vergangenheit erstellt werden
-              not_in_range: Events können nur zwischen dem 1. und 24. Dezember erstellt werden
         user:
           attributes:
             email:
@@ -115,44 +110,6 @@ de:
     title: Konto löschen
   edit: Bearbeiten
   email_preferences_link: E-Mail-Einstellungen
-  events:
-    admin:
-      search: Suche nach GitHub-Repository
-      title: Projekte verwalten
-    details: Du musst nicht alleine hacken an Weihnachten! Veranstalte einen eigenen 24 Pull Requests Hack-Event in deiner Firma, lokalen Community oder Hackspace. Oder du kannst einem bestehenden Hack-Event teilnehmen und gemeinsam mit anderen coden.
-    edit:
-      title: Event bearbeiten
-    index:
-      host_an_event: Event veranstalten
-      no_upcoming_events: Keine anstehenden Events
-      past_24_pull_requests_events: Vergangene 24 Pull Requests Events
-      show_past_24_pull_requests_events: Zeige Vergangene 24 Pull Requests Events
-    new:
-      form:
-        description: Beschreibung
-        description_placeholder: Beschreibe die Gruppe und die Veranstaltung
-        location: Ort
-        location_placeholder: z.B. Berlin, DE
-        map: Standort-Markierung
-        name: Name des Events
-        name_placeholder: Berlins Ruby Pull-request-a-thon
-        start_time: Wann
-        url: URL
-        url_placeholder: Deine Event-Webseite
-      title: Veranstalte ein 24 Pull Requests Event
-    notice:
-      destroy_success: Event erfolgreich gelöscht!
-      edit_success: Event erfolgreich aktualisiert!
-      new_success: Event erfolgreich erstellt!
-      not_authorized: Du kannst nur Events bearbeiten, die du angelegt hast.
-      not_logged_in: Du musst eingeloggt sein, um Events zu erstellen oder zu editieren
-    save_event: Event speichern
-    show:
-      confirm_destroy: Bist du sicher, dass du das Event löschen möchtest?
-      destroy_event: Event löschen
-      edit_event: Event bearbeiten
-      view_event_details: Zeige Eventdetails
-    title: Events
   everything: Alles
   exempli_gratia: e.g.
   featured_projects: Ausgewählte Projekte
@@ -173,11 +130,6 @@ de:
     about: Worum geht's?
     about_text: "<p>24 Pull Requests ist eine jährliche Initiative, die Entwickler*innen aus aller Welt ermutigen möchte, jeden Tag im Dezember einen Pull Request zu senden &mdash; bis Weihnachten.</p> <p>Diese Webseite erklärt das Projekt und zeigt, wie und wohin du deine Pull Requests schicken kannst.</p><p>Melde dich mit deinem GitHub-Konto an. Wir verfolgen dann all deine Pull Requests nach, heben sie hervor und schlagen dir Projekte vor, an denen du arbeiten könntest.</p>"
     description: Kleine Code-Geschenke zu Weihnachten verschenken
-    event:
-      description: Dieses Jahr regen wir Organisator*innen aus aller Welt an, 24 Pull Requests Hack-Events zu halten. Beteilige dich diese Weihnachten mit!
-      host_an_event: Veranstalte ein Event
-      title: Events
-      view_events: Events ansehen
     give_to_open_source: Du hast das ganze Jahr über von anderen Open-Source-Projekten profitiert. Jetzt ist es an der Zeit, den Maintainern dieser Projekte danke zu sagen &mdash; und ein kleiner Vogel hat mir geflüstert, dass sie Pull Requests lieben!
     greeting: Es ist die Zeit
     involved:
@@ -241,10 +193,6 @@ de:
     dashboards:
       preferences: Einstellungen
       show: Dashboard
-    events:
-      edit: Bearbeiten
-      index: Events
-      new: Neues Event
     gifts:
       edit: Geschenk bearbeiten
       index: Geschenkter Code

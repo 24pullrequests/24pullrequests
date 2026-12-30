@@ -5,9 +5,9 @@
 Rails.application.configure do
   config.content_security_policy do |policy|
     policy.default_src     :self
-    policy.script_src      :self, 'https://openlayers.org'
+    policy.script_src      :self
     # Views and the JavaScript plugins set style attributes.
-    policy.style_src       :self, :unsafe_inline, 'https://fonts.googleapis.com', 'https://openlayers.org'
+    policy.style_src       :self, :unsafe_inline, 'https://fonts.googleapis.com'
     policy.font_src        :self, :data, 'https://fonts.gstatic.com'
     # Avatars, map tiles, emoji and images in contribution Markdown come from many hosts.
     policy.img_src         :self, :data, :https

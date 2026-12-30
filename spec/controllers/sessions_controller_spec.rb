@@ -24,7 +24,7 @@ describe SessionsController, type: :controller do
     end
 
     context 'with a stored pre-login destination' do
-      let(:destination) { 'http://test.host/events/new' }
+      let(:destination) { 'http://test.host/projects/new' }
 
       before do
         session[:pre_login_destination] = destination
@@ -59,7 +59,7 @@ describe SessionsController, type: :controller do
   describe 'GET destroy' do
     before do
       session[:user_id] = 1
-      session[:pre_login_destination] = 'http://test.host/events/new'
+      session[:pre_login_destination] = 'http://test.host/projects/new'
       get :destroy
     end
 

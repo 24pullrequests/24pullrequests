@@ -9,7 +9,6 @@ class User < ApplicationRecord
   has_many :aggregation_filters, dependent: :destroy
 
   has_many :projects
-  has_many :events
 
   has_and_belongs_to_many :organisations
 

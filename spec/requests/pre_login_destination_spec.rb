@@ -9,17 +9,17 @@ describe 'Returning to the requested page after login', type: :request do
   end
 
   it 'keeps the query string' do
-    visit '/events/new?name=Hack+night'
+    visit '/projects/new?name=Hack+night'
     expect(current_path).to eq login_path
 
     visit '/auth/github/callback'
 
-    expect(current_url).to eq 'http://www.example.com/events/new?name=Hack+night'
+    expect(current_url).to eq 'http://www.example.com/projects/new?name=Hack+night'
   end
 
   it 'keeps the scheme of the original request' do
-    get 'https://www.example.com/events/new'
+    get 'https://www.example.com/projects/new'
 
-    expect(session[:pre_login_destination]).to eq 'https://www.example.com/events/new'
+    expect(session[:pre_login_destination]).to eq 'https://www.example.com/projects/new'
   end
 end
