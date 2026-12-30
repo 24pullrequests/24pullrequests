@@ -37,7 +37,7 @@ $(function(){
         form.find('.project_labels input').prop('checked', false);
 
         form.find('.project_labels label').each(function(){
-          if ($.inArray($(this).text(), data.labels) > 0) {
+          if ($.inArray($(this).text(), data.labels) >= 0) {
             $(this).find('input').prop('checked', true);
           }
         })
