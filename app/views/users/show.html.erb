@@ -19,7 +19,7 @@
     <% end %>
     <h2 class="username"><%= @user.nickname %></h2>
     <div class="profile-item">
-      <%= github_button @user.nickname %>
+      <%= link_to "github.com/#{@user.nickname}", @user.github_profile %>
     </div>
     <% if @user.skills.any? %>
       <div class="profile-item">
